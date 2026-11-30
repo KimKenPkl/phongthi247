@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><script src="assets/guard.js?v=44"></script><!-- ptw-security -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kho lưu trữ đề định kì · Phòng Thi 24/7</title>
+<meta name="description" content="Kho lưu trữ đề kiểm tra định kì của Trường THPT Chi Lăng: đề học sinh, đáp án giáo viên, bản in PDF và bảng chấm, kèm SHA-256 để đối chiếu.">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/logo-512.png">
+<link rel="apple-touch-icon" href="assets/logo-512.png">
+<meta name="theme-color" content="#111110">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=44">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="assets/app.css?v=44">
+<style>
+  .wh-logo { width: 32px; height: 32px; border-radius: 6px; flex: none; }
+  .leica-masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 10px 0 24px;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 20px;
+  }
+  .leica-kicker {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .leica-masthead h1 {
+    font-family: var(--font-serif);
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin: 0 0 8px;
+  }
+  .leica-masthead p { color: var(--muted); font-size: 14px; margin: 0; max-width: 68ch; }
+  .archive-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+    gap: 10px;
+    margin: 16px 0 10px;
+  }
+  .archive-stats > div {
+    border: 1px solid var(--line);
+    background: var(--card-subtle);
+    border-radius: var(--r-md);
+    padding: 12px 14px;
+  }
+  .archive-stats strong {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+  }
+  .archive-stats span {
+    display: block;
+    margin-top: 3px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .archive-round-title {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    margin: 2px 0 6px;
+  }
+  .archive-index { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; }
+  .archive-index a {
+    border: 1px solid var(--line-strong);
+    background: var(--card);
+    color: var(--ink-secondary);
+    border-radius: 2px;
+    padding: 6px 11px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .archive-index a:hover { border-color: var(--ink); color: var(--ink); }
+  .archive-subject { scroll-margin-top: 18px; }
+  .archive-subject-title {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    margin: 0 0 6px;
+  }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); }
+  .table-wrap table { min-width: 680px; }
+  .file-link { font-weight: 600; }
+  .orig {
+    display: block;
+    margin-top: 3px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  .sha { font-family: var(--font-mono); font-size: 11px; color: var(--ink-secondary); }
+  .badge-warn { background: var(--warn-soft); border-color: var(--warn-border); color: var(--warn); }
+  @media (max-width: 560px) {
+    .leica-masthead h1 { font-size: 27px; }
+    .table-wrap table { min-width: 600px; }
+  }
+</style>
+</head>
+<body>
+<div class="site-head">
+  <div class="container row">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="assets/favicon.svg?v=44" alt="Logo" class="wh-logo">
+      <div>
+        <div class="brand">Phòng Thi 24/7 <span class="leica-dot" title="Leica Cinema Edition"></span></div>
+        <div class="sub">ARCHIVE // KHO ĐỀ ĐỊNH KÌ</div>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn btn-ghost" id="btnTheme">THEME: LIGHT</button>
+    <a class="btn btn-ghost" href="index.html">THƯ VIỆN ĐỀ</a>
+    <a class="btn btn-ghost" href="giao-vien.html">GÓC GIÁO VIÊN</a>
+    <a class="btn btn-ghost" href="hoc-sinh.html">HỌC SINH</a>
+    <a class="btn btn-ghost" href="report/index.html">BẢNG XẾP HẠNG</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="leica-masthead">
+    <div>
+      <div class="leica-kicker"><span class="leica-dot" style="width:7px;height:7px"></span> LƯU TRỮ NỘI BỘ · KHỐI 12 · 2026–2027</div>
+      <h1>Kho lưu trữ đề định kì</h1>
+      <p>Bản lưu đề kiểm tra định kì theo từng đợt, kèm đáp án và bản in. Mỗi tệp có mã băm SHA-256 để đối chiếu; tên gốc được giữ lại bên cạnh tên tải xuống. Đây là kho tệp, không phải phòng thi trực tuyến.</p>
+    </div>
+  </div>
+
+  <div id="archiveRoot" aria-live="polite">
+    <div class="card"><p class="hint" style="margin:0">Đang tải kho lưu trữ…</p></div>
+  </div>
+  <noscript><div class="card">Cần JavaScript để hiển thị danh mục. Tệp manifest nằm tại <code>data/archive/ktdk-lan10-20261129.json</code>.</div></noscript>
+</div>
+
+<footer>
+  <div>PHÒNG THI 24/7 · <a href="index.html">THƯ VIỆN ĐỀ</a> · <a href="giao-vien.html">GÓC GIÁO VIÊN</a> · <a href="report/index.html">BẢNG XẾP HẠNG</a></div>
+  <div style="margin-top:8px;font-weight:700;color:var(--ink);letter-spacing:0.08em">KIMKENPKL</div>
+</footer>
+
+<script src="assets/vendor/purify-3.4.18.min.js"></script>
+<script src="assets/common.js?v=44"></script>
+<script src="assets/archive.js?v=44"></script>
+</body>
+</html>

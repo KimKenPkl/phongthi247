@@ -1,0 +1,833 @@
+{
+  "schema": 1,
+  "updated": "2026-11-30",
+  "rounds": [
+    {
+      "id": "ktdk-lan10-20261129",
+      "title": "Kiểm tra định kì lần 10",
+      "date": "2026-11-29",
+      "dateLabel": "29/11/2026",
+      "sourceName": "LẦN 10_29.11.2026.rar",
+      "sourceBytes": 25971156,
+      "sourceSha256": "9300f18c4b5a2f005086a689f900dcac51bcf08713d5511ca0f8b26bf90431fd",
+      "fileCount": 78,
+      "bytes": 28079657,
+      "subjects": [
+        {
+          "id": "toan",
+          "name": "Toán",
+          "category": "toan",
+          "note": "Đề theo các mã lớp 127, 132, 137, 142 (GV + HS + bản in PDF) và đáp án Toán 12.",
+          "fileCount": 13,
+          "bytes": 3498569,
+          "files": [
+            {
+              "label": "Đề học sinh – 127",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/toan/127-hs.docx",
+              "bytes": 321736,
+              "sha256": "84d28fa304cbd16aaae526134788a552514b7927d6a6aebc6f9ac741d35f02b9",
+              "original": "1.TOÁN/127_HS.docx",
+              "sourceModified": "2026-11-27T08:49:20"
+            },
+            {
+              "label": "Đề học sinh – 132",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/toan/132-hs.docx",
+              "bytes": 324031,
+              "sha256": "c6466e82022bbad05268bfc918cf335c5d5636436372987f129bddad915371fe",
+              "original": "1.TOÁN/132_HS.docx",
+              "sourceModified": "2026-11-27T08:51:07"
+            },
+            {
+              "label": "Đề học sinh – 137",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/toan/137-hs.docx",
+              "bytes": 321931,
+              "sha256": "2e22cb791a1be6853a2f47d3fb6b4b3e0c197eb5cdc8249feecfaf9621f4e1d7",
+              "original": "1.TOÁN/137_HS.docx",
+              "sourceModified": "2026-11-27T08:52:33"
+            },
+            {
+              "label": "Đề học sinh – 142",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/toan/142-hs.docx",
+              "bytes": 321917,
+              "sha256": "7b5e58ea7036b04ce3d230d07d6645365271e67885931addbb9025534d39b423",
+              "original": "1.TOÁN/142_HS.docx",
+              "sourceModified": "2026-11-27T08:53:07"
+            },
+            {
+              "label": "Đề + đáp án GV – 127",
+              "role": "de-gv",
+              "path": "data/docs/ktdk-lan10-20261129/toan/127-gv.docx",
+              "bytes": 327423,
+              "sha256": "73e24b6e46a6b12fd8676b56b8276e165910be7c0d6fac7d8d4b3969c9799b3a",
+              "original": "1.TOÁN/127_GV.docx",
+              "sourceModified": "2026-11-25T14:58:40"
+            },
+            {
+              "label": "Đề + đáp án GV – 132",
+              "role": "de-gv",
+              "path": "data/docs/ktdk-lan10-20261129/toan/132-gv.docx",
+              "bytes": 324763,
+              "sha256": "3e3e37fc61e97dc1961dbf2ca9339c2a354db85d5c0ba8b15d757c1335696f8d",
+              "original": "1.TOÁN/132_GV.docx",
+              "sourceModified": "2026-11-25T14:44:04"
+            },
+            {
+              "label": "Đề + đáp án GV – 137",
+              "role": "de-gv",
+              "path": "data/docs/ktdk-lan10-20261129/toan/137-gv.docx",
+              "bytes": 325384,
+              "sha256": "33ab9fe78d6135e541ead4e46d09c1f933430462d0d1c548a889a31d376348fc",
+              "original": "1.TOÁN/137_GV.docx",
+              "sourceModified": "2026-11-25T15:00:06"
+            },
+            {
+              "label": "Đề + đáp án GV – 142",
+              "role": "de-gv",
+              "path": "data/docs/ktdk-lan10-20261129/toan/142-gv.docx",
+              "bytes": 325734,
+              "sha256": "3bb59aac830f928b594bd6f701d62c5a67313094a2e2edb006f2d704bb61a17b",
+              "original": "1.TOÁN/142_GV.docx",
+              "sourceModified": "2026-11-25T15:01:08"
+            },
+            {
+              "label": "Bản in HS – 127",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/toan/127-hs.pdf",
+              "bytes": 221022,
+              "sha256": "441a1621038f856be88c511a19186d4135031c37f8e72d81c1f5ae8ece1da460",
+              "original": "1.TOÁN/127_HS.pdf",
+              "sourceModified": "2026-11-27T08:50:11"
+            },
+            {
+              "label": "Bản in HS – 132",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/toan/132-hs.pdf",
+              "bytes": 220525,
+              "sha256": "c9f4919f40abaaf7f9f68fb2350561bbe4a7b6d6241cb41a365ab657da015ecf",
+              "original": "1.TOÁN/132_HS.pdf",
+              "sourceModified": "2026-11-27T08:51:16"
+            },
+            {
+              "label": "Bản in HS – 137",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/toan/137-hs.pdf",
+              "bytes": 220744,
+              "sha256": "7987527714d4377edc5c66d61d46470f0d4ebc4111767c6b2b3c3d282092fde2",
+              "original": "1.TOÁN/137_HS.pdf",
+              "sourceModified": "2026-11-27T08:52:29"
+            },
+            {
+              "label": "Bản in HS – 142",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/toan/142-hs.pdf",
+              "bytes": 220381,
+              "sha256": "1c9ae9ba1e71f19967802313185e7215241cc5625a2a81c4aba3c4fc0165fc1e",
+              "original": "1.TOÁN/142_HS.pdf",
+              "sourceModified": "2026-11-27T08:53:43"
+            },
+            {
+              "label": "Đáp án Toán 12 (Word)",
+              "role": "dap-an",
+              "path": "data/docs/ktdk-lan10-20261129/toan/dap-an-toan-12.docx",
+              "bytes": 22978,
+              "sha256": "f1fedf814c08f550c783da1a227fd6deb3c123f0beaa7217381653abe9c96988",
+              "original": "1.TOÁN/ĐÁP ÁN ĐỀ KTĐK lần 10 - TOAN 12 NGAY 29-11-2026.docx",
+              "sourceModified": "2026-11-25T14:55:34"
+            }
+          ]
+        },
+        {
+          "id": "vat-li",
+          "name": "Vật lí",
+          "category": "ly",
+          "note": "Đề gốc, bốn mã đề 101–104 kèm bản in PDF và bảng đáp án Excel.",
+          "fileCount": 10,
+          "bytes": 6596657,
+          "files": [
+            {
+              "label": "Đề gốc",
+              "role": "de-goc",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/de-goc.docx",
+              "bytes": 813783,
+              "sha256": "711b9b9483fc32b151f6cb7da63bde60bcda8af20411af0818e8d44a43f846b3",
+              "original": "2.VẬT LÝ/De_goc.docx",
+              "sourceModified": "2026-11-25T02:41:38"
+            },
+            {
+              "label": "Mã đề 101",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-101.docx",
+              "bytes": 774292,
+              "sha256": "da03575dd5dc9dd9dd423db2064df4e5ad74256c997b2ac3e4126da40f570e15",
+              "original": "2.VẬT LÝ/Ma_de_101.docx",
+              "sourceModified": "2026-11-25T09:57:59"
+            },
+            {
+              "label": "Mã đề 102",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-102.docx",
+              "bytes": 775828,
+              "sha256": "51b6eff7e35ef8fe7d7d37641d29c00dd131673ceabf59bc1fc04a16f4a0c554",
+              "original": "2.VẬT LÝ/Ma_de_102.docx",
+              "sourceModified": "2026-11-25T10:56:58"
+            },
+            {
+              "label": "Mã đề 103",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-103.docx",
+              "bytes": 776477,
+              "sha256": "3f7b604e290814c977d9f37068f18787ae6ad52b0a41e80b13a730540fbf5824",
+              "original": "2.VẬT LÝ/Ma_de_103.docx",
+              "sourceModified": "2026-11-25T10:58:38"
+            },
+            {
+              "label": "Mã đề 104",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-104.docx",
+              "bytes": 773652,
+              "sha256": "7cdac0afb749504d56d534c724031d11df21df08fac9f6704be904298d0fe8fc",
+              "original": "2.VẬT LÝ/Ma_de_104.docx",
+              "sourceModified": "2026-11-25T10:59:50"
+            },
+            {
+              "label": "Bản in mã đề 101",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-101.pdf",
+              "bytes": 667514,
+              "sha256": "5cb1f91cc53f10255f36bee12b3b4ef04b282d16f22fcf442ec1609d8f115310",
+              "original": "2.VẬT LÝ/Ma_de_101.pdf",
+              "sourceModified": "2026-11-25T11:02:47"
+            },
+            {
+              "label": "Bản in mã đề 102",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-102.pdf",
+              "bytes": 667875,
+              "sha256": "052e6c322347a3774b4e6cf9caad893a2c60dbec2c0780efd96fc197304944f2",
+              "original": "2.VẬT LÝ/Ma_de_102.pdf",
+              "sourceModified": "2026-11-25T11:03:23"
+            },
+            {
+              "label": "Bản in mã đề 103",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-103.pdf",
+              "bytes": 672735,
+              "sha256": "6730f75da2f5cdca26b06eb328a4fdbdf492bbff0f4b673f6b1032885be812e4",
+              "original": "2.VẬT LÝ/Ma_de_103.pdf",
+              "sourceModified": "2026-11-25T11:03:55"
+            },
+            {
+              "label": "Bản in mã đề 104",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/ma-de-104.pdf",
+              "bytes": 667891,
+              "sha256": "0a513f8c686a2eeaece04701b65769bde7885c970853502ac98c0778a0628191",
+              "original": "2.VẬT LÝ/Ma_de_104.pdf",
+              "sourceModified": "2026-11-25T11:04:32"
+            },
+            {
+              "label": "Bảng đáp án cho app QM (Excel)",
+              "role": "du-lieu",
+              "path": "data/docs/ktdk-lan10-20261129/vat-li/dap-an-excel-qm-2025.xlsx",
+              "bytes": 6610,
+              "sha256": "ac800fc6498d8da5a2f938fe2b364117f4dfe318dfd780558ecfbf6c8decc337",
+              "original": "2.VẬT LÝ/Dap_an_excel_app_QM_2025.xlsx",
+              "sourceModified": "2026-11-25T02:41:40"
+            }
+          ]
+        },
+        {
+          "id": "hoa-hoc",
+          "name": "Hóa học",
+          "category": "hoa",
+          "note": "Mã 101 có DOCX và PDF; mã 102–104 chỉ có PDF. Đáp án gồm bảng Excel và ảnh chụp.",
+          "fileCount": 7,
+          "bytes": 1887817,
+          "files": [
+            {
+              "label": "Mã đề 101",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/hoa-hoc/ma-de-101.docx",
+              "bytes": 405102,
+              "sha256": "e994be3e7f50be023d0e75025cba8155ba0672f4ed63b476c8d2b25617d9e0af",
+              "original": "3.HÓA HỌC/Made 101.docx",
+              "sourceModified": "2026-11-25T21:54:06"
+            },
+            {
+              "label": "Bản in mã đề 101",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/hoa-hoc/ma-de-101.pdf",
+              "bytes": 359377,
+              "sha256": "a8bbb1d5bb03e52cf247d1b8543ea90cd72f062b756501047660f18208167f88",
+              "original": "3.HÓA HỌC/Made 101.pdf",
+              "sourceModified": "2026-11-25T22:01:42"
+            },
+            {
+              "label": "Bản in mã đề 102",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/hoa-hoc/ma-de-102.pdf",
+              "bytes": 360882,
+              "sha256": "2649369de1a0ea8972f4546c6998b8df831c5f38f563fdc417ba2ef511b9d588",
+              "original": "3.HÓA HỌC/Made 102.pdf",
+              "sourceModified": "2026-11-25T22:01:16"
+            },
+            {
+              "label": "Bản in mã đề 103",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/hoa-hoc/ma-de-103.pdf",
+              "bytes": 359562,
+              "sha256": "cd667354712428dcc8068aa71115f558ac493a6b16d8b29fc41ecc86adef4d0f",
+              "original": "3.HÓA HỌC/Made 103.pdf",
+              "sourceModified": "2026-11-25T22:01:58"
+            },
+            {
+              "label": "Bản in mã đề 104",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/hoa-hoc/ma-de-104.pdf",
+              "bytes": 359619,
+              "sha256": "b5b927d05f59f45d0e1ada5420195983e9a40cc4cc366beda207500df0d2b0ee",
+              "original": "3.HÓA HỌC/Made 104.pdf",
+              "sourceModified": "2026-11-25T22:02:19"
+            },
+            {
+              "label": "Đáp án Hóa – bảng Excel",
+              "role": "dap-an",
+              "path": "data/docs/ktdk-lan10-20261129/hoa-hoc/dap-an-hoa-l10.xlsx",
+              "bytes": 9861,
+              "sha256": "8432e521a760b0f6a3c1d0933ac7af8b7bbd357572118257805192fe1ec539f4",
+              "original": "3.HÓA HỌC/Dap an_hoa-L10.xlsx",
+              "sourceModified": "2026-11-26T06:45:28"
+            },
+            {
+              "label": "Đáp án Hóa – ảnh chụp",
+              "role": "dap-an",
+              "path": "data/docs/ktdk-lan10-20261129/hoa-hoc/dap-an-hoa-lan-10.png",
+              "bytes": 33414,
+              "sha256": "069c45e838ae330b40e76d17b7016e84ed64feb535e965d3805b73a37e2961b5",
+              "original": "3.HÓA HỌC/đáp án hóa lần 10.png",
+              "sourceModified": "2026-11-26T06:46:53"
+            }
+          ]
+        },
+        {
+          "id": "sinh-hoc",
+          "name": "Sinh học",
+          "category": "sinh",
+          "note": "Bốn mã đề 101–104 kèm bản in PDF và bảng đáp án Excel.",
+          "fileCount": 9,
+          "bytes": 3807401,
+          "files": [
+            {
+              "label": "Mã đề 101",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-101.docx",
+              "bytes": 480536,
+              "sha256": "1183747385df970c9ee0ee210093119edf0b259faa4ce576416fdb5c9f64f17a",
+              "original": "4.SINH HỌC/Ma_de_101.docx",
+              "sourceModified": "2026-11-24T22:13:57"
+            },
+            {
+              "label": "Mã đề 102",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-102.docx",
+              "bytes": 494466,
+              "sha256": "67f88d010b26939583dfc075dd52a17c4eb916a39528d759c5fda46126ce1ee8",
+              "original": "4.SINH HỌC/Ma_de_102.docx",
+              "sourceModified": "2026-11-24T22:27:22"
+            },
+            {
+              "label": "Mã đề 103",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-103.docx",
+              "bytes": 496649,
+              "sha256": "c1fd91d26b54fb7bab430982f9d330bdc808b83f65b8621be7869ca4daa73f95",
+              "original": "4.SINH HỌC/Ma_de_103.docx",
+              "sourceModified": "2026-11-24T22:22:31"
+            },
+            {
+              "label": "Mã đề 104",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-104.docx",
+              "bytes": 500184,
+              "sha256": "011ef052edb699cef311be24d70484b0fb67caf68f753301949313b63ebf2211",
+              "original": "4.SINH HỌC/Ma_de_104.docx",
+              "sourceModified": "2026-11-24T22:25:18"
+            },
+            {
+              "label": "Bản in mã đề 101",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-101.pdf",
+              "bytes": 467542,
+              "sha256": "5651c57dda300a08ece33c063a23f054499fe81b2083b0ba29ab52a71ab1840c",
+              "original": "4.SINH HỌC/Ma_de_101.pdf",
+              "sourceModified": "2026-11-24T22:14:23"
+            },
+            {
+              "label": "Bản in mã đề 102",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-102.pdf",
+              "bytes": 451912,
+              "sha256": "a68302f191d3ec54b5285a85cb3cc4be3f8baffd283ee2f5e4cfa7b2189bfd33",
+              "original": "4.SINH HỌC/Ma_de_102.pdf",
+              "sourceModified": "2026-11-24T22:27:41"
+            },
+            {
+              "label": "Bản in mã đề 103",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-103.pdf",
+              "bytes": 449997,
+              "sha256": "812a939d52925e4cd960bd622b82bc427202f937641470b37605e1eb619e8d86",
+              "original": "4.SINH HỌC/Ma_de_103.pdf",
+              "sourceModified": "2026-11-24T22:22:43"
+            },
+            {
+              "label": "Bản in mã đề 104",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/ma-de-104.pdf",
+              "bytes": 456302,
+              "sha256": "2f030f68a674d08778ec98f9e284fca1b1afb4f537fe96ca640660cdd34e1820",
+              "original": "4.SINH HỌC/Ma_de_104.pdf",
+              "sourceModified": "2026-11-24T22:25:36"
+            },
+            {
+              "label": "Bảng đáp án cho app QM (Excel)",
+              "role": "du-lieu",
+              "path": "data/docs/ktdk-lan10-20261129/sinh-hoc/dap-an-excel-qm-2025.xlsx",
+              "bytes": 9813,
+              "sha256": "b2e795bcd980ce5a20e1c477cf2669c57cd335256ed149093ab2d6d873bb3df3",
+              "original": "4.SINH HỌC/Dap_an_excel_app_QM_2025.xlsx",
+              "sourceModified": "2026-11-24T22:15:13"
+            }
+          ]
+        },
+        {
+          "id": "ngu-van",
+          "name": "Ngữ văn",
+          "category": "van",
+          "note": "Một bản PDF. Tên tệp gốc ghi “Lần 9” và ngày 28.11.26; giữ nguyên theo nguồn.",
+          "fileCount": 1,
+          "bytes": 249624,
+          "files": [
+            {
+              "label": "Đề Ngữ văn 12 (PDF)",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/ngu-van/de-ngu-van-12.pdf",
+              "bytes": 249624,
+              "sha256": "349109d83bea97b1db4a582c7cc6d28ccae91f478f6c0e607400c3b3fd238db3",
+              "original": "5.NGỮ VĂN/28.11.26_K12_Ngữ văn Lần 9.pdf",
+              "sourceModified": "2026-11-27T07:34:14"
+            }
+          ]
+        },
+        {
+          "id": "tieng-anh",
+          "name": "Tiếng Anh",
+          "category": "tieng-anh",
+          "note": "Bốn mã đề 101–104 kèm bản in PDF và bảng đáp án Excel.",
+          "fileCount": 9,
+          "bytes": 1158601,
+          "files": [
+            {
+              "label": "Mã đề 101",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-101.docx",
+              "bytes": 35636,
+              "sha256": "9415add5268ec2d99ace0feaf2821f8b30a14b70fd7d9f3da5e5ac0d4edf5836",
+              "original": "6.TIẾNG ANH/Ma_de_101.docx",
+              "sourceModified": "2026-11-18T07:58:51"
+            },
+            {
+              "label": "Mã đề 102",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-102.docx",
+              "bytes": 35773,
+              "sha256": "688443c80b26ce38b9e36b01256c3a16b327f7077942ea967f90b818fe370b56",
+              "original": "6.TIẾNG ANH/Ma_de_102.docx",
+              "sourceModified": "2026-11-18T07:15:52"
+            },
+            {
+              "label": "Mã đề 103",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-103.docx",
+              "bytes": 35380,
+              "sha256": "78305ea4ef6358e9e1db6ae4cf98d0ec953b404cafe4748594770fa60bcc7791",
+              "original": "6.TIẾNG ANH/Ma_de_103.docx",
+              "sourceModified": "2026-11-18T07:29:34"
+            },
+            {
+              "label": "Mã đề 104",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-104.docx",
+              "bytes": 35560,
+              "sha256": "49a84aa621f5b7ca6c9c4e4b03559cdd6bd66e46d2b410ab3ecd8336cf7dfae8",
+              "original": "6.TIẾNG ANH/Ma_de_104.docx",
+              "sourceModified": "2026-11-18T07:29:18"
+            },
+            {
+              "label": "Bản in mã đề 101",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-101.pdf",
+              "bytes": 252680,
+              "sha256": "7364f7cd8c2f42b846351a23470cd73f4012c578883a06a6db061c9d180a534f",
+              "original": "6.TIẾNG ANH/Ma_de_101.pdf",
+              "sourceModified": "2026-11-18T07:30:30"
+            },
+            {
+              "label": "Bản in mã đề 102",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-102.pdf",
+              "bytes": 252368,
+              "sha256": "ea2b0d9e67d69b70189cf3a7a31113eec33a9f9622abd36309e741540264a442",
+              "original": "6.TIẾNG ANH/Ma_de_102.pdf",
+              "sourceModified": "2026-11-18T07:15:43"
+            },
+            {
+              "label": "Bản in mã đề 103",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-103.pdf",
+              "bytes": 252491,
+              "sha256": "b3919e32b48b8e56e1d2879bb8f6caac2fbde67fedcffe6412601637cd021d30",
+              "original": "6.TIẾNG ANH/Ma_de_103.pdf",
+              "sourceModified": "2026-11-18T07:26:15"
+            },
+            {
+              "label": "Bản in mã đề 104",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/ma-de-104.pdf",
+              "bytes": 252445,
+              "sha256": "04c80a4cef439224a96cf51686aaedf24b3005361fd9bfe84c87c38f93d8cdc8",
+              "original": "6.TIẾNG ANH/Ma_de_104.pdf",
+              "sourceModified": "2026-11-18T07:29:13"
+            },
+            {
+              "label": "Bảng đáp án cho app QM (Excel)",
+              "role": "du-lieu",
+              "path": "data/docs/ktdk-lan10-20261129/tieng-anh/dap-an-excel-qm.xlsx",
+              "bytes": 6268,
+              "sha256": "c19f679ba14bf7f66b55a121e7b623f5f599df9b619d41fd27a2a4fb93efcb64",
+              "original": "6.TIẾNG ANH/Dap_an_excel_app_QM.xlsx",
+              "sourceModified": "2026-11-16T16:06:02"
+            }
+          ]
+        },
+        {
+          "id": "tin-hoc",
+          "name": "Tin học",
+          "category": "tin",
+          "note": "Bốn mã đề 101–104 kèm bản in PDF và bảng đáp án Excel.",
+          "fileCount": 9,
+          "bytes": 944492,
+          "files": [
+            {
+              "label": "Mã đề 101",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-101.docx",
+              "bytes": 44727,
+              "sha256": "6afda4ee5d8ad7bfa16f70e95b68472a768fdbcf35fe02db03f825668d69cc17",
+              "original": "7.TIN HỌC/Ma_de_101.docx",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Mã đề 102",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-102.docx",
+              "bytes": 44368,
+              "sha256": "a165bd670229e287714b9d65ac7cbfb0f786b305f14d804cadcdadffd44ae968",
+              "original": "7.TIN HỌC/Ma_de_102.docx",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Mã đề 103",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-103.docx",
+              "bytes": 44998,
+              "sha256": "175e1bfecd9f1465fd21b1e45903487193ab2a95236ec28d3bb1d944068377f4",
+              "original": "7.TIN HỌC/Ma_de_103.docx",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Mã đề 104",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-104.docx",
+              "bytes": 44658,
+              "sha256": "7a04132aa7d679b0a56d224d5cdc3c4a8f5386df1ebd06aa04f46c5242dd51b8",
+              "original": "7.TIN HỌC/Ma_de_104.docx",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Bản in mã đề 101",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-101.pdf",
+              "bytes": 189031,
+              "sha256": "27b5b39a44628d88a294adc2083da073b4484a9aab969b2abdb3da20ecb707e3",
+              "original": "7.TIN HỌC/Ma_de_101.pdf",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Bản in mã đề 102",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-102.pdf",
+              "bytes": 190280,
+              "sha256": "c6b859f454127beb7b2c2272e2ad2e0c6a9fb2e174a214a04dba9acd1227f040",
+              "original": "7.TIN HỌC/Ma_de_102.pdf",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Bản in mã đề 103",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-103.pdf",
+              "bytes": 190005,
+              "sha256": "94410b3f3faa1b49021e56207fa31756b0db19a33c86b6f6e787b8c98f3f91c8",
+              "original": "7.TIN HỌC/Ma_de_103.pdf",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Bản in mã đề 104",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/ma-de-104.pdf",
+              "bytes": 189865,
+              "sha256": "8716b2fb1132a7f41664a15ec366d27086b3d4defe6751357f823a55315ed0df",
+              "original": "7.TIN HỌC/Ma_de_104.pdf",
+              "sourceModified": "2026-11-27T07:38:32"
+            },
+            {
+              "label": "Bảng đáp án cho app QM (Excel)",
+              "role": "du-lieu",
+              "path": "data/docs/ktdk-lan10-20261129/tin-hoc/dap-an-excel-qm-2025.xlsx",
+              "bytes": 6560,
+              "sha256": "6a9949b17791502e546907c4af5158a7d12764bdbd10aeae45bfc2edf7e1f471",
+              "original": "7.TIN HỌC/Dap_an_excel_app_QM_2025.xlsx",
+              "sourceModified": "2026-11-27T07:38:32"
+            }
+          ]
+        },
+        {
+          "id": "lich-su",
+          "name": "Lịch sử",
+          "category": "su",
+          "note": "Đề gốc, bốn mã đề 101–104 kèm bản in PDF và bảng đáp án Excel.",
+          "fileCount": 10,
+          "bytes": 1126350,
+          "files": [
+            {
+              "label": "Đề gốc",
+              "role": "de-goc",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/de-goc.docx",
+              "bytes": 37726,
+              "sha256": "26aa15576ad96b49ce56c2c940c7f418e285f67a394153509b68c264bb2d87bf",
+              "original": "8.LỊCH SỬ/De_goc.docx",
+              "sourceModified": "2026-11-25T04:45:02"
+            },
+            {
+              "label": "Mã đề 101",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-101.docx",
+              "bytes": 41527,
+              "sha256": "a1e23ea49e2e0903bd749c75435c5090afc710c76b3d14a79a73197e5dd3c16b",
+              "original": "8.LỊCH SỬ/Ma_de_101.docx",
+              "sourceModified": "2026-11-25T11:50:52"
+            },
+            {
+              "label": "Mã đề 102",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-102.docx",
+              "bytes": 41522,
+              "sha256": "de87f929873e6bd15375022ef366a1fc339e9ccb18de380f587482c0fb4139e5",
+              "original": "8.LỊCH SỬ/Ma_de_102.docx",
+              "sourceModified": "2026-11-25T11:51:47"
+            },
+            {
+              "label": "Mã đề 103",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-103.docx",
+              "bytes": 41605,
+              "sha256": "50a4d6ae00c82c0b3be283579ca6e4afb381f9459516c8abce95333d875160f4",
+              "original": "8.LỊCH SỬ/Ma_de_103.docx",
+              "sourceModified": "2026-11-25T11:52:59"
+            },
+            {
+              "label": "Mã đề 104",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-104.docx",
+              "bytes": 41708,
+              "sha256": "8ffc51ad98d606cb12d306d6e4fc8292b47d76f3ad970296045cf39a995269ee",
+              "original": "8.LỊCH SỬ/Ma_de_104.docx",
+              "sourceModified": "2026-11-25T11:54:37"
+            },
+            {
+              "label": "Bản in mã đề 101",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-101.pdf",
+              "bytes": 228775,
+              "sha256": "546547dfcc5518995808bd4ca9134e2e9e9c9709a8c396062edf14ccf8fd0971",
+              "original": "8.LỊCH SỬ/Ma_de_101.pdf",
+              "sourceModified": "2026-11-25T20:37:29"
+            },
+            {
+              "label": "Bản in mã đề 102",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-102.pdf",
+              "bytes": 228920,
+              "sha256": "63e990ab51cb88c68004161ac8b48781314766616a8e7c11a85979c93a0f18aa",
+              "original": "8.LỊCH SỬ/Ma_de_102.pdf",
+              "sourceModified": "2026-11-25T20:37:45"
+            },
+            {
+              "label": "Bản in mã đề 103",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-103.pdf",
+              "bytes": 228862,
+              "sha256": "88e44fcadc2cf3d63b62493fb4e408d6801170c462c8553d47695562ef1adf69",
+              "original": "8.LỊCH SỬ/Ma_de_103.pdf",
+              "sourceModified": "2026-11-25T20:37:58"
+            },
+            {
+              "label": "Bản in mã đề 104",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/ma-de-104.pdf",
+              "bytes": 229153,
+              "sha256": "265959fac930293ff0f3d225a5ce8b518e75e615096170bc27b14d5860763819",
+              "original": "8.LỊCH SỬ/Ma_de_104.pdf",
+              "sourceModified": "2026-11-25T20:38:16"
+            },
+            {
+              "label": "Bảng đáp án cho app QM (Excel)",
+              "role": "du-lieu",
+              "path": "data/docs/ktdk-lan10-20261129/lich-su/dap-an-excel-qm-2025.xlsx",
+              "bytes": 6552,
+              "sha256": "1d88ccc7c3f9bfb572f68fe8ed142c27ad4263b8e818f9f2e9a251e0059d3576",
+              "original": "8.LỊCH SỬ/Dap_an_excel_app_QM_2025.xlsx",
+              "sourceModified": "2026-11-25T04:45:02"
+            }
+          ]
+        },
+        {
+          "id": "ktpl",
+          "name": "Giáo dục kinh tế và pháp luật",
+          "category": null,
+          "note": "Đề gốc và bốn mã đề 101–104 dạng .docm (có macro), kèm PDF và bảng đáp án Excel.",
+          "fileCount": 10,
+          "bytes": 8810146,
+          "files": [
+            {
+              "label": "Đề gốc",
+              "role": "de-goc",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/de-goc.docm",
+              "bytes": 1598646,
+              "sha256": "2dcbd08ad4be030e37ca79b6ac31a5081ead19f1644ec259afb3c8dadd3e5992",
+              "original": "9.KTPL/De_goc.docm",
+              "sourceModified": "2026-11-21T00:41:10"
+            },
+            {
+              "label": "Mã đề 101",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-101.docm",
+              "bytes": 1597207,
+              "sha256": "369075b47f40e89cf6310fdded15446de6c30c98b4690964abad31e67c145212",
+              "original": "9.KTPL/Ma_de_101.docm",
+              "sourceModified": "2026-11-21T00:41:10"
+            },
+            {
+              "label": "Mã đề 102",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-102.docm",
+              "bytes": 1597395,
+              "sha256": "894dffd8a1df655c9b92c383cb37aca3f7fb34ddd8df6bd246c5b87f30301fa7",
+              "original": "9.KTPL/Ma_de_102.docm",
+              "sourceModified": "2026-11-21T00:41:12"
+            },
+            {
+              "label": "Mã đề 103",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-103.docm",
+              "bytes": 1596981,
+              "sha256": "c3f58395462f9c34d9692f27b24e07ea8de949819d6af0843a853f02fff4bae1",
+              "original": "9.KTPL/Ma_de_103.docm",
+              "sourceModified": "2026-11-21T00:41:12"
+            },
+            {
+              "label": "Mã đề 104",
+              "role": "de-hs",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-104.docm",
+              "bytes": 1598614,
+              "sha256": "95f774013701893095a599866390f3013991e66e47ec664fc898df0fb1da0686",
+              "original": "9.KTPL/Ma_de_104.docm",
+              "sourceModified": "2026-11-21T00:41:12"
+            },
+            {
+              "label": "Bản in mã đề 101",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-101.pdf",
+              "bytes": 203866,
+              "sha256": "b69ee7f0f85031764ab3c5c3671cf03751954d26ca27df8ae8a88aaedeebcd49",
+              "original": "9.KTPL/Ma_de_101.pdf",
+              "sourceModified": "2026-11-25T20:39:04"
+            },
+            {
+              "label": "Bản in mã đề 102",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-102.pdf",
+              "bytes": 203706,
+              "sha256": "ec76a11e4b7fecfa391c65e0d0a73e1fdcba852ee0cc6cea90d49dfaa4444478",
+              "original": "9.KTPL/Ma_de_102.pdf",
+              "sourceModified": "2026-11-25T20:39:28"
+            },
+            {
+              "label": "Bản in mã đề 103",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-103.pdf",
+              "bytes": 203699,
+              "sha256": "efcad9140bef0e2febbcac8a2efc670d0d328e73903d1403f3e1e1c6f27a9df5",
+              "original": "9.KTPL/Ma_de_103.pdf",
+              "sourceModified": "2026-11-25T20:39:49"
+            },
+            {
+              "label": "Bản in mã đề 104",
+              "role": "ban-in",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/ma-de-104.pdf",
+              "bytes": 203644,
+              "sha256": "7eeeade1633f5e9eb817a38ac328d50b4026486abfc24dc8987ce04cc8ac0c47",
+              "original": "9.KTPL/Ma_de_104.pdf",
+              "sourceModified": "2026-11-25T20:40:07"
+            },
+            {
+              "label": "Bảng đáp án cho app QM (Excel)",
+              "role": "du-lieu",
+              "path": "data/docs/ktdk-lan10-20261129/ktpl/dap-an-excel-qm-2025.xlsx",
+              "bytes": 6388,
+              "sha256": "95e736cacd3435d62c64d393d77f1c12f9ad721c67006815e6e6ccc350ba56db",
+              "original": "9.KTPL/Dap_an_excel_app_QM_2025.xlsx",
+              "sourceModified": "2026-11-20T14:13:22"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "level": "info",
+          "text": "Tệp giữ nguyên nội dung; chỉ đổi tên sang ASCII để URL ổn định. Tên gốc nằm ở trường original."
+        },
+        {
+          "level": "info",
+          "text": "Kho công khai có cả đáp án và bảng chấm. Cân nhắc trước khi chia sẻ rộng ngoài phạm vi lớp."
+        },
+        {
+          "level": "warning",
+          "text": "Môn KTPL: tệp .docm có macro. Chỉ mở từ nguồn tin cậy và giữ Protected View."
+        },
+        {
+          "level": "warning",
+          "text": "Môn Hóa: nguồn chỉ có DOCX cho mã 101; mã 102–104 chỉ có PDF."
+        },
+        {
+          "level": "warning",
+          "text": "Môn Ngữ văn: tên tệp gốc ghi “Lần 9” và ngày 28.11.26; nội dung giữ nguyên theo nguồn."
+        }
+      ]
+    }
+  ]
+}
