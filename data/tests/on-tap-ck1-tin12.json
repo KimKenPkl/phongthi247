@@ -1,0 +1,688 @@
+{
+ "schema": 1,
+ "id": "on-tap-ck1-tin12",
+ "title": "Đề cương ôn tập cuối kì 1 – Tin học 12 (2026–2027)",
+ "subject": "Tin học 12 – Bài 8 đến Bài 16: Định dạng văn bản · Danh sách & bảng · Liên kết · Đa phương tiện & khung nội tuyến · Biểu mẫu · CSS · Màu sắc · Định dạng khung",
+ "code": "TIN12-CK1",
+ "hasPassword": false,
+ "durationMin": 60,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": true,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.25
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "43 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "8 câu. Mỗi câu có 4 ý a), b), c), d) – tại mỗi ý chọn Đúng hoặc Sai.",
+   "points": "1 ý đúng 0,10 – 2 ý 0,25 – 3 ý 0,50 – đủ 4 ý 1,00 (QĐ 764/QĐ-BGDĐT 2024). Có ý chọn sai ở bất kỳ ý nào thì không được điểm của ý đó."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Trong HTML, thuộc tính của thẻ được viết ở vị trí nào dưới đây?",
+   "options": [
+    "Trong thẻ bắt đầu, sau tên thẻ.",
+    "Trong thẻ kết thúc, sau dấu /.",
+    "Giữa hai thẻ, trước nội dung thẻ.",
+    "Trước tên thẻ, ngay sau dấu &lt;."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Thẻ nào sau đây dùng để định dạng tiêu đề chính (mức quan trọng cao nhất) của văn bản?",
+   "options": [
+    "&lt;h6&gt;",
+    "&lt;p&gt;",
+    "&lt;h1&gt;",
+    "&lt;div&gt;"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Trong các thẻ HTML sau, thẻ nào thuộc nhóm phần tử nội tuyến (inline), không tự động bắt đầu trên dòng mới?",
+   "options": [
+    "&lt;span&gt;",
+    "&lt;div&gt;",
+    "&lt;section&gt;",
+    "&lt;p&gt;"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Trong thuộc tính style của HTML, thuộc tính CSS nào được sử dụng để thiết lập họ phông chữ cho văn bản?",
+   "options": [
+    "font-style",
+    "font-size",
+    "font-type",
+    "font-family"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Phương án nào sau đây chỉ ra đúng đoạn mã HTML dùng để đưa tiêu đề &quot;Lịch sử phát triển của HTML&quot; ra giữa trang?",
+   "options": [
+    "&lt; h1 style=&quot;text-align:center&quot; &gt;Lịch sử phát triển của HTML&lt; /h1 &gt;",
+    "&lt; h1 style=&quot;text-position:center&quot; &gt;Lịch sử phát triển của HTML&lt; /h1 &gt;",
+    "&lt; h1 style=&quot;vertical-align:center&quot; &gt;Lịch sử phát triển của HTML&lt; /h1 &gt;",
+    "&lt; h1 style=&quot;text-decoration&quot; &gt;Lịch sử phát triển của HTML&lt; /h1 &gt;"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Phương án nào sau đây chỉ ra đúng điểm khác nhau cơ bản giữa phần tử &lt;div&gt; và thẻ &lt;span&gt; ?",
+   "options": [
+    "&lt;div&gt; hiển thị trên cùng dòng, &lt;span&gt; bắt đầu trên dòng mới.",
+    "&lt;div&gt; chỉ chứa văn bản, &lt;span&gt; chỉ chứa hình ảnh.",
+    "&lt;div&gt; dùng để in đậm chữ, &lt;span&gt; dùng để in nghiêng chữ.",
+    "&lt;div&gt; là khối bắt đầu trên dòng mới, &lt;span&gt; hiển thị trên cùng dòng."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Phương án nào sau đây nêu đúng lí do vì sao nên dùng các thẻ &lt;h1&gt;…&lt;h6&gt; để định dạng tiêu đề thay vì chỉ dùng thẻ &lt;p&gt; rồi chỉnh cỡ chữ?",
+   "options": [
+    "Vì đây là cách duy nhất để làm chữ trên trang web to hơn.",
+    "Vì trình duyệt và công cụ tìm kiếm dùng chúng để xác định cấu trúc trang.",
+    "Vì các thẻ này giúp trang web tải nhanh hơn các thẻ khác.",
+    "Vì các thẻ này cho phép đặt màu chữ mà không cần style."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Để hiển thị công thức Hóa học H2SO4 trên trang web.  Đoạn mã HTML nào sau đây được sử dụng?",
+   "options": [
+    "&lt;p&gt; H &lt;sup&gt; 2 &lt;/sup&gt; SO &lt;sup&gt; 4 &lt;/sup&gt; &lt;/p &gt;",
+    "&lt;p&gt; H &lt;small&gt; 2 &lt;/small&gt; SO &lt;small&gt; 4 &lt;/small &gt; &lt;/p &gt;",
+    "&lt;p&gt; H &lt;sub&gt; 2 &lt;/sub&gt; SO &lt;sub&gt; 4 &lt;/sub&gt; &lt;/p &gt;",
+    "&lt;p&gt; H &lt;down&gt; 2 &lt;/down&gt; SO &lt;down&gt; 4 &lt;/down&gt; &lt;/p &gt;"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8: ĐỊNH DẠNG VĂN BẢN</span><br>Trình duyệt hiển thị đoạn mã HTML sau thành mấy đoạn và mấy dòng?<br>&lt;p&gt;Dòng 1&lt;br&gt;Dòng 2&lt;/p&gt;<br>&lt;p&gt;Dòng 3&lt;/p&gt;",
+   "options": [
+    "1 đoạn, 3 dòng.",
+    "2 đoạn, 3 dòng.",
+    "3 đoạn, 3 dòng.",
+    "2 đoạn, 2 dòng."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 9: TẠO DANH SÁCH, BẢNG</span><br>Minh đang thiết kế trang web giới thiệu thực đơn của một quán ăn. Để giúp khách hàng dễ theo dõi, Minh sử dụng danh sách HTML để trình bày các món ăn và dùng CSS để điều chỉnh cách hiển thị danh sách. Một số bạn học sinh đưa ra các nhận định sau:",
+   "statements": [
+    {
+     "text": "Thẻ &lt;ol&gt; được sử dụng để tạo danh sách có thứ tự, trong đó các mục thường được đánh số hoặc đánh kí hiệu theo một trình tự xác định.",
+     "answer": true
+    },
+    {
+     "text": "Thẻ &lt;ul&gt; được sử dụng để tạo danh sách không có thứ tự, trong đó mỗi mục thường được hiển thị bằng một kí hiệu đầu dòng.",
+     "answer": true
+    },
+    {
+     "text": "Thuộc tính CSS list-style-type có thể được sử dụng để thay đổi kiểu kí hiệu đầu dòng của danh sách được tạo bởi thẻ &lt;ul&gt;.",
+     "answer": true
+    },
+    {
+     "text": "Minh muốn hiển thị các món ăn theo thứ tự từ 1 đến 5 và không muốn số thứ tự được tự động thay đổi khi thêm hoặc xóa món ăn, vì vậy Minh nên sử dụng &lt;ol&gt; kết hợp với các thẻ &lt;li&gt; và khai báo cố định số thứ tự cho từng món.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 9: TẠO DANH SÁCH, BẢNG</span><br>Cô giáo cho các bạn lập bảng điểm trên trang web bằng đoạn mã HTML sau:<br>&lt;table border=&quot;1&quot;&gt;<br>&lt;caption&gt;Bảng điểm&lt;/caption&gt;<br>&lt;tr&gt;<br>&lt;th rowspan=&quot;2&quot;&gt;Họ và tên&lt;/th&gt;<br>&lt;th colspan=&quot;3&quot;&gt;Điểm thi&lt;/th&gt;<br>&lt;/tr&gt;<br>&lt;tr&gt;<br>&lt;td&gt;Toán&lt;/td&gt;&lt;td&gt;Vật lí&lt;/td&gt;&lt;td&gt;Hóa học&lt;/td&gt;<br>&lt;/tr&gt;<br>&lt;tr&gt;<br>&lt;td&gt;An&lt;/td&gt;&lt;td&gt;9&lt;/td&gt;&lt;td&gt;8&lt;/td&gt;&lt;td&gt;7&lt;/td&gt;<br>&lt;/tr&gt;<br>&lt;/table&gt;<br>Một số bạn học nhận xét về đoạn HTML trên như sau:",
+   "statements": [
+    {
+     "text": "Thẻ &lt;caption&gt; được đặt ngay sau thẻ &lt;table&gt; để tạo tiêu đề cho bảng.",
+     "answer": true
+    },
+    {
+     "text": "Thẻ &lt;td&gt; dùng để tạo ô tiêu đề của bảng, còn thẻ &lt;th&gt; dùng để tạo ô dữ liệu.",
+     "answer": false
+    },
+    {
+     "text": "Ô “Họ và tên” được gộp hai hàng liên tiếp, ô “Điểm thi” được gộp ba cột liên tiếp.",
+     "answer": true
+    },
+    {
+     "text": "Bảng trên có tổng cộng 3 cột vì hàng đầu tiên chỉ có hai ô.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Trong HTML, thẻ nào sau đây dùng để tạo siêu liên kết?",
+   "options": [
+    "&lt;link&gt;",
+    "&lt;href&gt;",
+    "&lt;img&gt;",
+    "&lt;a&gt;"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Liên kết từ một trang web tới một trang web khác trên Internet được gọi là loại liên kết gì dưới đây?",
+   "options": [
+    "Liên kết trong.",
+    "Liên kết ngoài.",
+    "Mã định danh đoạn.",
+    "Đường dẫn tương đối."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Thuộc tính nào sau đây của thẻ &lt;a&gt; dùng để xác định đường dẫn liên kết?",
+   "options": [
+    "src",
+    "Href",
+    "link",
+    "target"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Thuộc tính nào sau đây của thẻ &lt;a&gt; dùng để mở liên kết trong một cửa sổ hoặc tab mới?",
+   "options": [
+    "target=&quot;_blank&quot;",
+    "href=&quot;_blank&quot;",
+    "rel=&quot;_blank&quot;",
+    "window=&quot;_blank&quot;"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Phương án nào sau đây chỉ ra đúng đoạn mã HTML dùng để tạo liên kết tới trang web https://www.google.com/?",
+   "options": [
+    "&lt;a url=&quot;https://www.google.com/&quot;&gt; Google &lt;/a&gt;",
+    "&lt;a href=&quot;https://www.google.com/&quot;&gt; Google &lt;/a&gt;",
+    "&lt;a link=&quot;https://www.google.com/&quot;&gt; Google &lt;/a&gt;",
+    "&lt;a domain=&quot;https://www.google.com/&quot; &gt; Google &lt;/a&gt;"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Phương án nào sau đây giải thích đúng lí do vì sao khi tạo liên kết tới một trang web trên máy chủ khác thì phải dùng đường dẫn tuyệt đối?",
+   "options": [
+    "Vì đường dẫn tương đối không được phép dùng trong thuộc tính href.",
+    "Vì cần địa chỉ đầy đủ gồm giao thức và tên miền để xác định tài liệu.",
+    "Vì đường dẫn tuyệt đối ngắn gọn, dễ viết hơn đường dẫn tương đối.",
+    "Vì đường dẫn tuyệt đối chỉ cần tên tệp mà không cần tên miền."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Đoạn mã &lt;a href=&quot;#CLBTT&quot;&gt;Theo dõi lịch&lt;/a&gt; có tác dụng gì sau đây?",
+   "options": [
+    "Nháy chuột sẽ chuyển tới phần tử có id=&quot;CLBTT&quot; trong cùng trang.",
+    "Nháy chuột sẽ mở tệp có tên CLBTT trong cùng thư mục.",
+    "Nháy chuột sẽ mở trang web có địa chỉ CLBTT trên Internet.",
+    "Tạo ra phần tử có id=&quot;CLBTT&quot; tại chỗ đặt liên kết."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 10: TẠO LIÊN KẾT</span><br>Cho đoạn mã HTML sau: &lt;img src=&quot;images/anh1.jpg&quot;&gt;<br>Để trình duyệt hiển thị đúng hình ảnh được chỉ định, điều kiện nào sau đây phải được bảo đảm?",
+   "options": [
+    "Tệp anh1.jpg được đặt trong thư mục images cùng cấp với tệp HTML.",
+    "Tệp anh1.jpg có dung lượng không vượt quá 1 MB và đúng định dạng ảnh.",
+    "Tệp anh1.jpg có kích thước 800 × 600 pixel và được lưu trên máy tính.",
+    "Tệp anh1.jpg có tên trùng với tên của tệp HTML và được đặt cùng thư mục."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Thẻ nào sau đây dùng để chèn ảnh vào trang web?",
+   "options": [
+    "&lt;src&gt;",
+    "&lt;img&gt;",
+    "&lt;pic&gt;",
+    "&lt;photo&gt;"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Trong các thuộc tính của thẻ &lt;img&gt;, thuộc tính bắt buộc dùng để chỉ đường dẫn tới tệp ảnh là gì?",
+   "options": [
+    "alt",
+    "width",
+    "height",
+    "src"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Thuộc tính nào sau đây không có trong thẻ &lt;audio&gt;?",
+   "options": [
+    "controls",
+    "Autoplay",
+    "Poster",
+    "src"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Thuộc tính alt của thẻ &lt;img&gt; có tác dụng gì dưới đây?",
+   "options": [
+    "Thiết lập kích thước hiển thị của ảnh theo đơn vị pixel.",
+    "Chỉ đường dẫn tới tệp ảnh cần chèn vào trang web.",
+    "Cung cấp văn bản thay thế khi việc hiển thị ảnh bị lỗi.",
+    "Cho phép ảnh tự động hiển thị ngay khi trang tải xong."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Khi chỉ đặt giá trị cho thuộc tính width mà không đặt height, trình duyệt hiển thị ảnh như thế nào sau đây?",
+   "options": [
+    "Chiều cao được đặt bằng chiều rộng nên ảnh luôn là hình vuông.",
+    "Chiều cao giữ nguyên kích thước gốc nên ảnh có thể bị kéo giãn.",
+    "Trình duyệt báo lỗi và không hiển thị ảnh trên trang web.",
+    "Chiều cao được tính theo tỉ lệ của ảnh gốc để ảnh không bị méo."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Phát biểu nào sau đây mô tả đúng chức năng của thuộc tính autoplay trong thẻ &lt;video&gt;?",
+   "options": [
+    "Video tự động bắt đầu phát khi trang web được tải và trình duyệt cho phép.",
+    "Video tự động phát kèm âm thanh ngay sau khi trang web được tải.",
+    "Video tự động phát lại liên tục từ đầu sau mỗi lần phát kết thúc.",
+    "Video chỉ bắt đầu phát sau khi người dùng thực hiện thao tác trên trang web."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Để chèn tệp âm thanh nhac.mp3 vào trang web, đoạn mã nào sau đây được sử dụng?",
+   "options": [
+    "&lt;audio src=&quot;nhac.mp3&quot;&gt;&lt;/audio&gt;",
+    "&lt;audio href=&quot;nhac.mp3&quot;&gt;&lt;/audio&gt;",
+    "&lt;music src=&quot;nhac.mp3&quot;&gt;&lt;/music&gt;",
+    "&lt;sound src=&quot;nhac.mp3&quot;&gt;&lt;/sound&gt;"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Đoạn mã nào sau đây phù hợp nhất để trình duyệt hiển thị một video với kích thước rộng 640 pixel và cao 360 pixel?",
+   "options": [
+    "&lt;video size=&quot;640x360&quot;&gt;",
+    "&lt;video width=&quot;640&quot; height=&quot;360&quot;&gt;",
+    "&lt;video scale=&quot;640,360&quot;&gt;",
+    "&lt;video resolution=&quot;640x360&quot;&gt;"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB</span><br>Ảnh gốc có kích thước 720 × 450 pixel được chèn bằng đoạn mã &lt;img src=&quot;images/1.png&quot; alt=&quot;chiếc lá&quot; width=&quot;600&quot;&gt;. Ảnh hiển thị trên trang web có kích thước bao nhiêu?",
+   "options": [
+    "600 × 450 pixel.",
+    "720 × 600 pixel.",
+    "720 × 450 pixel.",
+    "600 × 375 pixel."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 12: TẠO BIỂU MẪU</span><br>Để tham gia hội chợ ẩm thực của trường, bạn Mai tạo biểu mẫu đặt hàng trên website của lớp bằng đoạn mã sau:<br>&lt;h2&gt;Đặt hàng&lt;/h2&gt;<br>&lt;form&gt;<br>&lt;label for=&quot;monan&quot;&gt;Tên món ăn&lt;/label&gt;<br>&lt;input id=&quot;monan&quot; type=&quot;text&quot; name=&quot;monan&quot;&gt;<br>&lt;br&gt;<br>&lt;label for=&quot;sl&quot;&gt;Số lượng&lt;/label&gt;<br>&lt;input id=&quot;sl&quot; type=&quot;number&quot; name=&quot;sl&quot;&gt;<br>&lt;/form&gt;<br>Một số bạn có đưa ra các nhận xét về đoạn mã tạo biểu mẫu trên như sau:",
+   "statements": [
+    {
+     "text": "Biểu mẫu web được tạo bởi thẻ &lt;form&gt; và dùng để thu thập dữ liệu từ người dùng.",
+     "answer": true
+    },
+    {
+     "text": "Phần tử input được xác định bởi cặp thẻ &lt;input&gt;…&lt;/input&gt;, bắt buộc phải có thẻ kết thúc.",
+     "answer": false
+    },
+    {
+     "text": "Khi nháy chuột vào nhãn “Tên món ăn”, con trỏ chuột được đưa vào ô nhập có id=&quot;monan&quot;.",
+     "answer": true
+    },
+    {
+     "text": "Nếu bỏ thẻ &lt;br&gt; thì nhãn “Số lượng” vẫn luôn hiển thị trên dòng mới.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 12: TẠO BIỂU MẪU</span><br>Giáo viên Tin học yêu cầu học sinh xây dựng một biểu mẫu khảo sát ý kiến về hoạt động học tập trên trang web của lớp. Biểu mẫu gồm các ô nhập thông tin cá nhân, các lựa chọn về hoạt động yêu thích và nút gửi dữ liệu. Trong quá trình thực hiện, một số học sinh đưa ra các nhận định sau:",
+   "statements": [
+    {
+     "text": "Để tạo ô cho người dùng nhập một dòng văn bản như họ và tên, có thể sử dụng phần tử &lt;input&gt; với thuộc tính type=&quot;text&quot;.",
+     "answer": false
+    },
+    {
+     "text": "Để cho phép người dùng chọn đồng thời nhiều hoạt động học tập yêu thích, có thể sử dụng các phần tử &lt;input&gt; với thuộc tính type=&quot;checkbox&quot;.",
+     "answer": false
+    },
+    {
+     "text": "Nếu nút trong biểu mẫu có chức năng gửi dữ liệu đã nhập đến máy chủ, có thể sử dụng phần tử &lt;input&gt; với type=&quot;submit&quot;.",
+     "answer": false
+    },
+    {
+     "text": "Trong câu hỏi “Bạn thuộc nhóm nào?” và yêu cầu người dùng chỉ được chọn một trong hai lựa chọn “Nam” hoặc “Nữ”, sử dụng hai ô type=&quot;checkbox&quot; là phù hợp vì người dùng có thể chọn một hoặc cả hai lựa chọn.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Cấu trúc tổng quát của một mẫu định dạng CSS gồm hai phần nào sau đây?",
+   "options": [
+    "Thẻ mở và thẻ kết thúc.",
+    "Bộ chọn và vùng mô tả.",
+    "Tên thẻ và nội dung thẻ.",
+    "Tiêu đề và nội dung trang."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Trong vùng mô tả của CSS, các quy định được viết cách nhau bởi dấu nào sau đây?",
+   "options": [
+    "Dấu phẩy (,).",
+    "Dấu hai chấm (:).",
+    "Dấu chấm phẩy (;).",
+    "Dấu chấm (.)."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>CSS viết tắt của từ nào sau đây trong tiếng Anh?",
+   "options": [
+    "Cascading Style Sheets.",
+    "Cascading Script Sheets.",
+    "Color Style Sheets.",
+    "Cascading Style Systems."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Trong cấu trúc CSS, phần nào xác định các thẻ HTML sẽ được áp dụng định dạng?",
+   "options": [
+    "Vùng mô tả.",
+    "Thuộc tính\t.",
+    "Bộ chọn.",
+    "Giá trị."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Cho mẫu định dạng CSS: h1, h2, h3 {color: red;}<br>Phương án nào sau đây nêu đúng ý nghĩa mẫu định dạng trên?",
+   "options": [
+    "Thiết lập chữ màu đỏ chỉ cho các thẻ &lt;h1&gt; trong trang web.",
+    "Thiết lập chữ màu đỏ cho &lt;h3&gt;, còn &lt;h1&gt;, &lt;h2&gt; giữ nguyên.",
+    "Thiết lập khung viền đỏ cho các thẻ &lt;h1&gt;, &lt;h2&gt; và &lt;h3&gt;.",
+    "Thiết lập chữ màu đỏ đồng thời cho các thẻ &lt;h1&gt;, &lt;h2&gt; và &lt;h3&gt;."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Đoạn mã nào sau đây là ví dụ về CSS với nhiều quy định trong vùng mô tả?",
+   "options": [
+    "h1 {color: red;}",
+    "p {text-indent: 15px; color: blue;}",
+    "div {background: yellow;}",
+    "a {font-size: 14px;}"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Mẫu định dạng CSS nào sau đây dùng để căn lề giữa cho tất cả các thẻ h1?",
+   "options": [
+    "h1 {text-index: center;}",
+    "h1 {text-position: center;}",
+    "h1 {text-indent: center;}",
+    "h1 {text-align: center;}"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Muốn tất cả các đoạn văn bản (thẻ &lt;p&gt;) của trang web có chữ màu xanh (blue), em thiết lập mẫu CSS nào sau đây?",
+   "options": [
+    "p {blue: color;}",
+    "p {color: blue;}",
+    "p (color: blue;)",
+    "color {p: blue;}"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 13: KHÁI NIỆM, VAI TRÒ CỦA CSS</span><br>Cho mẫu CSS sau. Khi áp dụng vào trang web, kết quả hiển thị là gì?<br>p {text-indent: 15px; color: blue;}",
+   "options": [
+    "Dòng đầu mỗi đoạn &lt;p&gt; thụt vào 15 pixel và chữ có màu xanh.",
+    "Mỗi đoạn &lt;p&gt; có khung viền dày 15 pixel và chữ màu xanh.",
+    "Dòng đầu mỗi thẻ &lt;h1&gt; thụt vào 15 pixel và chữ màu xanh.",
+    "Dòng đầu mỗi đoạn &lt;p&gt; thụt vào 15 pixel và nền màu xanh."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 14: ĐỊNH DẠNG VĂN BẢN BẰNG CSS</span><br>Khi thiết kế trang web giới thiệu các hoạt động của câu lạc bộ Tin học, Lan muốn điều chỉnh cỡ chữ của tiêu đề, nội dung mô tả và các thông tin chú thích để trang web dễ đọc trên các thiết bị khác nhau. Lan sử dụng CSS để định dạng văn bản. Một số bạn học sinh đưa ra các nhận định sau:",
+   "statements": [
+    {
+     "text": "Thuộc tính font-size được sử dụng để thiết lập cỡ chữ của văn bản trên trang web.",
+     "answer": true
+    },
+    {
+     "text": "Giá trị của font-size có thể được xác định bằng một số đơn vị tuyệt đối như px và cm..",
+     "answer": true
+    },
+    {
+     "text": "Thuộc tính font-size chỉ chấp nhận các giá trị theo tỉ lệ phần trăm (%), không thể sử dụng các đơn vị như px, em hoặc rem.",
+     "answer": false
+    },
+    {
+     "text": "Khi muốn điều chỉnh cỡ chữ tương đối so với phần tử chứa, Lan có thể sử dụng đơn vị % làm giá trị cho thuộc tính font-size.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 14: ĐỊNH DẠNG VĂN BẢN BẰNG CSS</span><br>Bạn Hoa viết các mẫu CSS sau cho trang web giới thiệu về kĩ thuật chia để trị:<br>&lt;style&gt;<br>h1 {text-align: center !important;}<br>h1 {text-align: left; color: red;}<br>* {text-indent: 1em; color: blue;}<br>&lt;/style&gt;",
+   "statements": [
+    {
+     "text": "Bộ chọn * có độ ưu tiên cao nhất trong các bộ chọn CSS.",
+     "answer": false
+    },
+    {
+     "text": "Từ khóa !important được đặt ngay sau giá trị của thuộc tính cần đánh dấu ưu tiên.",
+     "answer": true
+    },
+    {
+     "text": "Thẻ h1 được căn trái vì quy tắc CSS khai báo sau sẽ ghi đè quy tắc khai báo trước.",
+     "answer": false
+    },
+    {
+     "text": "Thẻ h1 có màu chữ đỏ vì bộ chọn h1 có độ ưu tiên cao hơn bộ chọn *.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Thuộc tính CSS nào sau đây dùng để định dạng màu nền của phần tử?",
+   "options": [
+    "text-color",
+    "border-color",
+    "background-color",
+    "font-color"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Trong hệ màu RGB,  phương án nào sau đây chỉ ra đúng mỗi giá trị R, G, B là số nguyên nằm trong khoảng nào dưới đây?",
+   "options": [
+    "Từ 0 đến 100.",
+    "Từ 0 đến 255.",
+    "Từ 0 đến 360.",
+    "Từ 1 đến 256."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Thuộc tính CSS nào sau đây được sử dụng để định dạng màu chữ?",
+   "options": [
+    "background-color",
+    "Color",
+    "border",
+    "font-color"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Để định dạng tất cả văn bản trong trang web có màu xám. Thuộc tính CSS nào sau đây được sử dụng?",
+   "options": [
+    "background-color: gray;",
+    "border: gray;",
+    "color: gray;",
+    "font-color: gray;"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Khác với thuộc tính color, thuộc tính border có đặc điểm nào sau đây?",
+   "options": [
+    "Chỉ dùng được cho các thẻ h1, h2 và h3 trong trang.",
+    "Không thể kết hợp với màu sắc và độ dày của khung viền.",
+    "Không có tính kế thừa nên không tự áp dụng cho các phần tử con.",
+    "Luôn áp dụng cho mọi phần tử con, cháu của phần tử đó."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Cho mẫu định dạng CSS như sau:<br>h1 {<br>color: red;<br>background: gray;<br>}<br>Phần tử h1 trong mẫu định dạng CSS ở trên được định dạng những thuộc tính nào?",
+   "options": [
+    "Màu chữ, màu nền.",
+    "Màu nền, khung viền.",
+    "Màu chữ, khung viền.",
+    "Màu chữ, màu nền, khung viền."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Cho mẫu định dạng CSS như sau: &lt;style&gt; div p{ color: blue} &lt;/style&gt;<br>Chọn phương án đúng nhất khi nói về tác dụng của mẫu định dạng trong mã CSS ở trên?",
+   "options": [
+    "Áp dụng cho các phần tử p với điều kiện phần tử p phải là con/cháu của div.",
+    "Áp dụng cho các phần tử p với điều kiện phần tử p phải là anh em của div.",
+    "Áp dụng cho các phần tử p với điều kiện phần tử p phải là con của div.",
+    "Áp dụng cho các phần tử p với điều kiện phần tử p phải là cháu của div."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 15: TẠO MÀU CHO CHỮ VÀ NỀN</span><br>Cho đoạn mã HTML sau. Mẫu p &gt; em {color: red;} áp dụng cho phần tử nào sau đây?<br>&lt;p&gt; Ý tưởng do kĩ sư &lt;span&gt;&lt;em&gt; Hakon &lt;/em&gt;&lt;/span&gt;, thiết lập năm 1994 tại &lt;em&gt; CERN &lt;/em&gt;.&lt;/p&gt;",
+   "options": [
+    "Cả hai phần tử em, vì cả hai đều nằm bên trong thẻ p.",
+    "Chỉ phần tử em chứa “Hakon”, vì nó nằm trong thẻ span.",
+    "Không phần tử em nào, vì em không phải là con của p.",
+    "Chỉ phần tử em chứa “CERN”, vì nó là con trực tiếp của p."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 16: ĐỊNH DẠNG KHUNG</span><br>Các phần tử HTML được chia thành hai loại chính là phần tử khối (block level) và phần tử nội tuyến (inline level). Phần tử khối thường bắt đầu từ đầu hàng và kéo dài suốt chiều rộng của trang web, trong khi phần tử nội tuyến chỉ chiếm không gian vừa đủ với nội dung của nó. CSS cho phép thay đổi loại phần tử bằng thuộc tính display. Giá trị none của display sẽ làm ẩn hoàn toàn phần tử trên trang web. Một số bạn học sinh đưa ra các nhận định sau:",
+   "statements": [
+    {
+     "text": "Theo cách phân loại cơ bản, các phần tử HTML được chia thành hai loại chính là phần tử khối và phần tử nội tuyến.",
+     "answer": true
+    },
+    {
+     "text": "Phần tử nội tuyến có thể mở rộng chiếm toàn bộ chiều rộng của trang web giống phần tử khối.",
+     "answer": false
+    },
+    {
+     "text": "Giá trị none trong display chỉ thay đổi kích thước phần tử mà không làm ẩn nó.",
+     "answer": false
+    },
+    {
+     "text": "Có thể thay đổi phần tử từ nội tuyến sang khối bằng cách sử dụng thuộc tính display: block.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 16: ĐỊNH DẠNG KHUNG</span><br>Trang web tin tức của nhà trường dùng mẫu CSS và đoạn mã HTML sau:<br>Một số bạn học sinh đã đưa ra các nhận định về đoạn mã trên như sau:<br><table style=\"border-collapse:collapse;width:100%;font-size:13px\"><tr><td style=\"border:1px solid var(--line);padding:6px;vertical-align:top\"><pre style=\"margin:0;white-space:pre-wrap\">Đoạn mã HTML</pre></td><td style=\"border:1px solid var(--line);padding:6px;vertical-align:top\"><pre style=\"margin:0;white-space:pre-wrap\">Đoạn mã CSS</pre></td></tr><tr><td style=\"border:1px solid var(--line);padding:6px;vertical-align:top\"><pre style=\"margin:0;white-space:pre-wrap\">&lt;p id=&quot;tin1&quot; class=&quot;canhbao&quot;&gt;Tin khẩn&lt;/p&gt;\n&lt;p class=&quot;canhbao&quot;&gt;Cảnh báo&lt;/p&gt;\n&lt;h2 class=&quot;canhbao&quot;&gt;Chú ý&lt;/h2&gt;</pre></td><td style=\"border:1px solid var(--line);padding:6px;vertical-align:top\"><pre style=\"margin:0;white-space:pre-wrap\">.canhbao {color: red;}\n#tin1 {font-size: 150%;}\np.canhbao {font-weight: bold;}</pre></td></tr></table>",
+   "statements": [
+    {
+     "text": "Mã định danh id của phần tử không cần duy nhất trong một trang web.",
+     "answer": false
+    },
+    {
+     "text": "Tên của id và class phân biệt chữ in hoa, in thường.",
+     "answer": true
+    },
+    {
+     "text": "Mẫu p.canhbao áp dụng cho cả ba phần tử trong đoạn mã vì cả ba đều thuộc lớp canhbao.",
+     "answer": false
+    },
+    {
+     "text": "Đoạn “Tin khẩn” có chữ màu đỏ, cỡ chữ 150% và chữ đậm.",
+     "answer": true
+    }
+   ]
+  }
+ ]
+}

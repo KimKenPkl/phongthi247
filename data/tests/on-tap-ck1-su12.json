@@ -1,0 +1,1040 @@
+{
+ "schema": 1,
+ "id": "on-tap-ck1-su12",
+ "title": "Đề cương ôn tập cuối kì 1 – Lịch sử 12 (2026–2027)",
+ "subject": "Lịch sử 12 – Bài 6 đến Bài 9: Cách mạng tháng Tám 1945 · Kháng chiến chống Pháp (1945–1954) · Kháng chiến chống Mỹ (1954–1975) · Bảo vệ Tổ quốc từ sau 1975",
+ "code": "SU12-CK1",
+ "hasPassword": false,
+ "durationMin": 90,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": true,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.25
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "65 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "13 câu. Mỗi câu có 4 ý a), b), c), d) – tại mỗi ý chọn Đúng hoặc Sai.",
+   "points": "1 ý đúng 0,10 – 2 ý 0,25 – 3 ý 0,50 – đủ 4 ý 1,00 (QĐ 764/QĐ-BGDĐT 2024). Có ý chọn sai ở bất kỳ ý nào thì không được điểm của ý đó."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Sự kiện nào sau đây là bối cảnh thế giới dẫn đến Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+   "options": [
+    "Quân Đồng minh tấn công Nhật Bản ở Đại Tây Dương.",
+    "Nhật hoàng tuyên bố đầu hàng Đồng minh không điều kiện.",
+    "Liên Xô tiêu diệt quân Quan Đông của Nhật Bản ở Tây Bắc Trung Quốc.",
+    "Mỹ ném bom nhiệt hạch xuống thành phố Hi-rô-si-ma của Nhật Bản."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Tình hình ở Đông Dương ngay sau khi Nhật Bản đầu hàng quân Đồng minh",
+   "options": [
+    "các địa phương đều đã thực hiện khởi nghĩa từng phần.",
+    "lực lượng vũ trang của Việt Minh đã áp đảo quân của Nhật.",
+    "quân Pháp mất tinh thần, Chính phủ Trần Trọng Kim trở nên bất lực.",
+    "quân Nhật rệu rã, Chính phủ thân Nhật Trần Trọng Kim hoang mang."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Tổ chức nào sau đây được thành lập vào ngày 13-8-1945?",
+   "options": [
+    "Uỷ ban Khởi nghĩa Việt Minh.",
+    "Uỷ ban Khởi nghĩa toàn quốc.",
+    "Mặt trận Dân tộc khởi nghĩa.",
+    "Mặt trận Khởi nghĩa toàn quốc."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Hội nghị toàn quốc của Đảng Cộng sản Đông Dương họp ở Tân Trào (từ ngày 14 - 15/8/1945) đã thông qua kế hoạch nào sau đây?",
+   "options": [
+    "Thống nhất các lực lượng vũ trang.",
+    "Quyết định khởi nghĩa ở Hà Nội.",
+    "Lãnh đạo toàn dân Tổng khởi nghĩa.",
+    "Giải phóng dân tộc trong năm 1945."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Từ ngày 19 đến ngày 25-8-1945, khởi nghĩa lần lượt thắng lợi ở những địa phương nào sau đây?",
+   "options": [
+    "Hà Nội, Huế, Sài Gòn.",
+    "Huế, Sài Gòn, Hà Nội.",
+    "Huế, Hà Nội, Sài Gòn.",
+    "Sài Gòn, Huế, Hà Nội."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Trong cuộc Cách mạng tháng Tám (1945) nhân dân Việt Nam đã giành lại chính quyền từ trong tay kẻ thù nào?",
+   "options": [
+    "Nhật.",
+    "Anh.",
+    "Pháp.",
+    "Mỹ."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Sự kiện nào sau đây đánh dấu nước Việt Nam Dân chủ Cộng hòa được thành lập",
+   "options": [
+    "Hồ Chí Minh đọc Tuyên ngôn độc lập (2/9/1945).",
+    "Đại hội quốc dân họp ở Tân Trào (8/1945).",
+    "Hội nghị đại biểu toàn quốc của Đảng (8/1945).",
+    "Tiến hành Tổng tuyển cử bầu Quốc hội (1/1946)."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Nguyên nhân nào sau đây là nhân tố quyết định dẫn tới thắng lợi của Tổng khởi nghĩa tháng Tám (1945)?",
+   "options": [
+    "Sự lãnh đạo sáng suốt của Đảng.",
+    "Tinh thần đoàn kết quốc tế vô sản.",
+    "Nhật đầu hàng quân Đồng minh.",
+    "Thắng lợi của Hồng quân Liên Xô."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Lực lượng nào sau đây đóng vai trò quyết định đến thắng lợi của Cách mạng tháng Tám (1945)?",
+   "options": [
+    "Vũ trang.",
+    "Chính trị.",
+    "Trí thức.",
+    "Nông dân."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Lực lượng nào sau đây đóng vai trò xung kích, hỗ trợ cho lực lượng chính trị<br>trong Cách mạng tháng Tám năm 1945?",
+   "options": [
+    "Vũ trang.",
+    "Công nhân.",
+    "Trí thức.",
+    "Nông dân."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Đọc đoạn tư liệu sau đây:<br>&quot;Chẳng những giai cấp lao động và nhân dân Việt Nam ta có thể tự hào, mà giai cấp lao động và những dân tộc bị áp bức nơi khác cũng có thể tự hào rằng: Lần này là lần đầu tiên trong lịch sử cách mạng của các dân tộc thuộc địa và nửa thuộc địa, một Đảng mới 15 tuổi đã lãnh đạo cách mạng thành công, đã nắm chính quyền toàn quốc&quot;.<br>(Báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ II của Đảng Cộng sản Việt Nam (1951), trích: Hồ Chí Minh, Toàn tập, Tập 7, NXB Chính trị Quốc gia Sự thật, Hà Nội, 2011, tr.25)",
+   "statements": [
+    {
+     "text": "Thành công của Cách mạng tháng Tám năm 1945 đã đưa Đảng Cộng sản Đông Dương đã trở thành đảng cầm quyền.",
+     "answer": true
+    },
+    {
+     "text": "Giai cấp lao động là lực lượng lãnh đạo của cách mạng giải phóng dân tộc và giải phóng giai cấp.",
+     "answer": false
+    },
+    {
+     "text": "Cách mạng tháng Tám năm 1945 gắn liền với vai trò lãnh đạo của Đảng Cộng sản Đông Dương.",
+     "answer": true
+    },
+    {
+     "text": "Đảng Cộng sản Đông Dương là chính đảng trẻ nhất giành được chính quyền trên cả nước.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 6. CÁCH MẠNG THÁNG TÁM NĂM 1945</span><br>Đọc đoạn tư liệu sau đây:<br>“ Ở Đông Dương ai sẽ tranh thủ được diễn biến tình hình mới sau sự đầu hàng của Nhật hoàng trước quân Đồng minh đây? Đảng Cộng sản Đông Dương là tổ chức duy nhất có chiến lược rành mạch và chiến thuật cụ thể. Nhờ vào máy liên lạc vô tuyến mà Hồ Chí Minh và các đồng chí của ông đã biết tin quân Nhật Đầu hàng. Do đó họ đã nắm lấy thời cơ,…”<br>(P. Bờ-rô-sô, D. Hê-mơ-ri, Đông Dương: một nền thuộc địa nhập nhằng, 1848 - 1954, NXB Thế giới, Hà Nội, 2022, tr.516-519)",
+   "statements": [
+    {
+     "text": "Đảng Cộng sản Đông Dương đã chuẩn bị đầy đủ cho Tổng khởi nghĩa.",
+     "answer": false
+    },
+    {
+     "text": "Đảng Cộng sản Đông Dương là tổ chức xã hội duy nhất dự đoán đúng thời cơ cách mạng.",
+     "answer": false
+    },
+    {
+     "text": "Đảng Cộng sản Đông Dương đã tranh thủ thời cơ thuận lợi để tiến hành lãnh đạo khởi nghĩa.",
+     "answer": true
+    },
+    {
+     "text": "Đảng Cộng sản Đông Dương đã có sự chuẩn bị về chiến lược và chiến thuật cách mạng.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Trong năm đầu sau khi được thành lập, nước Việt Nam Dân chủ Cộng hòa phải đối mặt với khó khăn nào sau đây?",
+   "options": [
+    "Chủ nghĩa phát xít xuất hiện.",
+    "Nguy cơ chiến tranh thế giới.",
+    "Giặc ngoại xâm và nội phản.",
+    "Phát xít Nhật còn mạnh."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Trong những năm 1945-1946, nước Việt Nam Dân chủ Cộng hòa có thuận lợi",
+   "options": [
+    "được các nước Đồng minh thiết lập quan hệ ngoại giao.",
+    "nhân dân quyết tâm bảo vệ chế độ dân chủ cộng hòa.",
+    "được Liên Xô công nhận và đặt quan hệ ngoại giao.",
+    "có sự ủng hộ và giúp đỡ của các nước xã hội chủ nghĩa."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Trong khoảng thời gian từ đầu tháng 9-1945 đến cuối tháng 12-1946, nước Việt Nam Dân chủ Cộng hòa gặp khó khăn, thách thức nào sau đây?",
+   "options": [
+    "Mĩ biến Việt Nam thành tâm điểm của cuộc đối đầu Đông-Tây.",
+    "Chỉ có các nước Đông Âu công khai ủng hộ Việt Nam độc lập.",
+    "Pháp thỏa hiệp với Trung Hoa Dân quốc để cấm vận Việt Nam.",
+    "Các thế lực thù địch câu kết chống phá chính quyền cách mạng."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Ngày 23-9-1945 đã diễn ra sự kiện lịch sử nào sau đây?",
+   "options": [
+    "Pháp mở rộng đánh chiếm các tỉnh Nam kỳ.",
+    "Pháp chính thức xâm lược Việt Nam lần thứ hai.",
+    "Pháp đánh chiếm một số vị trí quan trọng ở Nam bộ.",
+    "Pháp tấn công đoàn mít tinh mừng ngày Độc lập ở Sài Gòn."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Ngay sau Cách mạng tháng Tám năm 1945, nước Việt Nam Dân chủ Cộng hòa phải đối phó với kẻ thù nào sau đây?",
+   "options": [
+    "Thực dân Hà Lan.",
+    "Thực dân Pháp.",
+    "Nicaragoa.",
+    "Braxin."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Sự chủ động của Đảng và Chính phủ Việt Nam trong những năm 1946 - 1947 của cuộc kháng chiến chống thực dân Pháp biểu hiện ở hoạt động",
+   "options": [
+    "chuẩn bị về đường lối kháng chiến.",
+    "ngăn của Pháp triển khai kế hoạch Nava.",
+    "mở chiến dịch Điện Biên Phủ.",
+    "mở cuộc tổng tiến công và nổi dậy."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Sự chủ động của Đảng và Chính phủ Việt Nam trong những năm 1946 - 1947 của cuộc kháng chiến chống thực dân Pháp biểu hiện ở hoạt động",
+   "options": [
+    "phát động toàn quốc kháng chiến.",
+    "ngăn cản Pháp triển khai kế hoạch Nava.",
+    "mở cuộc tổng tiến công và nổi dậy.",
+    "mở chiến dịch Điện Biên Phủ."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Đường lối kháng chiến của cuộc kháng chiến toàn quốc chống thực dân Pháp là",
+   "options": [
+    "tranh thủ sự ủng hộ của nhân loại tiến bộ.",
+    "trường kì kháng chiến nhất định thắng lợi.",
+    "tự lực, toàn dân, toàn diện, lâu dài, từng bước tranh thủ sự ủng hộ của cộng đồng quốc tế.",
+    "toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ sự ủng hộ của quốc tế."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Nhiệm vụ chủ yếu của quân dân Việt Nam trong cuộc chiến đấu chống thực dân Pháp ở các đô thị phía Bắc vĩ tuyến 16 (từ tháng 12-1946 đến tháng 2- 1947) là",
+   "options": [
+    "bảo vệ Hà Nội và các đô thị.",
+    "củng cố hậu phương kháng chiến.",
+    "tiêu diệt toàn bộ sinh lực địch.",
+    "giam chân quân Pháp ở Hà Nội và các đô thị."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Chiến dịch Việt Bắc thu - đông năm 1947 thắng lợi đã",
+   "options": [
+    "xoay đổi toàn bộ cục diện của cuộc kháng chiến chống Pháp.",
+    "tiêu diệt toàn bộ lực lượng quân Pháp tấn công lên Việt Bắc.",
+    "đẩy quân Pháp ở Đông Dương vào thế bị động trên những chiến trường chính.",
+    "làm phá sản hoàn toàn kế hoạch “đánh nhanh, thắng nhanh&quot; của thực dân Pháp, mở ra giai đoạn mới của cuộc kháng chiến."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Chiến dịch nào sau đây được mở ra nhằm khai thông biên giới Việt – Trung?",
+   "options": [
+    "Chiến dịch Việt Bắc thu - đông năm 1947.",
+    "Chiến dịch Điện Biên Phủ năm 1954.",
+    "Chiến dịch Biên giới thu - đông năm 1950.",
+    "Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Về chính trị, trong những năm 1951-1953, ở Việt Nam diễn ra sự kiện nào sau đây?",
+   "options": [
+    "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương.",
+    "Chiến dịch giải phóng Huế-Đà Nẵng.",
+    "Quân giải phóng miền Nam ra đời.",
+    "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân năm 1968."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Đại hội đại biểu toàn quốc lần thứ II của Đảng Cộng sản Đông Dương năm 1951 đã quyết định",
+   "options": [
+    "đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam.",
+    "đưa Đảng ra hoạt động công khai với tên gọi Đảng Cộng sản Việt Nam.",
+    "mở cuộc Tiến công chiến lược Đông - Xuân 1952-1953.",
+    "thành lập Liên minh nhân dân Việt - Xiêm - Lào."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Thắng lợi của cuộc Tiến công chiến lược Đông - Xuân 1953 - 1954 đã",
+   "options": [
+    "khiến toàn bộ quân Pháp ở Đông Dương phải đầu hàng.",
+    "bước đầu làm phá sản kế hoạch Na-va của quân Pháp.",
+    "tạo điều kiện thuận lợi cho cuộc đàm phán tại Hội nghị Pa-ri.",
+    "làm phá sản bước đầu Kế hoạch Na-Va, đồng thời chuẩn bị về vật chất và tinh thần để mở chiến dịch Điện Biên Phủ."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Những chiến dịch lớn trong cuộc kháng chiến chống thực dân Pháp từ năm 1947 đến năm 1954 lần lượt là",
+   "options": [
+    "chiến dịch Việt Bắc, chiến dịch Hạ Lào, chiến dịch Điện Biên Phủ.",
+    "chiến dịch Việt Bắc, chiến dịch Biên giới, chiến dịch Điện Biên Phủ.",
+    "chiến dịch Biên giới, chiến dịch Việt Bắc, chiến dịch Điện Biên Phủ.",
+    "chiến dịch Việt Bắc, chiến dịch Điện Biên Phủ, chiến dịch Biên giới."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Cuộc kháng chiến chống thực dân Pháp thắng lợi đã góp phần",
+   "options": [
+    "làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân cũ.",
+    "làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân mới.",
+    "đưa chủ nghĩa xã hội trở thành hệ thống trên thế giới.",
+    "đưa đến sự sụp đổ của Trật tự thế giới hai cực I-an-ta."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Nội dung nào sau đây phản ánh không đúng về chiến thắng Điện Biên Phủ năm 1954 của Việt Nam?",
+   "options": [
+    "Tạo cơ sở cho việc đàm phán và kí kết Hiệp định Giơ-ne-vơ.",
+    "Làm xoay chuyển cục diện chiến tranh ở Đông Dương.",
+    "Hoàn thành nhiệm vụ “đánh cho Mĩ cút, đánh cho ngụy nhào&quot;.",
+    "Làm phá sản hoàn toàn kế hoạch Nava của thực dân Pháp."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Trong thời kỳ 1945-1954, quân đội và nhân dân Việt Nam đã mở chiến dịch nào để tiêu diệt một tập đoàn cứ điểm của thực dân Pháp ở Đông Dương?",
+   "options": [
+    "Việt Bắc.",
+    "Thượng Lào.",
+    "Điện Biên Phủ.",
+    "Biên giới."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Chiến dịch Điện Biên Phủ năm 1954 của quân dân Việt Nam có điểm khác biệt nào sau đây so với cuộc tiến công chiến lược trong Đông - Xuân 1953-1954?",
+   "options": [
+    "Diễn ra trong bối cảnh lực lượng vũ trang ba thứ quân đã hình thành.",
+    "Có mục tiêu làm thất bại những nỗ lực quân sự của Pháp và can thiệp Mĩ.",
+    "Kết hợp hoạt động quân sự trên mặt trận chính và vùng sau lưng địch.",
+    "Đánh vào nơi mạnh nhất của quân Pháp trên chiến trường Đông Dương."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Nội dung phản ánh đúng tính chất dân chủ của cuộc kháng chiến chống thực dân Pháp (1945-1954) ở Việt Nam",
+   "options": [
+    "một trong những mục tiêu kháng chiến là bảo vệ và xây dựng chế độ mới.",
+    "chấm dứt sự bóc lột của giai cấp địa chủ ở các vùng căn cứ du kích.",
+    "từng bước xóa bỏ các giai cấp bóc lột trong suốt cuộc kháng chiến.",
+    "hoàn thành mục tiểu &quot;người cày có ruộng” ở vùng tự do trong kháng chiến."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Đọc đoạn tư liệu sau:<br>“Sự lớn mạnh của Việt Nam Dân chủ Cộng hòa đã làm rạn nứt và bẻ gãy hệ thống phòng thủ của phía Pháp ở vùng biên giới Việt- Trung mà chiến thắng Biên giới thu - đông năm 1950 là chiến thắng có tính quyết định. Lần đầu tiên quân đội Việt Nam Dân chủ Cộng hòa mở chiến dịch tiến công lớn vào một tuyển phòng thủ mạnh của đối phương, tiêu diệt được một lực lượng tinh nhuệ của địch, giải phóng một vùng đất đai rộng lớn gồm nhiều địa bàn chiến lược quan trọng.”<br>(Viện Sử học, Lịch sử Việt Nam, Tập 10, NXB Khoa học xã hội, 2017, tr.600)",
+   "statements": [
+    {
+     "text": "Với chiến thắng Biên giới thu - đông năm 1950, quân dân Việt Nam đã kết thúc thời kì “chiến đấu trong vòng vây”.",
+     "answer": true
+    },
+    {
+     "text": "Thắng lợi của chiến dịch Biên giới thu - đông năm 1950 đã mở ra thời kì đấu tranh ngoại giao trên bàn đàm phán ở Giơ-ne-vơ.",
+     "answer": false
+    },
+    {
+     "text": "Đoạn tư liệu trên đề cập đến một trong những thắng lợi của quân dân Việt Nam trong cuộc kháng chiến chống thực dân Pháp (1945-1954).",
+     "answer": true
+    },
+    {
+     "text": "Thắng lợi của nhân dân ta trong chiến dịch Biên giới thu - đông năm 1950 là minh chứng của đường lối “lấy lực thắng thế”, “lấy ít địch nhiều”.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Đọc đoạn tư liệu sau đây:<br>“Tôi đã hiểu vì sao mọi người đều lựa chọn phương án đánh nhanh,... Lý do chính là e thời gian chuẩn bị kéo dài, địch sẽ tăng thêm quân, tập đoàn cứ điểm ngày càng mạnh, sẽ làm ta mất cơ hội tiêu diệt địch! Nhiều người cho rằng sự xuất hiện lần đầu của lựu pháo và cao xạ sẽ làm quân địch choáng váng. Nhưng chúng ta chỉ có vài ngàn viên đạn! Đặc biệt, mọi người đều tin vào khí thế của bộ đội khi xuất quân, tin vào sức mạnh tinh thần. Nhưng sức mạnh tinh thần cũng có những giới hạn&quot;.<br>(Võ Nguyên Giáp, Điện Biên Phủ - Điểm hẹn lịch sử, NXB Quân đội nhân dân, Hà Nội, 2001, tr. 102)",
+   "statements": [
+    {
+     "text": "Phương án “đánh nhanh, thắng nhanh&quot; được nhiều người ủng hộ và tin tưởng sẽ thắng lợi.",
+     "answer": true
+    },
+    {
+     "text": "Đa số mọi người cho rằng lựu pháo và cao xạ sẽ khiến cho quân Pháp bị bất ngờ.",
+     "answer": true
+    },
+    {
+     "text": "Phương án “đánh nhanh, thắng nhanh&quot; đã bị một số người phản đối.",
+     "answer": false
+    },
+    {
+     "text": "Một số người muốn chuyển sang phương án “đánh chắc, tiến chắc&quot;.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Đọc đoạn tư liệu sau đây:<br>&quot;Lần đầu tiên trong lịch sử, một nước thuộc địa nhỏ yếu đã đánh thắng một nước thực dân hùng mạnh. Đó là một thắng lợi vẻ vang của nhân dân Việt Nam, đồng thời cũng là một thắng lợi vẻ vang của các lực lượng hoà bình, dân chủ và xã hội chủ nghĩa trên thế giới&quot;.<br>(Hồ Chí Minh, Ba mươi năm hoạt động của Đảng, trích trong: Hồ Chí Minh, Toàn tập, Tập 12, NXB Chính trị Quốc gia, Hà Nội, 2011, tr.410)",
+   "statements": [
+    {
+     "text": "Thắng lợi của cuộc kháng chiến chống thực dân Pháp của nhân dân Việt Nam có ý nghĩa to lớn.",
+     "answer": true
+    },
+    {
+     "text": "Lần đầu tiên trong lịch sử, một nước thuộc địa đã tiêu diệt toàn bộ quân đội thực dân.",
+     "answer": false
+    },
+    {
+     "text": "Thắng lợi của cuộc kháng chiến chống thực dân Pháp của nhân dân Việt Nam cho thấy sức mạnh của một nước thuộc địa.",
+     "answer": true
+    },
+    {
+     "text": "Thắng lợi của nhân dân Việt Nam trong cuộc kháng chiến chống thực dân Pháp chính thức đánh đổ chủ nghĩa thực dân trên thế giới.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 7. CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP ( 1945 - 1954)</span><br>Đọc đoạn tư liệu sau đây:<br>“Cuộc cách mạng tháng Tám tuy đã lập nên chế độ Cộng hoà Dân chủ Việt Nam, nhưng chế độ ấy chưa hoàn chỉnh. Cuộc kháng chiến này sẽ mở rộng và củng cố chế độ Cộng hoà Dân chủ và phát triển nó trên nền tảng dân chủ mới. Cho nên cuộc kháng chiến của Việt Nam hiện nay không những có tính chất giải phóng, mà còn có tính chất dân chủ mới.”<br>(Trường Chinh, Cách mạng dân tộc dân chủ nhân dân, Tập 2, NXB Sự thật, Hà Nội, 1975, tr.31)",
+   "statements": [
+    {
+     "text": "“Cuộc kháng chiến này” được đề cập trong đoạn tư liệu trên là cuộc Cách mạng tháng Tám năm 1945 ở Việt Nam.",
+     "answer": false
+    },
+    {
+     "text": "Chế độ dân chủ nhân dân chỉ được xây dựng hoàn chỉnh sau khi cuộc kháng chiến chống thực dân Pháp (1945 – 1954) kết thúc.",
+     "answer": false
+    },
+    {
+     "text": "Đặc điểm của cách mạng Việt Nam thời kì 1945 – 1954 là thực hiện hai nhiệm vụ vừa kháng chiến, vừa kiến quốc dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+     "answer": false
+    },
+    {
+     "text": "Một trong những mục tiêu của cuộc kháng chiến chống thực dân Pháp của nhân dân Việt Nam (1945 – 1954) là xây dựng xã hội mới.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Cuộc kháng chiến chống Mỹ, cứu nước diễn ra trong bối cảnh nào sau đây?",
+   "options": [
+    "Hoà hoãn Đông - Tây trở thành xu thế chủ đạo trong quan hệ quốc tế.",
+    "Trật tự thế giới hai cực I-an-ta từng bước xói mòn về kinh tế.",
+    "Các cuộc chiến tranh cục bộ trên thế giới đã chấm dứt.",
+    "Cục diện đối đầu Đông - Tây diễn ra căng thẳng."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Bối cảnh lịch sử nào sau đây ở trong nước là nguyên nhân dẫn đến bùng nổ cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975)?",
+   "options": [
+    "Việt Nam đã hoàn thành cuộc cách mạng dân tộc dân chủ trong cả nước.",
+    "Miền Bắc giải phóng, tạo điều kiện thực hiện nhiệm vụ cách mạng cả nước.",
+    "Miền Nam dưới ách thống trị của Mỹ và chính quyền Ngô Đình Diệm.",
+    "Phong trào giải phóng dân tộc phát triển mạnh ở Á, Phi, Mỹ La-tinh."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Trong những năm 1958-1960, miền Bắc đã đạt được những thành tựu tiêu biểu",
+   "options": [
+    "cải tạo quan hệ sản xuất, bước đầu phát triển kinh tế - xã hội.",
+    "tiếp tục tiến hành 6 đợt giảm tô, 4 đợt cải cách ruộng đất.",
+    "hoàn thành nhiệm vụ cơ bản là ra sức phát triển công nghiệp, nông nghiệp, củng cố và tăng cường thành phần kinh tế quốc doanh.",
+    "xóa bỏ hoàn toàn mọi áp bức, bất công trong xã hội."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Trong giai đoạn 1954 - 1960, nhân dân miền Nam thực hiện cuộc đấu tranh",
+   "options": [
+    "chống khủng bố, đàn áp, đòi độc lập dân tộc.",
+    "đòi Mỹ và Pháp thực hiện Hiệp định Pa-ri.",
+    "chống chế độ Mỹ - chính quyền Ngô Đình Diệm, giữ gìn và phát triển lực lượng cách mạng.",
+    "chống chính quyền Ngô Đình Diệm, phát triển lực lượng cách mạng trên quy mô lớn."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Trong giai đoạn 1954 - 1960, sự kiện nào sau đây đánh dấu cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công?",
+   "options": [
+    "Thắng lợi của phong trào phá “ấp chiến lược”, chống bình định.",
+    "Thắng lợi của phong trào Đồng Khởi.",
+    "Thắng lợi của cuộc đấu tranh đòi thi hành Hiệp định Giơ-ne-vơ.",
+    "Thắng lợi của phong trào đấu tranh đòi quyền tự do, dân chủ."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Hội nghị lần thứ 15 của Ban Chấp hành Trung ương Đảng Lao động Việt Nam (tháng 1/1959) đã khẳng định",
+   "options": [
+    "sự cần thiết phải sử dụng con đường bạo lực cách mạng ở miền Nam.",
+    "Mỹ và chính quyền Sài Gòn tăng cường khủng bố phong trào cách mạng.",
+    "quân đội Mỹ trực tiếp tham chiến tại chiến trường miền Nam Việt Nam.",
+    "các nước xã hội chủ nghĩa ủng hộ Việt Nam đấu tranh thống nhất đất nước."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Từ thắng lợi của phong trào Đồng khởi đã đưa đến sự ra đời của tổ chức nào sau đây?",
+   "options": [
+    "Quân Giải phóng nhân dân miền Nam Việt Nam.",
+    "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+    "Chính phủ Lâm thời Cộng hoà Việt Nam.",
+    "Chính phủ Liên hiệp miền Nam Việt Nam."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Thắng lợi phong trào “Đồng khởi” (1959 - 1960) ở miền Nam Việt Nam Không có  ý nghĩa nào sau đây?",
+   "options": [
+    "Giáng một đòn nặng nề vào chính sách thực dân mới của Mỹ ở miền Nam.",
+    "Tiếp tục giữ vững và phát huy thế chủ động tiến công của cách mạng miền Nam.",
+    "Mở ra vùng giải phóng rộng lớn, thúc đẩy lực lượng vũ trang phát triển.",
+    "Đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Trong những năm 1961 - 1965, đế quốc Mỹ thực hiện chiến lược chiến tranh nào sau đây ở miền Nam Việt Nam?",
+   "options": [
+    "“Chiến tranh đặc biệt”.",
+    "“Chiến tranh cục bộ”.",
+    "“Việt Nam hóa chiến tranh”.",
+    "“Đông Dương hóa chiến tranh”."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Chiến lược “Chiến tranh đặc biệt” của Mỹ tiến hành ở miền Nam Việt Nam trong những năm 1961-1965 có âm mưu cơ bản là",
+   "options": [
+    "dùng người Việt đánh người Việt.",
+    "đưa quân chư hầu vào miền Nam.",
+    "mở rộng phá hoại miền Bắc.",
+    "dùng người Đông Dương đánh người Đông Dương."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>“Ấp chiến lược” được coi là “xương sống”, “quốc sách” của chiến lược chiến tranh nào sau đây của Mỹ thực hiện ở miền Nam Việt Nam?",
+   "options": [
+    "“Chiến tranh đặc biệt”.",
+    "“Chiến tranh Cục bộ”.",
+    "“Việt Nam hóa chiến tranh”.",
+    "“Đông Dương hóa chiến tranh”."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Trong chiến lược “Chiến tranh đặc biệt” ở miền Nam Việt Nam, Mỹ đã sử dụng các chiến thuật mới nào sau đây?",
+   "options": [
+    "Dồn dân lập “ấp chiến lược”.",
+    "“Trực thăng vận”, “thiết xa vận”.",
+    "Mở các cuộc hành quân “tìm diệt”.",
+    "&quot;bình định&quot; toàn bộ miền Nam."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Trong những năm 1965 - 1968, đế quốc Mỹ thực hiện chiến lược chiến tranh ở miền Nam Việt Nam",
+   "options": [
+    "“Chiến tranh đặc biệt”.",
+    "“Chiến tranh cục bộ”.",
+    "“Việt Nam hóa chiến tranh”.",
+    "“Đông Dương hóa chiến tranh”."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Chiến lược “Chiến tranh cục bộ” của Mỹ được tiến hành",
+   "options": [
+    "chủ yếu bằng quân đội Mỹ, quân các nước Đồng minh của Mỹ.",
+    "chủ yếu bằng quân đội Mỹ, quân các nước đồng minh của Mỹ và quân đội Sài Gòn.",
+    "chủ yếu quân đội Sài Gòn.",
+    "sau khi Mỹ thất bại trong chiến tranh phá hoại miền Bắc."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Cuộc Tổng tiến công và nổi dậy Xuân 1975 trải qua lần lượt 3 chiến dịch lớn là",
+   "options": [
+    "Tây Nguyên, Huế - Đà Nẵng, Hồ Chí Minh.",
+    "Huế, Tây Nguyên - Đà Nẵng, Hồ Chí Minh.",
+    "chiến dịch Đường 14 – Phước Long, Huế - Đà Nẵng, Hồ Chí Minh.",
+    "Đà Nẵng, Tây Nguyên, Hồ Chí Minh."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam giành thắng lợi gắn liền với",
+   "options": [
+    "tinh thần chiến đấu của của nhân dân Đông Nam Á.",
+    "sự ủng hộ, giúp đỡ to lớn của các nước xã hội chủ nghĩa.",
+    "sự ủng hộ, giúp đỡ to lớn của nhân dân các nước Đông Nam Á.",
+    "sự phối hợp chiến đấu của quân đội các nước Đông Nam Á."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Bối cảnh thế giới tác động đến cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam là",
+   "options": [
+    "Liên Xô và Trung Quốc là cường quốc công nghiệp đứng đầu thế giới.",
+    "phong trào giải phóng dân tộc ở châu Phi, Mỹ La-tinh rơi vào thoái trào.",
+    "xu thế toàn cầu hóa tác động mạnh mẽ đến các quốc gia trên thế giới.",
+    "Quan hệ giữa các nước lớn có nhiều diễn biến phức tạp."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Nội dung nào sau đây không phải là kết quả và thắng lợi của quân dân miền Nam trong chiến đấu chống chiến lược “Chiến tranh đặc biệt” của Mỹ?",
+   "options": [
+    "Chiến thắng Ấp Bắc, Bình Giã, Ba Gia, Đồng Xoài.",
+    "Hệ thống ấp chiến lược của Mỹ ở đô thị bị phá huỷ.",
+    "Phong trào đấu tranh chính trị ở các đô thị phát triển mạnh.",
+    "Làm phá sản “quốc sách” lập “ấp chiến lược”của Mỹ."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Nội dung nào sau đây không phải là thành tựu của miền Bắc giai đoạn 1973-1975?",
+   "options": [
+    "Khôi phục các cơ sở kinh tế, hệ thống thuỷ nông, giao thông vận tải.",
+    "Chiến đấu chống chiến tranh phá hoại lần thứ hai của không quân Mỹ.",
+    "Sản xuất nông nghiệp, công nghiệp có một số ngành vượt mức năm 1971.",
+    "Tăng cường chi viện cho chiến trường miền Nam, Lào, Cam-pu-chia."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Nhận xét nào sau đây phản ánh không đúng ý nghĩa cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 của quân dân miền Nam Việt Nam?",
+   "options": [
+    "Góp phần bảo vệ công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc.",
+    "Mở ra bước ngoặt quan trọng của cuộc kháng chiến chống Mĩ, cứu nước.",
+    "Buộc đế quốc Mĩ phải chấp nhận một giải pháp về ngoại giao với Việt Nam.",
+    "Đưa đấu tranh ngoại giao trở thành mặt trận quyết định của cuộc kháng chiến."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Cho đoạn tư liệu sau đây:<br>“...Từ tháng 4-1972, giặc Mỹ tiến hành bắn phá miền Bắc lần thứ hai với quy mô lớn và thủ đoạn thâm độc, tàn bạo hơn. Địch phong tỏa bờ biển, hải cảng và đến cuối năm 1972, dùng máy bay chiến lược B52 ném bom hủy diệt Hà Nội, Hải Phòng và nhiều nơi khác trên miền Bắc.<br>Bằng ý chí kiên cường, dũng cảm, mưu trí, sáng tạo, quân và dân miền Bắc đã bắn rơi hàng trăm máy bay địch. Đặc biệt với chiến thắng 12 ngày đêm tháng 12 năm 1972, quân dân miền Bắc đã bắn rơi 34 máy bay chiến lược B52 của địch. Thắng lợi của “Điện Biên Phủ trên không” của quân và dân miền Bắc cùng thắng lợi trên chiến trường miền Nam. Mỹ phải ký hiệp định Paris tháng 1-1973 về chấm dứt chiến tranh lập lại hòa bình ở Việt Nam. Công cuộc xây dựng miền Bắc, đấu tranh thống nhất nước nhà chuyển sang thời kỳ mới”.<br>(Nguyễn Quang Ngọc, Tiến trình Lịch sử Việt Nam, \tNXB Giáo Dục, tr.355)",
+   "statements": [
+    {
+     "text": "Chiến thắng “Điện Biên Phủ trên không” tháng 12-1972 là nguyên nhân trực tiếp duy nhất buộc Mĩ phải ký Hiệp định Paris năm 1973.",
+     "answer": false
+    },
+    {
+     "text": "Chiến thắng “Điện Biên Phủ trên không” của quân dân miền Bắc cùng với thắng lợi trên chiến trường miền Nam, đã tạo điều kiện để cách mạng Việt Nam chuyển sang thời kì mới trong sự nghiệp thống nhất đất nước.",
+     "answer": true
+    },
+    {
+     "text": "Đỉnh cao của chiến tranh phá hoại miền Bắc là cuối năm 1972, Mỹ dùng máy bay chiến lược B52 ném bom hủy diệt Hà Nội, Hải Phòng và nhiều nơi khác trên miền Bắc",
+     "answer": true
+    },
+    {
+     "text": "Nhờ sự chuẩn bị tốt cả về tư tưởng và tổ chức quân dân ta ở miền Bắc, đặc biệt là Hà Nội và Hải Phòng đã đánh bại hoàn toàn cuộc tập kích bằng máy bay chiến lược B52 của Mỹ.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Đọc đoạn tư liệu sau đây:<br>“Trong bối cảnh đó, tháng 1 - 1959, Hội nghị lần thứ 15 của Ban Chấp hành Trung ương Đảng được tiến hành tại Hà Nội. Hội nghị phân tích đặc điểm tình hình mâu thuẫn cơ bản và chủ yếu của xã hội miền Nam từ sau kháng chiến chống Pháp kết thúc. Hội nghị chỉ rõ: “Con đường phát triển cơ bản của cách mạng Việt Nam ở miền Nam là khởi nghĩa giành chính quyền về tay nhân dân. Theo tình hình cụ thể và yêu cầu hiện nay của cách mạng thì con đường đó là lấy sức mạng của quần chúng, dựa vào lực lượng chính trị của quần chúng là chủ yếu, kết hợp với lực lượng vũ trang để đánh đổ quyền thống trị của đế quốc và phong kiến, dựng lên chính quyền cách mạng của nhân dân”.”.<br>(Lê Mậu Hãn (Chủ biên), Đại cương Lịch sử Việt Nam, tập 3, NXB Giáo dục,<br>tr.165)",
+   "statements": [
+    {
+     "text": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam diễn ra vào tháng 1 - 1959, tại Hà Hội.",
+     "answer": true
+    },
+    {
+     "text": "Phương pháp cách mạng của nhân dân miền Nam là sử dụng bạo lực cách mạng để đánh đổ Mỹ và chính quyền Ngô Đình Diệm.",
+     "answer": true
+    },
+    {
+     "text": "Phương thức đấu tranh cơ bản của cách mạng miền Nam là đấu tranh chính trị là chủ yếu kết hợp với đấu tranh vũ trang.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệm vụ của cách mạng miền Nam là đánh đổ quyền thống trị của đế quốc, tư sản dựng lên chính quyền cách mạng của nhân dân.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>Đọc đoạn tư liệu sau đây:<br>“Trong suốt 21 năm kháng chiến chống Mỹ, cứu nước, miền Bắc luôn giữ vai trò là hậu<br>phương lớn của tiền tuyến lớn miền Nam. Hậu phương miền Bắc không chỉ là nơi cung cấp<br>sức người, sức của, vũ khí, lương thực, thuốc men mà còn là nguồn cổ vũ tinh thần to lớn cho<br>đồng bào và chiến sĩ miền Nam. Dù phải trực tiếp đương đầu và đánh thắng hai cuộc chiến<br>tranh phá hoại bằng không quân và hải quân cực kì ác liệt của đế quốc Mỹ, miền Bắc vẫn<br>vững vàng;vừa sản xuất, vừa chiến đấu, hoàn thành xuất sắc nghĩa vụ hậu phương với tinh<br>thần: Thóc không thiếu một cân, quân không thiếu một người, góp phần quyết định vào thắng<br>lợi trọn vẹn của sự nghiệp giải phóng miền Nam, thống nhất đất nước.”<br>(Nguồn: Tổng hợp từ Giáo trình Lịch sử Đảng Cộng sản Việt Nam, NXB Chính trị quốc gia Sự thật, 2021, tr. 228 và SGK Lịch sử 12, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2024, Bài 8, tr. 47–52)<br>chiến trường miền Nam.",
+   "statements": [
+    {
+     "text": "Đoạn tư liệu trên phản ánh vai trò của hậu phương miền Bắc đối với tiền tuyến miền Nam trong cuộc kháng chiến chống Mỹ, cứu nước (1954–1975).",
+     "answer": true
+    },
+    {
+     "text": "Trong những năm 1954–1975, miền Bắc chỉ tập trung làm nhiệm vụ chi viện sức người, sức của cho miền Nam mà không phải trực tiếp chiến đấu chống lại quân đội Mỹ.",
+     "answer": false
+    },
+    {
+     "text": "Việc miền Bắc thực hiện thắng lợi nhiệm vụ cách mạng xã hội chủ nghĩa và đánh bại hai cuộc chiến tranh phá hoại của Mỹ đã tạo điều kiện vững chắc để chi viện hiệu quả cho",
+     "answer": true
+    },
+    {
+     "text": "Thực tiễn xây dựng và bảo vệ hậu phương miền Bắc (1954–1975) để lại bài học kinh nghiệm sâu sắc cho công cuộc xây dựng và bảo vệ Tổ quốc hiện nay là phải luôn kết hợp chặt chẽ giữa phát triển kinh tế với củng cố quốc phòng, an ninh.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 8. CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954-1975)</span><br>“Thắng lợi vĩ đại của cuộc kháng chiến chống Mỹ, giải phóng miền Nam đã kết thúc 21 năm chiến đấu chống đế quốc Mỹ xâm lược (tính từ năm 1954) và 30 năm chiến tranh giải phóng dân tộc và bảo vệ Tổ quốc (tính từ năm 1945), chấm dứt vĩnh viễn ách thống trị kéo dài hơn một thế kỉ của chủ nghĩa thực dân trên đất nước ta. Trên cơ sở đó, hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân trong cả nước, thống nhất đất nước.&quot;<br>(Nguồn: Sách giáo khoa Lịch sử 12, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2024, Bài 8, tr. 53)<br>(1954 – 1975).",
+   "statements": [
+    {
+     "text": "Đoạn tư liệu trên đề cập đến ý nghĩa lịch sử của cuộc kháng chiến chống Mỹ, cứu nước",
+     "answer": false
+    },
+    {
+     "text": "Thắng lợi của cuộc kháng chiến chống Mỹ đã chấm dứt hoàn toàn sự tồn tại của chủ nghĩa thực dân trên toàn thế giới.",
+     "answer": false
+    },
+    {
+     "text": "Cuộc kháng chiến chống Mỹ thắng lợi đã mở ra kỉ nguyên mới cho dân tộc Việt Nam: cả nước độc lập, thống nhất và đi lên chủ nghĩa xã hội.",
+     "answer": true
+    },
+    {
+     "text": "Thực tiễn 30 năm chiến tranh giải phóng dân tộc (1945 – 1975) cho thấy sức mạnh đại đoàn kết toàn dân tộc là nhân tố hàng đầu tạo nên mọi thắng lợi của cách mạng Việt Nam.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Cuộc chiến tranh bảo vệ Tổ quốc từ sau tháng 4-1975 diễn ra trong bối cảnh nào sau đây?",
+   "options": [
+    "Chiến tranh lạnh ở giai đoạn đỉnh cao, quan hệ Mỹ - Trung căng thẳng.",
+    "Xu thế đa cực đã xác lập, quan hệ Mỹ - Xô - Trung trở lại bình thường.",
+    "Chiến tranh lạnh kết thúc, quan hệ giữa các nước lớn có nhiều biến động và ngày càng phức tạp.",
+    "Xu thế hoà hoãn Đông - Tây tiếp tục diễn ra, quan hệ giữa các nước lớn có nhiều yếu tố phức tạp."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Nội dung phản ánh đúng bối cảnh trong nước thuận lợi để tiến hành các cuộc đấu tranh bảo vệ Tổ quốc ở Việt Nam từ sau tháng 4-1957",
+   "options": [
+    "đất nước đã hoàn thành công nghiệp hóa, hiện đại hóa.",
+    "đất nước đã đặt quan hệ ngoại giao với tất cả các nước.",
+    "đất nước chuyển sang giai đoạn độc lập và thống nhất.",
+    "xu thế hòa hoãn Đông - Tây tiếp tục diễn ra mạnh mẽ."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Sau khi lên nắm chính quyền, chính quyền Pôn Pốt ở Campuchia đã có hoạt động nào sau đây đối với Việt Nam?",
+   "options": [
+    "Tiến hành khiêu khích và lấn chiếm lãnh thổ.",
+    "Giúp Việt Nam hàn gắn vết thương chiến tranh.",
+    "Giúp Việt Nam đánh bại quân Trung Quốc.",
+    "Tiến hành cấm vận nền kinh tế của Việt Nam."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Quân đội nhân dân Việt Nam đã hành động như thế nào trước cuộc tấn công của quân Pôn Pốt cuối năm 1978?",
+   "options": [
+    "Mở các cuộc phản công và dừng lại ở biên giới Việt Nam - Cam-pu-chia.",
+    "Tổ chức phản công, đánh bật lực lượng Pôn Pốt ra khỏi lãnh thổ.",
+    "Đàm phán ngoại giao, lên án hành động xâm lược của Pôn Pốt.",
+    "Tích cực đấu tranh chính trị và đấu tranh ngoại giao."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Khi quân đội Trung Quốc tấn công lãnh thổ Việt Nam năm 1979, nhiều trận chiến đã diễn ra quyết liệt ở",
+   "options": [
+    "Cao Bằng, Bắc Cạn, Điện Biên.",
+    "Cao Bằng, Lạng Sơn, Lào Cai.",
+    "Lào Cai, Quảng Ninh, Hải Phòng.",
+    "Lào Cai, Lạng Sơn, Sơn La."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Trong quá trình bảo vệ chủ quyền quốc gia ở Biển Đông, Việt Nam đã luôn kiên định con đường",
+   "options": [
+    "bảo vệ vững chắc chủ quyền và lợi ích khu vực.",
+    "đấu tranh bằng mọi biện pháp, không đàm phán.",
+    "đấu tranh bằng các biện pháp phù hợp với luật pháp quốc tế.",
+    "bảo vệ hoà bình, phù hợp với luật pháp khu vực và quốc tế."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Về quản lý hành chính trên Biển Đông, Chính phủ Việt Nam có hành động nào sau đây vào năm 1982?",
+   "options": [
+    "Thành lập huyện đảo Hoàng Sa và Trường Sa.",
+    "Tiến hành tổng tuyển cử trên cả nước và ở đảo.",
+    "Tiến hành vận chuyển lương thực ra Hoàng Sa.",
+    "Tiến hành vận chuyển lương thực ra Trường Sa."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Ngay khi Trung Quốc tấn công vào các đảo thuộc quần đảo Trường Sa, Chính phủ Việt Nam đã có một trong những hành động nào sau đây?",
+   "options": [
+    "Tổ chức hạm đội để chiếm lại.",
+    "Thông báo cho Liên Hợp quốc.",
+    "Ra lệnh Tổng động viên cả nước.",
+    "Xin viện trợ khẩn cấp từ Liên Xô."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Nội dung nào sau đây không phản ánh đúng về cuộc chiến tranh bảo vệ biên giới phía Bắc (1979 - 1989)?",
+   "options": [
+    "Nhiều trận chiến đã diễn ra quyết liệt ở Cao Bằng, Lạng Sơn, Lào Cai.",
+    "Toàn bộ lực lượng quân đội chính quy được huy động lên biên giới.",
+    "Dư luận trong nước phản đối mạnh mẽ hành động xâm lược của Trung Quốc.",
+    "Quân dân sáu tỉnh biên giới phía Bắc đã đứng lên chiến đấu."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Địa bàn nào sau đây là một trong những mặt trận quyết liệt nhất trong cuộc chiến đấu bảo vệ Tổ quốc ở vùng biên giới phía Bắc (1979 - 1989) của quân dân Việt Nam?",
+   "options": [
+    "Thổ Chu.",
+    "Vị Xuyên.",
+    "Tây Ninh.",
+    "Hà Tiên."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Hiện nay, Việt Nam đang tích cực thúc đẩy việc thực hiện",
+   "options": [
+    "Tuyên bố ứng xử của các bên ở biển Đông (DOC).",
+    "tiến hành chiến tranh xâm lược ở Đông Nam Á.",
+    "“Chiến lược toàn cầu” của Mỹ trong bối cảnh mới.",
+    "hợp tác chiến lược toàn diện với tất cả các nước."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Cuộc đấu tranh bảo vệ Tổ quốc của nhân dân Việt Nam từ sau tháng 4 năm 1975 đến cuối những năm 80 của thế kỉ XX có ý nghĩa nào sau đây?",
+   "options": [
+    "Góp phần mở rộng hệ thống xã hội chủ nghĩa ở châu Á.",
+    "Góp phần thiết lập Trật tự thế giới đơn cực.",
+    "Chấm dứt mọi âm mưu chống phá của các thế lực thù địch.",
+    "Góp phần bảo vệ hòa bình, ổn định ở khu vực châu Á và thế giới."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Việc khơi dậy và phát huy tinh thần yêu nước sẽ góp phần",
+   "options": [
+    "tạo thành sức mạnh tổng hợp của dân tộc trong cuộc đấu tranh giành độc lập, tự do và bảo vệ Tổ quốc.",
+    "tạo ra mục tiêu về chính trị, xã hội của các tổ chức, đoàn thể trong xã hội hiện tại.",
+    "đưa đến sự hình thành nhiều tổ chức mặt trận dân tộc có phạm vi rộng rãi.",
+    "đưa đến sự phát triển nhanh chóng về sức mạnh giai cấp và thời đại."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Trong thời kì mới, việc củng cố, tăng cường khối đại đoàn kết dân tộc sẽ góp phần",
+   "options": [
+    "phát huy sức mạnh giai cấp, bảo vệ quyền lợi công dân.",
+    "ổn định xã hội, phát huy sức mạnh của toàn dân.",
+    "ổn định xã hội, phát huy quyền làm chủ cá nhân.",
+    "phát huy nhanh chóng các giá trị di sản văn hoá."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Bài học kinh nghiệm nào sau đây từ cuộc kháng chiến chống Mỹ, cứu nước có thể tiếp tục vận dụng hiệu quả trong công cuộc xây dựng đất nước hiện nay?",
+   "options": [
+    "Kết hợp đấu tranh chính trị với binh vận, địch vận.",
+    "Kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+    "Kết hợp vừa đánh vừa đàm, vừa đàm vừa đánh.",
+    "Kết hợp mặt trận chính diện và sau lưng địch."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Đọc đoạn tư liệu sau đây:<br>“Các bên liên quan chịu trách nhiệm giải quyết các tranh chấp về lãnh thổ và về quyền thực thi luật pháp bằng các phương tiện hòa bình mà không viện đến sự đe dọa hoặc sử dụng vũ lực, thông qua các cuộc tham vấn thân thiện và những cuộc đàm phán bởi các quốc gia có chủ quyền có liên quan trực tiếp, phù hợp với những nguyên tắc được thừa nhận phổ quát của luật pháp quốc tế, kể cả Công ước Liên Hợp Quốc về Luật Biển năm 1982”.<br>(Tuyên bố ứng xử của các bên ở Biển Đông (DOC). (2002). Điều 4.)",
+   "statements": [
+    {
+     "text": "Để đảm bảo an ninh và ổn định cho khu vực, Tuyên bố ứng xử của các bên ở Biển Đông (DOC-2002) kêu gọi các bên tránh xung đột vũ trang.",
+     "answer": false
+    },
+    {
+     "text": "Tuyên bố ứng xử của các bên ở Biển Đông (DOC-2002) là cơ sở quan trọng để xây dựng Công ước Liên hợp quốc về Luật Biển (UNCLOS).",
+     "answer": false
+    },
+    {
+     "text": "Tuyên bố ứng xử của các bên ở Biển Đông (DOC-2002) đã góp phần củng cố và phát triển quan hệ hữu nghị và hợp tác giữa các bên ký kết.",
+     "answer": false
+    },
+    {
+     "text": "Đoạn tư liệu trên đề cập đến văn kiện quan trọng nhất của Việt Nam tham gia kí kết khi tham gia tổ chức quốc tế lớn nhất thế giới.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Đọc đoạn tư liệu sau:<br>“ Cách mạng nước ta đã giành thêm những thắng lợi và thuận lợi mới to lớn và cũng đang đứng trước nhiều khó khăn, thử thách trên bước đường tiến lên. Chúng ta đã liên tiếp chiến thắng oanh liệt trên hai mặt trận biên giới Tây Nam và biên giới phía Bắc, đánh bại hai cuộc chiến tranh xâm lược… bảo vệ độc lập chủ quyền và toàn vẹn lãnh thổ của Tổ quốc, đồng thời tích cực giúp đỡ nhân dân Campuchia nổi dậy, nhanh chóng đánh đổ tập đoàn phản động Pôn Pốt - Yiêng Sari….”<br>(Văn kiện Đảng toàn tập, tập 40, Thông tri của Ban Bí thư số 94 TT/TW, ngày 10/8/1979, NXB Chính trị Quốc Gia, 2005, trang 407)",
+   "statements": [
+    {
+     "text": "Cuộc chiến đấu bảo vệ biên giới Tây Nam và phía Bắc đã bảo vệ độc lập chủ quyền và toàn vẹn lãnh thổ Tổ Quốc Việt Nam.",
+     "answer": true
+    },
+    {
+     "text": "Hai cuộc chiến đấu bảo vệ biên giới Tây Nam và phía Bắc thể hiện sự phối hợp chiến đấu của nhân dân Việt Nam và Liên Xô.",
+     "answer": false
+    },
+    {
+     "text": "Trong cuộc chiến đấu bảo vệ biên giới Tây Nam, nhân dân Việt Nam còn thực hiện nhiệm vụ quốc tế đối với nhân dân Campuchia.",
+     "answer": true
+    },
+    {
+     "text": "Cuộc chiến đấu bảo vệ biên giới Tây Nam và phía Bắc đã góp phần bảo vệ hòa bình ổn định của khu vực Đông Nam Á.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "<span class=\"badge\" style=\"margin-bottom:4px\">Bài 9. ĐẤU TRANH BẢO VỆ TỔ QUỐC TỪ SAU THÁNG 4 NĂM 1975 ĐẾN NAY. MỘT SỐ BÀI HỌC LỊCH SỬ CỦA CÁC CUỘC KHÁNG CHIẾN BẢO VỆ TỔ QUỐC TỪ</span><br>Đọc đoạn tư liệu sau:<br>“ Khối đại đoàn kết toàn dân tuy có phạm vi rộng rãi nhưng lại được tổ chức một cách có hệ thống để phối hợp hành động, do đó sức mạnh của đoàn kết toàn dân được tăng lên gấp bội. Cuộc đấu tranh giải phóng dân tộc đã được toàn dân tiến hành một cách có tổ chức… nên dù trải qua nhiều hi sinh, gian khổ lâu dài, nhưng cuối cùng đã giành được thắng lợi”.<br>( Lê Hữu Nghĩa - Chủ biên, Những bài học kinh nghiệm của cách mạng Việt Nam, NXB Chính trị quốc gia, tr 159-160).<br>...HẾT....<br>*Lưu ý: Ngoài các câu hỏi trên, các em cần đọc thêm SGK lịch sử 12 và tài liệu tham khảo khác liên quan đến bài 1 đến bài 9.",
+   "statements": [
+    {
+     "text": "Đoạn tư liệu trên đề cập về sức mạnh của khối đại đoàn kết toàn dân.",
+     "answer": true
+    },
+    {
+     "text": "Xây dựng khối đại đoàn kết toàn dân tộc là yếu tố căn bản đưa đến sự thắng lợi của cách mạng giải phóng dân tộc.",
+     "answer": true
+    },
+    {
+     "text": "Một biện pháp phát huy sức mạnh khối đại đoàn kết toàn dân là tập hợp nhân dân trong tổ chức thống nhất.",
+     "answer": true
+    },
+    {
+     "text": "Khối đại đoàn kết dân tộc chỉ được phát huy cao độ trong điều kiện đất nước có ngoại xâm.",
+     "answer": false
+    }
+   ]
+  }
+ ]
+}
