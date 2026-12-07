@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><script src="assets/guard.js?v=44"></script><!-- ptw-security -->
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"><script src="assets/guard.js?v=45"></script><!-- ptw-security -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Đề cương ôn tập Cuối kì 1 – Ngữ văn 12 (2026–2027) · Phòng Thi 24/7</title>
 <meta name="description" content="Đề cương ôn tập Cuối kì 1 Ngữ văn 12, năm học 2026–2027: thơ trữ tình có yếu tố tượng trưng, viết đoạn văn nghị luận văn học, viết bài nghị luận xã hội và 4 đề tham khảo.">
@@ -18,18 +18,34 @@
 <link rel="icon" type="image/png" sizes="512x512" href="assets/logo-512.png">
 <link rel="apple-touch-icon" href="assets/logo-512.png">
 <meta name="theme-color" content="#6D28D9">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=44">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=45">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=44">
+<link rel="stylesheet" href="assets/app.css?v=45">
 <style>
   .van-subhead { margin: 18px 0 8px; padding: 8px 12px; background: var(--primary-soft); border-left: 4px solid var(--primary); border-radius: 8px; color: var(--primary-ink); font-size: 16.5px; }
   .van-lead { margin: 10px 0 6px; font-weight: 600; color: #1E293B; }
   .van-p { margin: 6px 0; line-height: 1.72; color: #1E293B; }
-  .van-poem { margin: 10px 0 14px; padding: 10px 0 10px 16px; border-left: 3px solid var(--primary-soft); font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.95; color: #1F2937; }
+  .van-poem { margin: 10px 0 14px; padding: 10px 0 10px 16px; border-left: 3px solid var(--primary-soft); font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.95; color: #1F2937; overflow-wrap: anywhere; }
+  .van-p, .van-lead { overflow-wrap: anywhere; }
   mark.hl { background: #FEF08A; padding: 0 2px; border-radius: 3px; }
-  .sticky-bar { position: sticky; top: 0; z-index: 25; background: rgba(250, 247, 254, 0.94); backdrop-filter: blur(6px); padding: 10px 0; border-bottom: 1.5px solid var(--line); margin-bottom: 14px; }
+  .sticky-bar { position: static; z-index: 25; background: rgba(250, 247, 254, 0.94); backdrop-filter: blur(6px); padding: 10px 0; border-bottom: 1.5px solid var(--line); margin-bottom: 14px; }
+  @media (max-width: 640px) {
+    .container { padding-left: 12px; padding-right: 12px; }
+    .site-head { padding: 10px 12px; }
+    .site-head .brand { font-size: 17px; }
+    .site-head .sub { font-size: 10px; letter-spacing: .02em; }
+    .site-head .container.row { flex-wrap: wrap; }
+    #inpSearch { flex: 1 1 100% !important; min-width: 0 !important; font-size: 16px; }
+    .van-nav { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 6px; }
+    .van-nav::-webkit-scrollbar { display: none; }
+    .van-nav .btn { flex: 0 0 auto; font-size: 12px; padding: 6px 10px; }
+    h2 { font-size: 18px !important; }
+    .van-subhead { font-size: 15px; padding: 6px 9px; }
+    .van-p, .van-lead { font-size: 15.5px; }
+    .van-poem { font-size: 15px; line-height: 1.85; padding-left: 10px; }
+  }
 </style>
 </head>
 <body>
@@ -51,7 +67,7 @@
       <input type="text" id="inpSearch" placeholder="🔍 Tìm nhanh dạng đề, tác phẩm, dàn ý, câu hỏi đọc hiểu..." style="flex:1;min-width:240px">
       <span class="badge" id="searchStat">6 phần chuyên đề</span>
     </div>
-    <div class="row" style="gap:6px"><a class="btn" href="#phan-1" style="font-size:13.5px;padding:7px 13px">NỘI DUNG ÔN TẬP</a><a class="btn" href="#phan-2" style="font-size:13.5px;padding:7px 13px">ĐỌC HIỂU THƠ TƯỢNG TRƯNG</a><a class="btn" href="#phan-3" style="font-size:13.5px;padding:7px 13px">VIẾT ĐOẠN NL VĂN HỌC</a><a class="btn" href="#phan-4" style="font-size:13.5px;padding:7px 13px">VIẾT BÀI NLXH</a><a class="btn" href="#phan-5" style="font-size:13.5px;padding:7px 13px">ĐỀ THAM KHẢO</a><a class="btn" href="#phan-6" style="font-size:13.5px;padding:7px 13px">LUYỆN THÊM NLXH</a></div>
+    <div class="row van-nav" style="gap:6px"><a class="btn" href="#phan-1" style="font-size:13.5px;padding:7px 13px">NỘI DUNG ÔN TẬP</a><a class="btn" href="#phan-2" style="font-size:13.5px;padding:7px 13px">ĐỌC HIỂU THƠ TƯỢNG TRƯNG</a><a class="btn" href="#phan-3" style="font-size:13.5px;padding:7px 13px">VIẾT ĐOẠN NL VĂN HỌC</a><a class="btn" href="#phan-4" style="font-size:13.5px;padding:7px 13px">VIẾT BÀI NLXH</a><a class="btn" href="#phan-5" style="font-size:13.5px;padding:7px 13px">ĐỀ THAM KHẢO</a><a class="btn" href="#phan-6" style="font-size:13.5px;padding:7px 13px">LUYỆN THÊM NLXH</a></div>
   </div>
 
   <div id="vanContent">
@@ -223,7 +239,7 @@
 </footer>
 
 <script src="assets/vendor/purify-3.4.18.min.js"></script>
-<script src="assets/common.js?v=44"></script>
-<script src="assets/page-van12.js?v=44"></script>
+<script src="assets/common.js?v=45"></script>
+<script src="assets/page-van12.js?v=45"></script>
 </body>
 </html>

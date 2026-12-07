@@ -678,6 +678,7 @@
     clearInterval(entryScheduleId);
     $('examArea').style.display = '';
     document.body.classList.add('exam-active');
+    window.scrollTo(0, 0);
     const modeTag = unlimitedTime ? ' · [♾️ Vô hạn thời gian]' : ` · [${durMin} phút]`;
     $('miniTitle').textContent = EXAM.title + modeTag;
     $('miniStudent').textContent = `${name} · Lớp ${clazz}`;
@@ -740,7 +741,7 @@
       b.textContent = (k + 1);
       b.title = 'Câu ' + (k + 1);
       b.dataset.k = k;
-      b.onclick = () => { cur = k; renderQuestion(); };
+      b.onclick = () => { cur = k; renderQuestion(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
       frag.appendChild(b);
       paletteBtns.push(b);
     });
@@ -1422,6 +1423,7 @@
     clearInterval(entryScheduleId);
     $('examArea').style.display = '';
     document.body.classList.add('exam-active');
+    window.scrollTo(0, 0);
     const modeTag = attempt.unlimitedTime ? ' · [♾️ Vô hạn thời gian]' : ` · [${attempt.customDurMin || EXAM.durationMin} phút]`;
     $('miniTitle').textContent = EXAM.title + modeTag;
     $('miniStudent').textContent = `${attempt.name} · Lớp ${attempt.class}`;
