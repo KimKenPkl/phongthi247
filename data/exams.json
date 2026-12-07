@@ -3,6 +3,35 @@
  "updated": "2026-12-07",
  "exams": [
   {
+   "id": "on-tap-ck1-anh12",
+   "title": "Đề cương ôn tập cuối kì 1 – Tiếng Anh 12 (2026–2027)",
+   "category": "tieng-anh",
+   "subject": "Tiếng Anh 12 · 3 Practice Tests (Global Success): điền khuyết, sắp xếp câu, đọc hiểu",
+   "count": 120,
+   "countLabel": "120 câu (3 practice test × 40 câu)",
+   "durationMin": 180,
+   "code": "ANH12-CK1",
+   "hasPassword": false,
+   "docHsUrl": "data/docs/de-cuong-anh12-ck1-hs.docx",
+   "desc": "120 câu trắc nghiệm theo 3 practice test × 40 câu: điền khuyết quảng cáo/tờ rơi, sắp xếp câu, đọc hiểu. Xem đáp án sau khi nộp bài.",
+   "hidden": false
+  },
+  {
+   "id": "on-tap-ck1-sinh12",
+   "title": "Đề cương ôn tập cuối kì 1 – Sinh học 12 (2026–2027)",
+   "category": "sinh",
+   "subject": "Sinh học 12 – Cơ chế di truyền và biến dị · Đột biến nhiễm sắc thể · Quy luật di truyền · Di truyền học người · Ứng dụng di truyền học",
+   "count": 100,
+   "countLabel": "100 câu (70 TN + 15 Đ/S + 15 TLN)",
+   "durationMin": 90,
+   "code": "SINH12-CK1",
+   "hasPassword": false,
+   "docHsUrl": "data/docs/de-cuong-sinh12-ck1-hs.pdf",
+   "docKeyUrl": "data/docs/de-cuong-sinh12-ck1-dap-an.docx",
+   "desc": "100 câu: Phần I (70 câu TN nhiều lựa chọn) – Phần II (15 câu Đ/S) – Phần III (15 câu trả lời ngắn). Kèm 11 hình minh họa và bảng số liệu.",
+   "hidden": false
+  },
+  {
    "id": "on-tap-ck1-van12",
    "title": "Đề cương ôn tập cuối kì 1 – Ngữ văn 12 (2026–2027)",
    "category": "van",

@@ -1,0 +1,1235 @@
+{
+ "schema": 1,
+ "id": "on-tap-ck1-sinh12",
+ "title": "Đề cương ôn tập cuối kì 1 – Sinh học 12 (2026–2027)",
+ "subject": "Sinh học 12 – Cơ chế di truyền và biến dị · Đột biến nhiễm sắc thể · Quy luật di truyền · Di truyền học người · Ứng dụng di truyền học",
+ "code": "SINH12-CK1",
+ "hasPassword": false,
+ "durationMin": 90,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": true,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.25
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "70 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "15 câu. Mỗi câu có 4 ý a), b), c), d) – tại mỗi ý chọn Đúng hoặc Sai.",
+   "points": "1 ý đúng 0,10 – 2 ý 0,25 – 3 ý 0,50 – đủ 4 ý 1,00 (QĐ 764/QĐ-BGDĐT 2024). Có ý chọn sai ở bất kỳ ý nào thì không được điểm của ý đó."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "15 câu. Viết đáp số theo yêu cầu làm tròn của từng câu.",
+   "points": "0,25 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Ba phân tử DNA mạch kép có cùng số cặp nucleotide. Hình biểu diễn phần trăm cặp A–T và G–C. Phân tử nào có nhiều liên kết hydrogen nhất?<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig01.png\" style=\"width:560px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "options": [
+    "DNA₁.",
+    "DNA₃.",
+    "DNA₂.",
+    "Cả ba bằng nhau."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Trong quá trình tái bản DNA, enzyme nào xúc tác nối các đoạn Okazaki thành mạch liên tục?",
+   "options": [
+    "DNA polymerase.",
+    "RNA polymerase.",
+    "DNA ligase.",
+    "Enzyme tháo xoắn."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Tại một chạc tái bản DNA, vì sao một mạch mới được tổng hợp gián đoạn thành các đoạn Okazaki?",
+   "options": [
+    "DNA ligase chỉ hoạt động trên mạch khuôn 3′–5′.",
+    "Mạch khuôn DNA bị đứt thành các đoạn nhỏ.",
+    "DNA polymerase chỉ tổng hợp mạch mới theo chiều 3′–5′.",
+    "DNA polymerase chỉ tổng hợp mạch mới theo chiều 5′–3′, trong khi hai mạch khuôn ngược chiều."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Nhờ nguyên tắc bán bảo toàn, mỗi phân tử DNA con được tạo ra sau quá trình nhân đôi gồm",
+   "options": [
+    "hai mạch mới được tổng hợp hoàn toàn từ nguyên liệu của môi trường.",
+    "hai mạch cũ của phân tử DNA mẹ.",
+    "một mạch cũ của phân tử DNA mẹ và một mạch mới được tổng hợp.",
+    "các đoạn mạch cũ và đoạn mạch mới xen kẽ nhau."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Trong phân tử DNA, các nucleotide liên tiếp trên cùng một mạch liên kết với nhau bằng loại liên kết nào?",
+   "options": [
+    "Peptide.",
+    "Phosphodiester.",
+    "Hydrogen.",
+    "Ion."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Các mạch đơn mới được tổng hợp trong quá trình tái bản của phân tử DNA hình thành",
+   "options": [
+    "cùng chiều tháo xoắn của DNA.",
+    "cùng chiều với mạch khuôn.",
+    "theo chiều 3’ đến 5’.",
+    "theo chiều 5’ đến 3’."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Enzyme nào trực tiếp xúc tác tổng hợp RNA dựa trên mạch khuôn DNA trong quá trình phiên mã?",
+   "options": [
+    "Restrictase.",
+    "DNA polymerase.",
+    "DNA ligase.",
+    "RNA polymerase."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Phiên mã là quá trình tổng hợp nên phân tử",
+   "options": [
+    "Protein",
+    "DNA",
+    "RNA",
+    "DNA và RNA"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Trong quá trình biểu hiện thông tin di truyền ở tế bào, phân tử nào trực tiếp làm khuôn cho quá trình dịch mã?",
+   "options": [
+    "DNA.",
+    "tRNA.",
+    "mRNA.",
+    "protein."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Hai sơ đồ dưới đây biểu diễn cấu trúc gene. Trong hình, gene có vùng mã hóa phân mảnh (exon xen intron) được kí hiệu là<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig02.png\" style=\"width:560px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "options": [
+    "Hình (a).",
+    "Hình (b).",
+    "Cả hai hình.",
+    "Không có ở hai hình."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Đặc điểm nào sau đây <strong>không</strong> phải là của mã di truyền?",
+   "options": [
+    "Mã di truyền có tính phổ biến.",
+    "Mã di truyền là mã bộ ba.",
+    "Mã di truyền có tính thoái hóa.",
+    "Mã di truyền đặc trưng cho từng loài."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Một đoạn mạch mã gốc của gene có trình tự các nucleotide như sau: 3’… AATTAGGGC…5’ Trình tự các nucleotide của đoạn mRNA tương ứng là",
+   "options": [
+    "5’…UUAAUCCCG…3’",
+    "3’…GCUCAAUUU…5’",
+    "5’…TTTAACTGG…3’",
+    "5’…TTTAACTCG…3’"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Hình mô tả các thành phần cấu trúc một gene ở sinh vật nhân thực. Thành phần nào mang tín hiệu khởi đầu phiên mã?<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig03.png\" style=\"width:680px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "options": [
+    "Exon 1.",
+    "Vùng điều hòa.",
+    "Exon 3.",
+    "Vùng kết thúc."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở E. coli, một đột biến xảy ra ở vùng khởi động (P) của operon lac làm RNA polymerase không thể bám vào vùng này. Trong môi trường có lactose, dự kiến điều gì xảy ra với các gene cấu trúc của operon này?",
+   "options": [
+    "Phiên mã mạnh do protein ức chế rời O.",
+    "Chỉ lacZ được phiên mã.",
+    "Các gene cấu trúc không được phiên mã.",
+    "Các gene cấu trúc vẫn được phiên mã bình thường vì môi trường có lactose."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Vai trò của gene điều hòa trong cơ chế điều hòa hoạt động của gene của operon lac ở vi khuẩn E. coli là",
+   "options": [
+    "tiếp xúc với enzyme RNA polymerase để khởi động quá trình phiên mã.",
+    "chứa thông tin mã hóa protein ức chế",
+    "mang thông tin quy định cấu trúc enzyme RNA polymerase.",
+    "gây bất hoạt protein ức chế."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Một đột biến ở gene điều hòa lacI làm protein ức chế mất khả năng liên kết với vùng vận hành. Giả sử các yếu tố khác không hạn chế quá trình phiên mã, điều gì sẽ xảy ra với các gene cấu trúc của operon lac?",
+   "options": [
+    "Các gene cấu trúc chỉ được phiên mã khi môi trường có lactose.",
+    "Sự phiên mã các gene của operon giảm đi.",
+    "Các gene cấu trúc có thể được phiên mã ngay cả khi môi trường không có lactose.",
+    "Protein ức chế liên kết vĩnh viễn với vùng khởi động (P)."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Trong operon lac ở E. coli, vùng vận hành (O) có chức năng nào sau đây?",
+   "options": [
+    "Mã hóa protein ức chế.",
+    "Mã hóa enzyme β-galactosidase.",
+    "Là nơi protein ức chế có thể liên kết.",
+    "Là nơi ribosome khởi đầu dịch mã."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Trong operon lac ở E. coli, vùng khởi động (P) là nơi",
+   "options": [
+    "protein ức chế nhận biết lactose.",
+    "mang thông tin mã hóa protein điều hòa.",
+    "RNA polymerase liên kết để khởi đầu phiên mã.",
+    "mang thông tin mã hóa enzyme phân giải lactose."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Đoạn mạch mã hóa của một gene có trình tự 5′–ATG GAA TGG TAA–3′. Biết trên mRNA, UAA và UGA đều là bộ ba kết thúc. Một đột biến thay thế một cặp nucleotide làm bộ ba TGG trên mạch mã hóa trở thành TGA. So với chuỗi polypeptide do gene bình thường quy định, chuỗi polypeptide do gene đột biến quy định ít hơn bao nhiêu amino acid?",
+   "options": [
+    "0.",
+    "1.",
+    "2.",
+    "3."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Hình mô tả đột biến do một base dạng hiếm. Phân tử DNA sau đột biến so với DNA ban đầu thay đổi như thế nào?<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig04.png\" style=\"width:560px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "options": [
+    "Giảm 2 nucleotide và 2 liên kết hydrogen.",
+    "Tăng 2 nucleotide và 3 liên kết hydrogen.",
+    "Không đổi số nucleotide, tăng 1 liên kết hydrogen.",
+    "Không đổi số nucleotide, giảm 1 liên kết hydrogen."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Những biến đổi trong cấu trúc của gene, liên quan đến một cặp nucleotide được gọi là",
+   "options": [
+    "Allele mới.",
+    "Đột biến gene.",
+    "Đột biến điểm.",
+    "Thể đột biến."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Dạng đột biến điểm nào sau đây không làm thay đổi chiều dài của gene nhưng làm số liên kết hydrogen của gene sau đột biến tăng lên 1?",
+   "options": [
+    "Mất một cặp A–T.",
+    "Thêm một cặp G–C.",
+    "Thay thế cặp G–C bằng cặp A–T.",
+    "Thay thế cặp A–T bằng cặp G–C."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Một gene có 1200 nucleotide, 300 nucleotide loại A. Sau một đột biến điểm, gene có 1198 nucleotide và 1497 liên kết hydrogen. Dạng đột biến là",
+   "options": [
+    "mất một cặp A–T.",
+    "thêm một cặp G–C.",
+    "mất một cặp G–C.",
+    "thay một cặp A–T bằng G–C."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Đưa bản sao gene có chức năng vào tế bào của người bệnh nhằm bù đắp chức năng của gene bị lỗi là ví dụ về phương pháp nào?",
+   "options": [
+    "Liệu pháp gene.",
+    "Loại bỏ gene gây bệnh.",
+    "Làm đột biến gene.",
+    "Truyền hóa chất."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Trong công nghệ gene, plasmid thường được dùng làm thể truyền (vector) để chuyển gene vào vi khuẩn vì plasmid",
+   "options": [
+    "có khả năng nhân đôi độc lập với DNA vùng nhân của tế bào vi khuẩn.",
+    "là phân tử RNA mạch đơn, dễ bị cắt và nối.",
+    "chứa toàn bộ hệ gene của tế bào vi khuẩn.",
+    "chỉ tồn tại trong tế bào của người."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Trong quy trình sản xuất insulin bằng công nghệ gene, bước cần thiết sau khi đưa DNA tái tổ hợp vào vi khuẩn để thu được insulin là",
+   "options": [
+    "loại bỏ tất cả tế bào mang plasmid.",
+    "phân lập, nuôi cấy dòng tế bào mang gene insulin biểu hiện được.",
+    "chỉ nuôi cấy tế bào không nhận plasmid.",
+    "dùng enzyme ligase để cắt insulin."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Trong kĩ thuật tạo DNA tái tổ hợp, enzyme nào được dùng để cắt plasmid và đoạn DNA chứa gene cần chuyển tại trình tự nhận biết đặc hiệu?",
+   "options": [
+    "Enzyme cắt giới hạn.",
+    "DNA ligase.",
+    "RNA polymerase.",
+    "Ribosome."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Trong thí nghiệm tách chiết DNA, vai trò của dung dịch nước rửa chén là gì?",
+   "options": [
+    "Phân giải các protein liên kết với DNA.",
+    "Phá vỡ màng tế bào và màng nhân, giải phóng DNA ra ngoài.",
+    "Nhuộm màu để dễ dàng quan sát các sợi DNA.",
+    "Kết tủa DNA để có thể vớt được bằng que thủy tinh."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Trong thí nghiệm tách chiết DNA, tại sao cần cho nước cốt dứa (hoặc dịch nghiền quả dứa) vào hỗn hợp thí nghiệm?",
+   "options": [
+    "Để tạo môi trường pH thuận lợi cho DNA tồn tại.",
+    "Để phá hủy thành tế bào thực vật.",
+    "Chứa enzyme phân giải protein (protease), giúp loại bỏ protein ra khỏi DNA.",
+    "Cung cấp ion để trung hòa điện tích của DNA."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Trong bước cuối của thí nghiệm tách chiết DNA, mục đích của việc thêm ethanol (cồn) lạnh vào ống nghiệm là gì?",
+   "options": [
+    "Làm DNA kết tủa thành các sợi màu trắng đục để dễ quan sát.",
+    "Hòa tan tạp chất là lipid và các protein còn sót lại.",
+    "Phân cắt phân tử DNA thành các đoạn nhỏ.",
+    "Nhuộm màu cho sợi DNA nổi bật trên nền dung dịch."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Ở các loài sinh sản hữu tính, bộ NST được duy trì ổn định qua các thế hệ tế bào và thế hệ cơ thể là nhờ vào quá trình",
+   "options": [
+    "nguyên phân.",
+    "giảm phân và thụ tinh.",
+    "nguyên phân và giảm phân.",
+    "nguyên phân, giảm phân và thụ tinh."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Ở sinh vật nhân thực, nhiễm sắc thể được cấu trúc bởi 2 thành phần chủ yếu là:",
+   "options": [
+    "RNA và protein",
+    "DNA và protein",
+    "DNA và tRNA",
+    "DNA và mRNA"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Một phân tử DNA có chiều dài rất lớn so với đường kính nhân. Cơ chế nào vừa giúp DNA đóng gói trong nhân vừa cho phép điều chỉnh mức độ tiếp cận gene?",
+   "options": [
+    "DNA liên kết với histone, tạo nucleosome và các mức độ đóng xoắn.",
+    "DNA chuyển toàn bộ thành RNA trước khi phân bào.",
+    "DNA bị phân hủy thành nucleotide trong kì trung gian.",
+    "DNA không liên kết với protein trong tế bào nhân thực."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Một tế bào sinh dưỡng lưỡng bội có hàm lượng DNA trong nhân ở đầu pha G₁ bằng 2C. Tế bào nguyên phân bình thường. Hàm lượng DNA trong một tế bào ở cuối pha G₂ và trong mỗi tế bào con ngay sau phân chia lần lượt là",
+   "options": [
+    "2C và 4C.",
+    "4C và 2C.",
+    "4C và 4C.",
+    "2C và 2C."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Đơn vị cấu trúc cơ bản của chất nhiễm sắc ở sinh vật nhân thực, gồm đoạn DNA quấn quanh lõi protein histone, được gọi là",
+   "options": [
+    "NST kép.",
+    "chromatid.",
+    "nucleosome.",
+    "ribosome."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Có 10 tế bào sinh tinh của một cơ thể AaBbDd giảm phân bình thường, các gene phân li độc lập. Biết 6 tế bào tạo giao tử ABD và abd; 4 tế bào còn lại tạo AbD và aBd. Tỉ lệ giao tử mang đúng hai allele trội là",
+   "options": [
+    "20%.",
+    "30%.",
+    "40%.",
+    "50%."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Đối tượng Mendel chọn làm cặp bố mẹ trong nghiên cứu của mình là:",
+   "options": [
+    "Dòng thuần chủng.",
+    "Dòng nào cũng được.",
+    "Dòng có tính trạng lặn.",
+    "Dòng có tính trạng trội."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Ở đậu Hà Lan, hoa tím (A) trội hoàn toàn so với hoa trắng (a). Một cây hoa tím tự thụ phấn cho cả hoa tím và hoa trắng. Nếu lấy cây mẹ này lai với cây hoa trắng, tỉ lệ kiểu gene ở đời con theo lí thuyết là",
+   "options": [
+    "1 Aa : 1 aa.",
+    "1 AA : 1 Aa.",
+    "1 AA : 2 Aa : 1 aa.",
+    "100% Aa."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Ở một loài thực vật, A quy định thân cao trội hoàn toàn so với a. Cho các cây thân cao F₁ tự thụ phấn riêng rẽ, thu được 1/3 số dòng chỉ có cây cao và 2/3 số dòng phân li 3 cao : 1 thấp. Tính chung các cây thân cao F₁ này (mỗi cây tạo số giao tử như nhau), tỉ lệ giao tử mang allele a là",
+   "options": [
+    "1/6.",
+    "1/3.",
+    "1/2.",
+    "2/3."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở cà chua, quả đỏ (A) trội hoàn toàn so với quả vàng (a). Hai cây quả đỏ giao phấn cho cả cây quả vàng. Trong số các cây quả đỏ ở đời con, tỉ lệ cây có kiểu gene đồng hợp là",
+   "options": [
+    "1/2.",
+    "1/3.",
+    "2/3.",
+    "3/4."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Trong phép lai kiểm nghiệm ở thí nghiệm một tính trạng, Mendel cho cây F₁ hoa tím lai với",
+   "options": [
+    "cây hoa tím thuần chủng",
+    "cây hoa trắng thuần chủng",
+    "cây F₂ hoa tím bất kì",
+    "cây hoa tím dị hợp"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở một loài hoa, kiểu gene DD quy định hoa đỏ, Dd quy định hoa hồng, dd quy định hoa trắng. Cho cây hoa đỏ lai với cây hoa trắng, theo lí thuyết, đời con có kiểu hình nào sau đây?",
+   "options": [
+    "Toàn hoa đỏ",
+    "Toàn hoa hồng",
+    "1 hoa đỏ: 1 hoa trắng",
+    "1 hoa hồng: 1 hoa trắng"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở người, nhóm máu ABO do các allele Iᴬ, Iᴮ, i quy định; Iᴬ và Iᴮ đồng trội và đều trội so với i. Một cặp vợ chồng nhóm máu A và B sinh con nhóm máu O. Xác suất hai con tiếp theo có một con nhóm máu AB và một con nhóm máu O, không xét thứ tự, là",
+   "options": [
+    "1/16.",
+    "1/8.",
+    "1/4.",
+    "1/2."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Xét một gene nằm trên NST thường quy định một tính trạng; allele A trội không hoàn toàn so với allele a. Theo lí thuyết, tỉ lệ kiểu gene và tỉ lệ kiểu hình của phép lai P: Aa × Aa lần lượt là",
+   "options": [
+    "1:2:1 và 1:2:1",
+    "3:1 và 1:2:1",
+    "1:2:1 và 3:1",
+    "3:1 và 3:1"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Ở một loài thực vật, hai gene A/a và B/b phân li độc lập. Cây có kiểu gene A–B– cho hoa đỏ, các kiểu gene còn lại cho hoa trắng. Cho AaBb tự thụ phấn. Trong số cây hoa trắng F₁, tỉ lệ cây đồng hợp cả hai cặp gene là",
+   "options": [
+    "3/16.",
+    "3/7.",
+    "1/7.",
+    "1/4."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Nhóm động vật nào sau đây, giới đực mang bộ NST đơn bội (trong cơ chế đơn bội – lưỡng bội)?",
+   "options": [
+    "Ong, kiến",
+    "Gà, bồ câu và bướm tằm.",
+    "Thỏ, ruồi giấm và chim.",
+    "Dế, châu chấu và cào cào."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Ở ruồi giấm, gene mắt đỏ A trội hoàn toàn so với a mắt trắng, nằm trên vùng không tương đồng của X. Một con đực mắt đỏ giao phối với con cái dị hợp. Chọn ngẫu nhiên một con mắt đỏ ở F₁. Xác suất con đó là đực bằng",
+   "options": [
+    "1/4.",
+    "1/3.",
+    "1/2.",
+    "2/3."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Sinh vật nào sau đây có cặp NST giới tính ở giới cái là XX và giới đực là XY?",
+   "options": [
+    "Châu chấu.",
+    "Chim.",
+    "Bướm.",
+    "Ruồi giấm."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Cơ sở tế bào học của hiện tượng hoán vị gene là sự",
+   "options": [
+    "trao đổi chéo giữa 2 chromatid khác nguồn gốc trong cặp tương đồng ở kì đầu giảm phân I.",
+    "trao đổi đoạn tương ứng giữa 2 chromatid cùng nguồn gốc ở kì đầu của giảm phân I.",
+    "tiếp hợp giữa các nhiễm sắc thể tương đồng tại kì đầu của giảm phân I.",
+    "tiếp hợp giữa 2 chromatid cùng nguồn gốc ở kì đầu của giảm phân I."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Ở ruồi giấm, allele R quy định mắt đỏ trội hoàn toàn so với r quy định mắt trắng, gene nằm trên vùng không tương đồng của NST X. Một phép lai thu được cả ruồi cái và ruồi đực, ở mỗi giới tỉ lệ mắt đỏ : mắt trắng xấp xỉ 1 : 1. Kiểu gene của ruồi bố mẹ phù hợp nhất là",
+   "options": [
+    "XᴿXʳ × XʳY.",
+    "XᴿXʳ × XᴿY.",
+    "XᴿXᴿ × XᴿY.",
+    "XʳXʳ × XᴿY."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Ở một loài động vật, hai gene A/a và B/b cùng nằm trên một NST. Một cơ thể có kiểu gene AB/ab giảm phân, xảy ra hoán vị gene với tần số 20%. Theo lí thuyết, giao tử Ab chiếm tỉ lệ",
+   "options": [
+    "40%.",
+    "20%.",
+    "10%.",
+    "5%."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Khi Morgan tiến hành thí nghiệm cho ruồi giấm đực F₁ thân xám, cánh dài lai phân tích, ông đã phát hiện được hiện tượng di truyền nào?",
+   "options": [
+    "Di truyền ngoài nhân.",
+    "Hoán vị gene.",
+    "Liên kết giới tính.",
+    "Liên kết gene."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Ở một loài thực vật, hai gene A/a và B/b cùng nằm trên một NST; A và B trội hoàn toàn. Cho cây dị hợp hai cặp gene (AB/ab) lai phân tích, thu được đời con gồm 4 loại kiểu hình với tỉ lệ 40% : 40% : 10% : 10%. Tần số hoán vị gene giữa hai gene này là",
+   "options": [
+    "20%.",
+    "10%.",
+    "40%.",
+    "80%."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Một NST có trình tự các đoạn ABCDEFG, sau đột biến có trình tự ADCBEFG. Biết tâm động nằm ngoài đoạn BCD. Đây là dạng đột biến nào?",
+   "options": [
+    "Chuyển đoạn.",
+    "Mất đoạn.",
+    "Lặp đoạn.",
+    "Đảo đoạn."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hai NST không tương đồng ban đầu có trình tự ABCDEF và MNOPQR. Sau đột biến, chúng lần lượt có trình tự ABCPQR và MNODEF. Dạng đột biến phù hợp nhất là",
+   "options": [
+    "Mất đoạn.",
+    "Đảo đoạn.",
+    "Lặp đoạn.",
+    "Chuyển đoạn tương hỗ."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Một loài thực vật có 2n = 8. Trong một tế bào sinh dưỡng, ba cặp NST vẫn có hai chiếc mỗi cặp, riêng cặp NST số 2 có ba chiếc. Tế bào này thuộc dạng đột biến nào?",
+   "options": [
+    "Thể tam bội.",
+    "Thể ba.",
+    "Thể một.",
+    "Thể tứ bội."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở loài có 2n=12, một tế bào sinh tinh giảm phân I không phân li đúng một cặp NST tương đồng, giảm phân II bình thường. Thụ tinh với giao tử bình thường. Tỉ lệ hợp tử có 13 NST trong số hợp tử hình thành từ bốn giao tử của tế bào này là",
+   "options": [
+    "0%.",
+    "25%.",
+    "50%.",
+    "100%."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Phương pháp nào giúp xác định vai trò của môi trường trong sự biểu hiện tính trạng?",
+   "options": [
+    "Nghiên cứu phả hệ qua nhiều thế hệ để xác định di truyền.",
+    "Nghiên cứu đồng sinh để đối chiếu và phân tích tác động.",
+    "Phân tích gene để tìm hiểu về di truyền tế bào.",
+    "Khảo sát sự phát triển xã hội và văn hóa."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Phương pháp phả hệ trong di truyền học giúp",
+   "options": [
+    "theo dõi sự di truyền của một tính trạng qua nhiều thế hệ.",
+    "xác định các yếu tố gây ra bệnh qua các biến thể gene.",
+    "nghiên cứu các biểu hiện lâm sàng trong một nhóm bệnh nhân.",
+    "phân tích môi trường sống và ảnh hưởng đến sức khỏe."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phả hệ sau mô tả bệnh do một gene có hai allele quy định. Kí hiệu tô sọc là người mắc bệnh. Bệnh có độ thấm hoàn toàn, không phát sinh đột biến mới. Người II.3 không mắc bệnh, có bố mẹ đều dị hợp về gene này. Kết luận nào sau đây <strong>sai</strong>?<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig05.png\" style=\"width:560px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "options": [
+    "III.9 chắc chắn mang allele gây bệnh.",
+    "II.5 có thể không mang allele gây bệnh.",
+    "Xác suất II.3 dị hợp bằng 2/3.",
+    "Xác suất con của cặp II.3 và II.4 không mắc bệnh bằng 1/3."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Trong quá trình thụ tinh, hợp tử nhận hầu hết tế bào chất từ nguồn nào?",
+   "options": [
+    "Hầu hết từ tinh trùng.",
+    "Hầu hết từ tế bào trứng.",
+    "Chia đều từ hai giao tử.",
+    "Không nhận từ bên nào."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở cây hoa bốn giờ (Mirabilis jalapa), trên cùng một cây có thể có cành lá xanh và cành lá trắng. Biết lục lạp chỉ di truyền theo dòng mẹ ( di truyền tế bào chất). Lấy hạt phấn của hoa trên cành lá xanh thụ phấn cho hoa trên cành lá trắng. Theo lí thuyết, các cây con mọc từ hạt thu được có kiểu hình nào?",
+   "options": [
+    "Toàn lá xanh.",
+    "Toàn lá trắng.",
+    "1 xanh : 1 trắng.",
+    "3 xanh : 1 trắng."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Trong tế bào thực vật, gene ngoài nhân có thể nằm ở các bào quan nào sau đây?",
+   "options": [
+    "Ti thể, trung thể.",
+    "Lục lạp, không bào.",
+    "Ti thể và lục lạp.",
+    "Lục lạp, bộ Golgi."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Một giống cây F₁ có ưu thế lai cao do dị hợp ở nhiều locus. Người sản xuất muốn duy trì kiểu gene F₁ qua các vụ. Cách làm phù hợp nhất là",
+   "options": [
+    "cho F₁ tự thụ phấn liên tục.",
+    "lai F₁ với dòng lặn bất kì.",
+    "nhân giống vô tính F₁ nếu loài có khả năng này.",
+    "cho F₁ giao phấn ngẫu nhiên rồi lấy hạt."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Giống lúa X khi trồng ở đồng bằng Bắc Bộ cho năng suất 8 tấn/ha, ở vùng Trung Bộ cho năng suất 6 tấn/ha, ở đồng bằng sông Cửu Long cho năng suất 10 tấn/ha. Nhận xét nào sau đây là đúng?",
+   "options": [
+    "Điều kiện khí hậu, thổ nhưỡng, thay đổi đã làm cho kiểu gene của giống lúa X bị thay đổi theo.",
+    "Giống lúa X có nhiều mức phản ứng khác nhau về tính trạng năng suất.",
+    "Năng suất thu được ở giống lúa X hoàn toàn do môi trường sống quy định.",
+    "Các giá trị năng suất 6, 8 và 10 tấn/ha là những kiểu hình khác nhau, thuộc mức phản ứng của kiểu gene quy định tính trạng năng suất của giống lúa X."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hai nhóm cây được nhân giống vô tính từ cùng một cây mẹ, không xảy ra đột biến. Khi trồng trong hai điều kiện nhiệt độ khác nhau, nhóm thứ nhất có lá nhỏ hơn nhóm thứ hai. Kết luận nào phù hợp nhất?",
+   "options": [
+    "Khác biệt kích thước lá chắc chắn do gene mới.",
+    "Kiểu gene quyết định duy nhất kích thước lá.",
+    "Nhiệt độ đã tạo ra allele mới ở nhóm thứ nhất.",
+    "Môi trường có thể làm thay đổi kiểu hình của cùng một kiểu gene."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hai kiểu gene A và B được nhân vô tính và trồng trong ba môi trường E₁, E₂, E₃. Năng suất (kg/cây) của A lần lượt là 2, 4, 6; của B là 5, 5, 5. Nhận xét nào đúng?",
+   "options": [
+    "Kiểu gene A có mức phản ứng rộng hơn B trong phạm vi môi trường khảo sát.",
+    "A luôn cho năng suất cao hơn B.",
+    "Môi trường đã làm thay đổi allele của A.",
+    "B không chịu ảnh hưởng của bất kì yếu tố môi trường nào."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Khi quan sát tiêu bản NST của một người ở kì giữa nguyên phân, học sinh thấy 47 NST, trong đó NST số 21 có ba chiếc; các cặp còn lại bình thường. Kết luận nào phù hợp với kết quả quan sát?",
+   "options": [
+    "Thể một NST 21.",
+    "Thể tam bội.",
+    "Thể ba NST 21.",
+    "Thể tứ bội."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Ở người, một bệnh do allele lặn a nằm trên NST thường quy định, allele trội A quy định không mắc bệnh. Một người phụ nữ không mắc bệnh có bố và mẹ đều có kiểu gene Aa, kết hôn với một người đàn ông có kiểu gene Aa. Theo lí thuyết, xác suất con đầu lòng của cặp vợ chồng này mắc bệnh là",
+   "options": [
+    "1/4.",
+    "1/8.",
+    "1/6.",
+    "1/3."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Ở người, bệnh bạch tạng do allele lặn a nằm trên NST thường quy định. Một cặp vợ chồng đều không mắc bệnh, sinh con đầu lòng bị bạch tạng. Theo lí thuyết, xác suất để hai người con tiếp theo của họ đều không mắc bệnh là",
+   "options": [
+    "9/16.",
+    "3/4.",
+    "3/16.",
+    "1/16."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 2,
+   "content": "Nhóm nghiên cứu nuôi E. coli có DNA chứa hai mạch ¹⁵N, rồi chuyển sang môi trường chỉ chứa ¹⁴N. Giả sử tất cả tế bào nhân đôi đồng thời, DNA tái bản theo nguyên tắc bán bảo toàn và không xảy ra đột biến.Xét các nhận định sau:",
+   "statements": [
+    {
+     "text": "Sau một thế hệ, toàn bộ DNA là DNA lai.",
+     "answer": true
+    },
+    {
+     "text": "Sau hai thế hệ, 50% phân tử DNA chứa hai mạch ¹⁵N.",
+     "answer": false
+    },
+    {
+     "text": "Sau bốn thế hệ, DNA lai chiếm 12,5%.",
+     "answer": true
+    },
+    {
+     "text": "Sau năm thế hệ, tỉ lệ DNA nhẹ là 93,75%.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Khảo sát sự biểu hiện β-galactosidase và permease của bốn chủng E. coli. Dấu +: có enzyme; dấu −: không phát hiện enzyme. Giả sử B là chủng kiểu dại, glucose không hạn chế biểu hiện; mỗi chủng đột biến khác B ở một vùng chức năng<table style=\"border-collapse:collapse;margin:8px 0;font-size:14.5px\"><tr><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Chủng</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Không lactose: β-gal.</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Không lactose: permease</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Có lactose: β-gal.</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Có lactose: permease</th></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">A</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">B</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">C</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">−</td></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">D</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+</td></tr></table>",
+   "statements": [
+    {
+     "text": "Gene lacI mã hóa protein ức chế.",
+     "answer": true
+    },
+    {
+     "text": "Sự biểu hiện ở chủng B phù hợp cơ chế cảm ứng bởi lactose.",
+     "answer": true
+    },
+    {
+     "text": "Chủng A mất biểu hiện cả hai enzyme trong môi trường có lactose.",
+     "answer": false
+    },
+    {
+     "text": "Một đột biến tại vùng khởi động làm RNA polymerase không thể khởi đầu phiên mã có thể giải thích kiểu biểu hiện của chủng D.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Ở vi khuẩn E. coli, operon lac gồm vùng khởi động (P), vùng vận hành (O) và ba gene cấu trúc Z, Y, A; gene điều hòa lacI nằm trước operon. Xét các nhận định sau:",
+   "statements": [
+    {
+     "text": "Khi môi trường không có lactose, protein ức chế liên kết với vùng vận hành (O), ngăn cản phiên mã các gene cấu trúc.",
+     "answer": true
+    },
+    {
+     "text": "Khi môi trường có lactose, lactose liên kết với protein ức chế làm nó không liên kết được với vùng vận hành (O), nhờ đó các gene cấu trúc được phiên mã.",
+     "answer": true
+    },
+    {
+     "text": "Gene điều hòa lacI là một thành phần nằm trong cấu trúc của operon lac.",
+     "answer": false
+    },
+    {
+     "text": "Vùng khởi động (P) là nơi protein ức chế liên kết để ngăn cản phiên mã.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Hình cho thấy đoạn mạch mã hóa và chuỗi amino acid của allele của gene HBB bình thường và allele gây hồng cầu hình liềm. Giả sử chỉ xét đột biến điểm trên hình. Trong hình, mạch phía dưới của gene là mạch mã hóa (chiều 5′ → 3′ từ trái sang phải), mạch phía trên là mạch khuôn.<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig06.png\" style=\"width:560px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "statements": [
+    {
+     "text": "Đây là đột biến thay thế một cặp nucleotide.",
+     "answer": true
+    },
+    {
+     "text": "Đột biến làm số liên kết hydrogen giảm 1.",
+     "answer": false
+    },
+    {
+     "text": "Đột biến làm thay đổi tất cả amino acid phía sau vị trí biến đổi.",
+     "answer": false
+    },
+    {
+     "text": "Allele đột biến có thể được truyền cho đời sau nếu có mặt trong giao tử.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Trong quy trình tạo DNA tái tổ hợp, đoạn DNA mang gene M và plasmid T được cắt bằng enzyme cắt giới hạn tạo các đầu tương thích rồi nối để tạo plasmid Z. Giả sử plasmid có gene đánh dấu phù hợp và gene M có thể biểu hiện trong tế bào nhận.",
+   "statements": [
+    {
+     "text": "Plasmid Z chứa DNA của hai nguồn.",
+     "answer": true
+    },
+    {
+     "text": "Enzyme ligase có thể nối DNA chứa gene M vào plasmid đã được cắt phù hợp.",
+     "answer": true
+    },
+    {
+     "text": "Mọi tế bào nhận sau biến nạp đều chắc chắn chứa plasmid Z.",
+     "answer": false
+    },
+    {
+     "text": "Cần sàng lọc và chọn dòng tế bào mang plasmid Z trước khi nhân nuôi sản xuất.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Hình cho thấy NST đơn nhân đôi thành NST kép. Xét một loài có 2n=8, tế bào sinh dưỡng nguyên phân bình thường; tế bào sinh tinh có một cặp NST không phân li trong giảm phân I, giảm phân II bình thường. Không có đột biến khác.<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig07.png\" style=\"width:376px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "statements": [
+    {
+     "text": "Hai chromatid chị em của một NST kép hình thành do DNA được nhân đôi.",
+     "answer": true
+    },
+    {
+     "text": "Ở kì giữa nguyên phân, mỗi NST kép có hai chromatid chị em.",
+     "answer": true
+    },
+    {
+     "text": "Ở kì sau nguyên phân, toàn tế bào có 16 NST đơn.",
+     "answer": true
+    },
+    {
+     "text": "Bốn giao tử từ tế bào sinh tinh nêu trên gồm hai giao tử có 5 NST và hai giao tử có 4 NST.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Hình cho thấy một NST kép với các vị trí được đánh số. Xét một loài có 2n=12. Một tế bào sinh tinh giảm phân I bình thường, một tế bào con ở giảm phân II có một NST kép không phân li; tế bào kia bình thường. Không có đột biến khác.<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig08.png\" style=\"width:402px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "statements": [
+    {
+     "text": "Vị trí (1) trên hình là tâm động.",
+     "answer": true
+    },
+    {
+     "text": "Hai chromatid chị em trên hình là hai NST tương đồng có nguồn gốc từ bố và mẹ.",
+     "answer": false
+    },
+    {
+     "text": "Bốn giao tử tạo thành gồm hai giao tử có 6 NST, một có 7 NST và một có 5 NST.",
+     "answer": true
+    },
+    {
+     "text": "Nếu các giao tử này thụ tinh với giao tử bình thường, 1/2 số hợp tử dự kiến là lưỡng bội bình thường (các giao tử thụ tinh như nhau).",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Ở một loài thực vật, A quy định thân cao trội hoàn toàn so với a; B quy định quả đỏ trội hoàn toàn so với b. Hai gene phân li độc lập. Cho AaBb tự thụ phấn tạo F₁. Không có đột biến, các loại giao tử và hợp tử có sức sống như nhau.",
+   "statements": [
+    {
+     "text": "A và a là hai allele của một gene.",
+     "answer": true
+    },
+    {
+     "text": "Cơ thể AaBb tạo bốn loại giao tử với tỉ lệ bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Trong số cây thân cao, quả đỏ ở F₁, cây thuần chủng chiếm tỉ lệ 1/9.",
+     "answer": true
+    },
+    {
+     "text": "Ở F₁, cây thân thấp, quả vàng chiếm tỉ lệ 1/4.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Ở một loài thực vật, hai gene D/d và E/e phân li độc lập, D và E trội hoàn toàn. Cho DdEe giao phấn với DdEe tạo F₁. Các loại giao tử và hợp tử có sức sống như nhau. Chọn các cây F₁ có đúng một tính trạng trội.",
+   "statements": [
+    {
+     "text": "Dd là kiểu gene dị hợp về một cặp allele.",
+     "answer": true
+    },
+    {
+     "text": "Các cây có kiểu hình D–ee ở F₁ có hai kiểu gene là DDee và Ddee.",
+     "answer": true
+    },
+    {
+     "text": "Trong nhóm có đúng một tính trạng trội, tỉ lệ cây đồng hợp về cả hai cặp gene là 1/2.",
+     "answer": false
+    },
+    {
+     "text": "Lấy ngẫu nhiên một cây D–ee rồi lai phân tích, xác suất một cây con mang hai tính trạng lặn là 1/3.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Ở một loài thực vật, tính trạng màu sắc hoa do một gene có hai allele quy định. Cho cây hoa đỏ thuần chủng giao phấn với cây hoa trắng thuần chủng (P), thu được F<sub>1</sub> toàn cây hoa hồng. F<sub>1</sub> tự thụ phấn, thu được F<sub>2 </sub>có kiểu hình phân li theo tỉ lệ: 25% cây hoa đỏ : 50% cây hoa hồng : 25% cây hoa trắng. Biết rằng sự biểu hiện của gene không phụ thuộc vào môi trường. Theo lí thuyết, mỗi nhận định sau đây là Đúng hay Sai?",
+   "statements": [
+    {
+     "text": "Đời con của một cặp bố mẹ bất kì đều có tỉ lệ kiểu gene giống tỉ lệ kiểu hình.",
+     "answer": true
+    },
+    {
+     "text": "Chỉ cần dựa vào kiểu hình cũng có thể phân biệt được cây có kiểu gene đồng hợp tử và cây có kiểu gene dị hợp tử.",
+     "answer": true
+    },
+    {
+     "text": "Nếu cho cây hoa đỏ ở F<sub>2</sub> giao phấn với cây hoa trắng, thu được đời con có kiểu hình phân li theo tỉ lệ 1 cây hoa đỏ : 1 cây hoa trắng.",
+     "answer": false
+    },
+    {
+     "text": "Kiểu hình hoa hồng là kết quả tương tác giữa các allele của cùng một gene.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Hình mô tả sự trao đổi chéo không cân giữa hai chromatid khác nguồn gốc của một cặp NST tương đồng. Xét một tế bào sinh tinh, chỉ xảy ra một trao đổi như hình, giảm phân bình thường.<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig09.png\" style=\"width:425px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "statements": [
+    {
+     "text": "Trao đổi chéo không cân có thể tạo một chromatid lặp đoạn và một chromatid mất đoạn.",
+     "answer": true
+    },
+    {
+     "text": "Cả bốn chromatid trong tế bào đều bị biến đổi cấu trúc.",
+     "answer": false
+    },
+    {
+     "text": "Theo lí thuyết có hai trong bốn giao tử mang NST bị biến đổi cấu trúc.",
+     "answer": true
+    },
+    {
+     "text": "Sự lặp đoạn có thể làm tăng số bản sao gene trên NST.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Ở người, một bệnh di truyền do đột biến gene nằm trong DNA ti thể gây ra. Giả sử ti thể của hợp tử chỉ được truyền từ tế bào trứng và mọi người mang ti thể đột biến đều biểu hiện bệnh. Xét các nhận định sau:",
+   "statements": [
+    {
+     "text": "Gene gây bệnh này là gene ngoài nhân.",
+     "answer": true
+    },
+    {
+     "text": "Mẹ mắc bệnh, bố không mắc bệnh thì theo lí thuyết, tất cả các con của họ đều mắc bệnh.",
+     "answer": true
+    },
+    {
+     "text": "Bố mắc bệnh, mẹ không mắc bệnh thì theo lí thuyết, tất cả các con trai của họ đều mắc bệnh.",
+     "answer": false
+    },
+    {
+     "text": "Bệnh này di truyền theo quy luật phân li của Mendel.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Một nhóm học sinh nhân giống vô tính từ một cây mẹ, trồng các cây con trong hai điều kiện ánh sáng khác nhau; các yếu tố còn lại được giữ như nhau. Cây ở nhóm A có chiều dài thân trung bình 12 cm, nhóm B 18 cm (số liệu giả định).",
+   "statements": [
+    {
+     "text": "Các cây con có cùng kiểu gene nếu không phát sinh đột biến.",
+     "answer": true
+    },
+    {
+     "text": "Kết quả phù hợp với ảnh hưởng của môi trường lên kiểu hình.",
+     "answer": true
+    },
+    {
+     "text": "Chênh lệch chiều dài chứng minh đã phát sinh đột biến gene.",
+     "answer": false
+    },
+    {
+     "text": "Thí nghiệm có thể dùng để tìm hiểu thường biến.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Một nhóm học sinh dùng các cây con nhân vô tính từ cùng một cây mẹ, chia ngẫu nhiên thành hai nhóm, mỗi nhóm 20 cây. Nhóm A nhận ánh sáng mạnh, nhóm B nhận ánh sáng yếu; lượng nước, đất và nhiệt độ giống nhau. Sau 3 tuần, diện tích lá trung bình lần lượt là 12 cm² và 18 cm² (số liệu giả định). Giả sử không có đột biến.",
+   "statements": [
+    {
+     "text": "Ánh sáng là biến độc lập trong thí nghiệm này.",
+     "answer": true
+    },
+    {
+     "text": "Trong điều kiện khảo sát, cây ở nhóm B có diện tích lá trung bình lớn hơn nhóm A.",
+     "answer": true
+    },
+    {
+     "text": "Chênh lệch diện tích lá chứng minh hai nhóm đã có kiểu gene khác nhau.",
+     "answer": false
+    },
+    {
+     "text": "Để kiểm tra khả năng thay đổi kiểu hình khi môi trường thay đổi, có thể chia ngẫu nhiên mỗi nhóm thành hai phần, giữ một phần ở điều kiện cũ, chuyển phần kia sang mức ánh sáng còn lại rồi đo diện tích các lá mới cùng độ tuổi.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Một nhóm học sinh nghiên cứu ảnh hưởng của lượng nước tưới đến chiều dài thân cây. Các cây được nhân vô tính từ cùng một cây mẹ và chia ngẫu nhiên thành hai nhóm, mỗi nhóm 20 cây. Hai nhóm được trồng cùng loại đất, ánh sáng, nhiệt độ; lượng nước tưới mỗi ngày là 40 mL ở nhóm X và 80 mL ở nhóm Y. Sau 4 tuần, chiều dài thân trung bình lần lượt là 10 cm và 15 cm (số liệu giả định). Không phát sinh đột biến.",
+   "statements": [
+    {
+     "text": "Chiều dài thân là biến phụ thuộc của thí nghiệm.",
+     "answer": true
+    },
+    {
+     "text": "Số liệu cho thấy tăng lượng nước tưới luôn làm giảm chiều dài thân cây.",
+     "answer": false
+    },
+    {
+     "text": "Sự khác biệt chiều dài thân giữa hai nhóm phù hợp với hiện tượng thường biến.",
+     "answer": true
+    },
+    {
+     "text": "Nếu muốn đánh giá riêng ảnh hưởng của lượng nước khi khảo sát thêm hai mức ánh sáng, cần bố trí cả hai mức nước ở từng mức ánh sáng, giữ các yếu tố khác như nhau và lặp lại thí nghiệm.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Một phân tử DNA nhân đôi liên tiếp 3 lần. Có bao nhiêu mạch polynucleotide mới được tổng hợp từ nguyên liệu của môi trường nội bào?",
+   "answer": 14,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Trong quá trình dịch mã, các hình dưới mô tả các bước kéo dài chuỗi polypeptide. Hãy sắp xếp các hình theo đúng trình tự, viết liền các số.<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig10.png\" style=\"width:680px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "answer": 2143,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Ở E. coli, xét các trường hợp sau: (1) môi trường không có lactose, operon lac bình thường; (2) môi trường có lactose, operon lac bình thường; (3) môi trường không có lactose, vùng vận hành (O) bị đột biến làm protein ức chế không liên kết được; (4) môi trường có lactose, vùng khởi động (P) bị đột biến làm RNA polymerase không liên kết được. Có bao nhiêu trường hợp các gene cấu trúc Z, Y, A được phiên mã?",
+   "answer": 2,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Một gene có cấu trúc DNA mạch kép gồm 1200 cặp nucleotide và 3000 liên kết hydrogen. Đột biến mất một đoạn gồm ba cặp nucleotide làm số liên kết hydrogen giảm 8. Gene đột biến tái bản liên tiếp 2 lần. Môi trường cần cung cấp bao nhiêu nucleotide loại G? (Ghi số.)",
+   "answer": 1794,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Một gene mạch kép có 2000 nucleotide và 2400 liên kết hydrogen. Đột biến thay thế một cặp nucleotide làm số liên kết hydrogen tăng 1. Gene đột biến tái bản liên tiếp 3 lần. Môi trường cần cung cấp bao nhiêu nucleotide loại C?",
+   "answer": 2807,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Hình mô tả kĩ thuật chuyển gene người vào vi khuẩn. Cấu trúc số mấy trong hình là tế bào vi khuẩn đã tiếp nhận plasmid tái tổ hợp chứa đoạn DNA của người?<img class=\"qimg\" src=\"data/images/sinh12-ck1/fig11.png\" style=\"width:455px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"eager\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "answer": 4,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Một loài có 2n=14. Có 20 tế bào sinh tinh giảm phân; 4 tế bào không phân li một cặp NST ở giảm phân I, các tế bào còn lại bình thường. Giảm phân II bình thường. Có bao nhiêu giao tử chứa 8 NST?",
+   "answer": 8,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Cho AaBb × AaBb, các gene phân li độc lập, trội hoàn toàn. Trong số con có hai tính trạng trội, tỉ lệ con dị hợp đúng một cặp gene là bao nhiêu phần trăm? (Làm tròn đến hàng đơn vị, ghi số.)",
+   "answer": 44,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Ở một loài cây, hai gene A/a và B/b phân li độc lập. Kiểu gene có cả allele trội A và allele trội B (A–B–) cho hoa đỏ, các kiểu gene còn lại cho hoa trắng. Cho cây AaBb tự thụ phấn, thu được F₁. Theo lí thuyết, ở F₁ có bao nhiêu kiểu gene quy định hoa trắng?",
+   "answer": 5,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Ở một loài thú, gene quy định màu lông nằm trên vùng không tương đồng của X, M đen trội hoàn toàn so với m trắng. Cho XᴹXᵐ × XᵐY tạo F₁. Chọn ngẫu nhiên một con cái lông đen và một con đực F₁ giao phối. Xác suất một con F₂ là con cái lông trắng bằng bao nhiêu phần trăm?",
+   "answer": 12.5,
+   "tolerance": 0.01
+  },
+  {
+   "part": 3,
+   "content": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với a quy định mắt trắng, gene nằm trên vùng không tương đồng của X. Cho XᴬXᵃ × XᴬY tạo F₁. Chọn ngẫu nhiên một ruồi cái mắt đỏ F₁ giao phối với một ruồi đực mắt trắng. Theo lí thuyết, xác suất một con F₂ mắt trắng là bao nhiêu phần trăm?",
+   "answer": 25,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Hai gene liên kết, A và B trội hoàn toàn. Cây AB/ab tự thụ phấn với tần số hoán vị gene 20% ở cả hai giới. Tỉ lệ đời con biểu hiện cả hai tính trạng trội là bao nhiêu phần trăm? (Ghi số.)",
+   "answer": 66,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Một loài có 2n=24. Một tế bào sinh tinh giảm phân I không phân li một cặp NST, giảm phân II bình thường. Các giao tử kết hợp với giao tử bình thường. Có bao nhiêu NST trong hợp tử thể ba?",
+   "answer": 25,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Ở một loài thực vật 2n=18, học sinh quan sát ba tế bào trên các tiêu bản ở kì giữa nguyên phân: X có 18 NST, Y có 19 NST, Z có 27 NST. Giả sử mỗi bộ đơn bội gồm 9 NST và Z mang ba bộ hoàn chỉnh. Có bao nhiêu tế bào mang đột biến số lượng NST?",
+   "answer": 2,
+   "tolerance": 0
+  },
+  {
+   "part": 3,
+   "content": "Ở đậu Hà Lan, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp; allele B quy định hoa đỏ trội hoàn toàn so với allele b quy định hoa trắng; hai gene nằm trên hai cặp NST tương đồng khác nhau. Cho cây thân cao, hoa đỏ dị hợp về hai cặp gene tự thụ phấn, thu được F₁. Theo lí thuyết, trong số cây thân cao, hoa trắng ở F₁, cây dị hợp chiếm tỉ lệ bao nhiêu? (Viết kết quả dưới dạng số thập phân, làm tròn đến hai chữ số sau dấu phẩy.)",
+   "answer": 0.67,
+   "tolerance": 0.005
+  }
+ ]
+}
