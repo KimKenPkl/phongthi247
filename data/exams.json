@@ -1,7 +1,21 @@
 {
  "_doc": "Danh sach cac de thi site phat hanh. Admin tao de xong, them dong vao day de hoc sinh thay tren trang chu.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "exams": [
+  {
+   "id": "on-tap-ck1-ly12",
+   "title": "Đề cương ôn tập cuối kì 1 – Vật lí 12 (2026–2027)",
+   "category": "ly",
+   "subject": "Vật lí 12 – Nội năng và chuyển thể · Định luật I nhiệt động lực học · Khí lí tưởng · Các đẳng quá trình · Thuyết động học phân tử",
+   "count": 80,
+   "countLabel": "80 câu (60 TN + 10 Đ/S + 10 TLN)",
+   "durationMin": 90,
+   "code": "LY12-CK1",
+   "hasPassword": false,
+   "docHsUrl": "data/docs/de-cuong-ly12-ck1-hs.pdf",
+   "desc": "80 câu: Phần I (60 câu TN nhiều lựa chọn, 0,25 đ/câu) – Phần II (10 câu Đ/S theo QĐ 764) – Phần III (10 câu trả lời ngắn, 0,25 đ/câu). Kèm 7 hình minh họa và bảng số liệu.",
+   "hidden": false
+  },
   {
    "id": "on-tap-ck1-anh12",
    "title": "Đề cương ôn tập cuối kì 1 – Tiếng Anh 12 (2026–2027)",

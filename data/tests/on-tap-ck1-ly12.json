@@ -1,0 +1,975 @@
+{
+ "schema": 1,
+ "id": "on-tap-ck1-ly12",
+ "title": "Đề cương ôn tập cuối kì 1 – Vật lí 12 (2026–2027)",
+ "subject": "Vật lí 12 – Nội năng và chuyển thể · Định luật I nhiệt động lực học · Khí lí tưởng · Các đẳng quá trình · Thuyết động học phân tử",
+ "code": "LY12-CK1",
+ "hasPassword": false,
+ "durationMin": 90,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": true,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.25
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "60 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "10 câu. Mỗi câu có 4 ý a), b), c), d) – tại mỗi ý chọn Đúng hoặc Sai.",
+   "points": "1 ý đúng 0,10 – 2 ý 0,25 – 3 ý 0,50 – đủ 4 ý 1,00 (QĐ 764/QĐ-BGDĐT 2024). Có ý chọn sai ở bất kỳ ý nào thì câu đó 0 điểm."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "10 câu. Điền kết quả bằng số theo đơn vị được hỏi.",
+   "points": "0,25 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Kelvin là đơn vị đo của đại lượng nào sau đây?",
+   "options": [
+    "Nhiệt lượng",
+    "Nhiệt dung riêng",
+    "Nhiệt độ tuyệt đối",
+    "Nội năng"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt độ là đại lượng vật lí đặc trưng cho",
+   "options": [
+    "khối lượng của các phân tử cấu tạo nên vật",
+    "thể tích và áp suất của các phân tử cấu tạo nên vật",
+    "mức độ chuyển động nhiệt hỗn loạn của các phân tử cấu tạo nên vật",
+    "lực tương tác hút và đẩy giữa các phân tử cấu tạo nên vật"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Theo thang nhiệt độ Celsius, từ nhiệt độ đóng băng đến nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn được chia thành",
+   "options": [
+    "10 phần bằng nhau, mỗi phần là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image1.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "10 phần bằng nhau, mỗi phần là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image2.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "100 phần bằng nhau, mỗi phần là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image3.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "100 phần bằng nhau, mỗi phần là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image4.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Một nhiệt kế có phạm vi đo từ 263 K đến 1273 K dùng để đo nhiệt độ của các lò nung. Phạm vi đo của nhiệt kế này trong thang nhiệt độ Celsius là",
+   "options": [
+    "-20°C đến 1200°C",
+    "0°C đến 273°C",
+    "-10°C đến 1000°C",
+    "-12°C đến 1000°C"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Khi chất không chuyển thể, nhiệt dung riêng của chất có giá trị bằng nhiệt lượng cần truyền cho",
+   "options": [
+    "1 kg chất đó để nhiệt độ tăng 1 K",
+    "1 kg chất đó để nhiệt độ tăng 10 K",
+    "1 mol chất đó để nhiệt độ tăng 1 K",
+    "1 mol chất đó để nhiệt độ tăng 10 K"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt dung riêng của một chất là nhiệt lượng cần cung cấp để",
+   "options": [
+    "làm cho <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image5.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> chất đó tăng thêm <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image6.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> (hoặc <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image7.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">)",
+    "làm cho <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image8.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> chất đó chuyển thể hoàn toàn từ rắn sang lỏng",
+    "làm nóng chảy hoàn toàn <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image9.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> chất đó ở nhiệt độ nóng chảy",
+    "làm cho <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image10.png\" style=\"height:19.1px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> chất đó hóa hơi hoàn toàn ở nhiệt độ sôi"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt dung riêng của một chất là nhiệt lượng cần truyền cho",
+   "options": [
+    "1 g chất đó tăng thêm 273 K",
+    "1 kg chất đó tăng thêm 273 K",
+    "1 kg chất đó tăng thêm 1 K",
+    "1 g chất đó tăng thêm 1 K"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt dung riêng của một chất là nhiệt lượng cần cung cấp để",
+   "options": [
+    "1 kg chất tăng thêm 273 K",
+    "1 kg chất chuyển từ thể lỏng sang hơi ở nhiệt độ sôi",
+    "1 kg chất tăng thêm 1°C",
+    "1 kg chất chuyển từ thể rắn sang lỏng ở nhiệt độ nóng chảy"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Đơn vị của nhiệt nóng chảy riêng trong hệ SI là",
+   "options": [
+    "J/s",
+    "kg/J",
+    "J/kg",
+    "J/(kg·K)"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn một khối chất rắn có khối lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image11.png\" style=\"height:16px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> ở nhiệt độ nóng chảy được tính theo công thức nào sau đây?",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image12.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image13.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image14.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image15.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt nóng chảy riêng của đồng là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image16.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> có ý nghĩa là",
+   "options": [
+    "khối đồng sẽ toả ra nhiệt lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image17.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> khi nóng chảy hoàn toàn",
+    "mỗi kilôgam đồng cần thu nhiệt lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image18.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> để nóng chảy hoàn toàn ở nhiệt độ nóng chảy",
+    "khối đồng cần thu nhiệt lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image19.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> để hoá lỏng",
+    "mỗi kilôgam đồng toả ra nhiệt lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image20.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> khi nóng chảy hoàn toàn"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Biết nhiệt nóng chảy riêng của nước đá là 3,34.10<sup>5</sup> J/ kg. Người ta cung cấp nhiệt lượng 16,7.10<sup>5</sup> J có thể làm nóng chảy hoàn toàn bao nhiêu kg nước đá ở nhiệt độ nóng chảy. Bỏ qua sự trao đổi nhiệt với môi trường ?",
+   "options": [
+    "2 kg",
+    "5 kg",
+    "3 kg",
+    "0,668 kg"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở một áp suất xác định, nhiệt hóa hơi riêng của một chất lỏng có giá trị bằng nhiệt lượng cần cung cấp để",
+   "options": [
+    "làm nóng 1 kg chất lỏng thêm 1 K",
+    "làm nóng chảy hoàn toàn 1 kg chất rắn",
+    "hóa hơi hoàn toàn 1 kg chất lỏng ở nhiệt độ sôi",
+    "làm nguội 1 kg hơi đi 1 K"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Đơn vị đo của nhiệt hóa hơi riêng trong hệ SI là",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image21.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image22.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image23.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image24.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt lượng cần để làm cho 1 kg chất ở thể lỏng chuyển hoàn toàn sang thể khí ở nhiệt độ sôi được gọi là",
+   "options": [
+    "nhiệt hóa hơi riêng",
+    "nhiệt nóng chảy riêng",
+    "nhiệt độ sôi",
+    "nhiệt độ nóng chảy"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt hoá hơi riêng là",
+   "options": [
+    "nhiệt lượng cần để làm cho một kilogam chất đó hoá hơi hoàn toàn ở nhiệt độ xác định",
+    "nhiệt lượng cần cung cấp cho một lượng chất khí hóa hơi hoàn toàn ở nhiệt độ không đổi",
+    "nhiệt lượng cần cung cấp cho một lượng chất lỏng hóa hơi hoàn toàn ở nhiệt độ không đổi",
+    "nhiệt lượng cần để làm cho một kilogam chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ xác định"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hai mẫu đồng và nhôm có cùng khối lượng, nhận cùng nhiệt lượng và đều không chuyển thể. Coi nhiệt dung riêng của mỗi mẫu không đổi và của đồng nhỏ hơn của nhôm. Độ tăng nhiệt độ của mẫu đồng",
+   "options": [
+    "nhỏ hơn của mẫu nhôm",
+    "lớn hơn của mẫu nhôm",
+    "bằng của mẫu nhôm",
+    "phụ thuộc nhiệt độ ban đầu của hai mẫu"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Đun nóng đều đặn <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image25.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> nước đá ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image26.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> cho đến khi chuyển thành hơi nước ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image27.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Trong giai đoạn nước đá đang tan thành nước lỏng ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image28.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, nhiệt độ của hệ không tăng mặc dù vẫn nhận nhiệt liên tục. Nguyên nhân là do",
+   "options": [
+    "nhiệt lượng cung cấp bị tỏa ra môi trường xung quanh hết",
+    "nhiệt lượng nhận vào dùng để phá vỡ mạng liên kết tinh thể chất rắn, làm tăng thế năng tương tác giữa các phân tử mà không làm tăng động năng trung bình của chúng",
+    "nhiệt độ của nước đá không thể vượt quá <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image29.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> trong bất kì trường hợp nào",
+    "nhiệt dung riêng của nước đá trong giai đoạn này tiến tới vô cùng"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Một ấm chứa một lượng nước khối lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image30.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> đang sôi ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image31.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> Bỏ qua sự trao đổi nhiệt với môi trường. Nhiệt lượng cần cung cấp để toàn bộ lượng nước này hóa hơi là bao nhiêu? Biết nhiệt hóa hơi riêng của nước là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image32.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image33.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image34.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image35.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image36.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Bảng sau là nhiệt dung riêng của một số kim loại <img class=\"qimg\" src=\"data/img/on-tap-ck1-ly12/image37.png\" style=\"width:341px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"lazy\" decoding=\"async\" alt=\"hình câu hỏi\"> Truyền cùng nhiệt lượng Q lần lượt cho 4 thanh kim loại trên cùng khối lượng, nhiệt độ ban đầu như nhau. Kim loại có nhiệt độ sau cùng nhỏ nhất là",
+   "options": [
+    "Đồng",
+    "Sắt",
+    "Chì",
+    "Nhôm"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Một lượng khí trong xilanh kín nhận 550 J nhiệt lượng và thực hiện công 180 J để đẩy pittông. Sau đó, pittông được giữ cố định và khí tỏa 90 J nhiệt lượng. Trong cả hai giai đoạn, khí chỉ có thể thực hiện công khi pittông dịch chuyển. Nội năng của khí tăng bao nhiêu?",
+   "options": [
+    "280 J",
+    "460 J",
+    "640 J",
+    "820 J"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Một khối khí chứa trong xilanh kín nhận nhiệt lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image38.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> từ nguồn nhiệt bên ngoài, đồng thời dãn nở đẩy pít-tông sinh một công cơ học <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image39.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Độ biến thiên nội năng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image40.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> của khối khí là",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image41.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image42.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image43.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image44.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Một quả bóng khối lượng 150 g được thả rơi không vận tốc ban đầu từ độ cao 15 m xuống sân và nảy lên đến độ cao cực đại 12 m. Lấy <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image45.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Độ biến thiên nội năng của quả bóng, mặt sân và không khí xung quanh là",
+   "options": [
+    "4,5 J",
+    "12 J",
+    "15 J",
+    "3 J"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Khi truyền nhiệt lượng 3.10<sup>6</sup> J cho khí trong một xilanh hình trụ thì khí nở ra đẩy pit-tông làm thể tích của khí tăng thêm 0,5 m<sup>3</sup>. Biết áp suất của khí là 4.10<sup>6</sup> N/m<sup>2</sup> và coi áp suất này không đổi trong quá trình khí thực hiện công. Độ biến thiên nội năng của khí là:",
+   "options": [
+    "5.10<sup>6</sup> J",
+    "3,2.10<sup>6</sup> J",
+    "10<sup>6</sup> J",
+    "4,6.10<sup>6</sup> J"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Theo mô hình động học phân tử chất khí, các phân tử khí",
+   "options": [
+    "đứng yên nếu bình kín",
+    "luôn chuyển động theo cùng một hướng",
+    "chỉ dao động quanh các vị trí cố định",
+    "chuyển động hỗn loạn không ngừng"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Trong mô hình động học phân tử khí lí tưởng, nếu bỏ qua tác dụng của ngoại lực, giữa hai lần va chạm liên tiếp, mỗi phân tử được coi là",
+   "options": [
+    "chuyển động tròn đều",
+    "chuyển động thẳng đều",
+    "chuyển động thẳng nhanh dần đều",
+    "đứng yên"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Theo thuyết động học phân tử chất khí, các phân tử chất khí",
+   "options": [
+    "luôn đứng yên tại các vị trí cân bằng cố định trong không gian",
+    "chỉ chuyển động hỗn loạn khi nhiệt độ của khối khí đạt tới nhiệt độ sôi",
+    "chuyển động hỗn loạn, không ngừng; nhiệt độ của khí càng cao thì các phân tử chuyển động càng nhanh",
+    "dao động điều hòa xung quanh các nút mạng tinh thể"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Khí lí tưởng là mô hình chất khí giả định trong đó",
+   "options": [
+    "các phân tử khí có kích thước lớn và tương tác với nhau ở mọi khoảng cách",
+    "lực tương tác giữa các phân tử khí luôn là lực đẩy đàn hồi",
+    "các phân tử khí được coi là các chất điểm và chỉ tương tác với nhau khi va chạm",
+    "khối lượng của các phân tử khí hoàn toàn bằng 0"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Chuyển động Brown của các hạt phấn hoa lơ lửng trong nước chứng tỏ",
+   "options": [
+    "có lực tương tác giữa các phân tử nước",
+    "có lực đẩy giữa các phân tử trong hạt phấn hoa",
+    "các phân tử trong hạt phấn hoa chuyển động",
+    "các phân tử nước chuyển động không ngừng"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Câu nào sau đây nói về chuyển động của phân tử chất khí là <strong>không đúng</strong>?",
+   "options": [
+    "Các phân tử chuyển động không ngừng",
+    "Chuyển động của phân tử là do lực tương tác phân tử gây ra",
+    "Các phân tử chuyển động càng nhanh thì nhiệt độ chất khí càng cao",
+    "Giữa các lần va chạm, các phân tử khí chuyển động theo đường thẳng"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Hãy tìm ý <strong>không </strong>đúng với mô hình động học phân tử trong các ý sau?",
+   "options": [
+    "Tốc độ chuyển động của các phân tử cấu tạo nên vật càng lớn thì thể tích của vật càng lớn",
+    "Các phân tử chuyển động không ngừng",
+    "Các chất được cấu tạo từ các hạt riêng biệt là phân tử",
+    "Giữa các phân tử có lực tương tác gọi là lực liên kết phân tử"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Khi nói về khí lí tưởng, phát biểu nào sau đây <strong>sai</strong>?",
+   "options": [
+    "Khí lí tưởng là khí mà thể tích của các phân tử có thể bỏ qua",
+    "Khí lí tưởng là khí mà khối lượng của các phân tử có thể bỏ qua",
+    "Khí lí tưởng là khí mà các phân tử chỉ tương tác khi va chạm",
+    "Khí lí tưởng là khí có thể gây áp suất lên thành bình chứa"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Theo định luật Boyle, với một lượng khí lí tưởng xác định ở nhiệt độ không đổi, đại lượng nào sau đây không đổi?",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image46.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image47.png\" style=\"height:42.6px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image48.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image49.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Định luật Boyle mô tả quá trình biến đổi trạng thái của một khối khí lí tưởng xác định khi",
+   "options": [
+    "thể tích của khối khí được giữ không đổi",
+    "áp suất của khối khí được giữ không đổi",
+    "nhiệt độ tuyệt đối của khối khí được giữ không đổi",
+    "cả áp suất, thể tích và nhiệt độ đều biến thiên tự do"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Đối với một lượng khí lí tưởng xác định, khi nhiệt độ không đổi thì áp suất biến đổi",
+   "options": [
+    "tỉ lệ nghịch với thể tích",
+    "tỉ lệ thuận với bình phương thể tích",
+    "tỉ lệ thuận với thể tích",
+    "tỉ lệ nghịch với bình phương thể tích"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<img class=\"qimg\" src=\"data/img/on-tap-ck1-ly12/image50.png\" style=\"width:140px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"lazy\" decoding=\"async\" alt=\"hình câu hỏi\"> Một lượng khí lí tưởng xác định biến đổi trạng thái từ <em>1 </em>đến <em>2 </em>được biểu diễn như đồ thị hình bên. Khối khí ở trạng thái <em>1 </em>và trạng thái <em>2 </em>có cùng",
+   "options": [
+    "thể tích",
+    "nhiệt độ",
+    "mật độ phân tử",
+    "áp suất"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Một lượng khí lí tưởng xác định được nén từ trạng thái (1) đến trạng thái (2) ở nhiệt độ không đổi. So với áp suất ở trạng thái (1), áp suất ở trạng thái (2)",
+   "options": [
+    "lớn hơn",
+    "bằng nhau",
+    "nhỏ hơn",
+    "có thể lớn hơn hoặc nhỏ hơn"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "<img class=\"qimg\" src=\"data/img/on-tap-ck1-ly12/image51.png\" style=\"width:190px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"lazy\" decoding=\"async\" alt=\"hình câu hỏi\"> Một khối khí thực hiện các quá trình biến đổi trạng thái được mô tả bởi đồ thị trong hình bên dưới. Quá trình biến đổi trạng thái nào là đẳng nhiệt?",
+   "options": [
+    "Quá trình A – B",
+    "Quá trình B – C",
+    "Quá trình C – A",
+    "Không có quá trình nào"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Một lượng khí lí tưởng xác định ở trạng thái có thể tích V, áp suất p và nhiệt độ tuyệt đối T. Giữ nhiệt độ khí không đổi, giảm thể tích khí một nửa thì áp suất khí",
+   "options": [
+    "giảm đi 4 lần",
+    "tăng lên 4 lần",
+    "tăng lên 2 lần",
+    "giảm đi 2 lần"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Nén đẳng nhiệt một lượng khí lí tưởng từ thể tích 9 lít đến thể tích 6 lít thì áp suất tăng một lượng Δp = 50 (kPa). Áp suất ban đầu của khí đó là",
+   "options": [
+    "40 (kPa)",
+    "100 (kPa)",
+    "80 (kPa)",
+    "60 (kPa)"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Theo định luật Charles, với một lượng khí lí tưởng xác định ở áp suất không đổi, thể tích tỉ lệ thuận với",
+   "options": [
+    "nhiệt độ tuyệt đối",
+    "nhiệt độ Celsius",
+    "khối lượng riêng",
+    "nghịch đảo của nhiệt độ tuyệt đối"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Trong quá trình đẳng áp của một khối khí lí tưởng xác định, thể tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image52.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> của khối khí",
+   "options": [
+    "tỉ lệ nghịch với nhiệt độ tuyệt đối <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image53.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "tỉ lệ thuận với nhiệt độ tuyệt đối <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image54.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "tỉ lệ thuận với nhiệt độ Celsius <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image55.png\" style=\"height:16px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "không thay đổi khi nhiệt độ thay đổi"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Ở áp suất không đổi, thể tích của một khối lượng khí lí tưởng xác định",
+   "options": [
+    "tỉ lệ thuận với bình phương nhiệt độ tuyệt đối của nó",
+    "tỉ lệ thuận với nhiệt độ tuyệt đối của nó",
+    "tỉ lệ nghịch với bình phương nhiệt độ tuyệt đối của nó",
+    "tỉ lệ nghịch với nhiệt độ tuyệt đối của nó"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Trong hệ toạ độ (V,T), đường biểu diễn nào sau đây là đường đẳng áp?",
+   "options": [
+    "Đường thẳng song song với trục tung",
+    "Đường thẳng nếu kéo dài sẽ đi qua gốc toạ độ",
+    "Đường hypebol",
+    "Đường thẳng song song với trục hoành"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Hình vẽ biểu diễn hai đường đẳng áp của cùng một lượng khí lí tưởng xác định trên hệ trục thể tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image56.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> và nhiệt độ tuyệt đối <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image57.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Áp suất ứng với đường (1) so với áp suất ứng với đường (2) như thế nào? <img class=\"qimg\" src=\"data/img/on-tap-ck1-ly12/image58.png\" style=\"width:188px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"lazy\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "options": [
+    "Lớn hơn",
+    "Bằng nhau",
+    "Không đủ dữ kiện để so sánh",
+    "Nhỏ hơn"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Trên hệ trục tọa độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image59.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, đường biểu diễn quá trình đẳng áp của một lượng khí lí tưởng xác định là",
+   "options": [
+    "đường hyperbol nhận hai trục tọa độ làm tiệm cận",
+    "đường thẳng vuông góc với trục thể tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image60.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "đường thẳng có đường kéo dài đi qua gốc tọa độ O",
+    "đường elip khép kín"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Phát biểu nào sau đây <strong>không đúng</strong> khi nói về định luật Charles?",
+   "options": [
+    "Trong quá trình đẳng áp, thể tích của một lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối",
+    "Trong quá trình đẳng áp, tỉ số giữa thể tích và nhiệt độ tuyệt đối của một lượng khí xác định không đổi",
+    "Đường biểu diễn quá trình đẳng áp trong hệ toạ độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image61.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> là đoạn thẳng có đường kéo dài đi qua gốc tọa độ",
+    "Trong quá trình đẳng áp, khi nhiệt độ tăng từ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image62.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> lên <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image63.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> thì thể tích khí tăng lên gấp đôi"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Một xilanh thẳng đứng, chứa không khí ở nhiệt độ 17 °C.</strong> Pittông đặt cách đáy xilanh một đoạn h = 40 cm có thể dịch chuyển không ma sát. Khi không khí trong xilanh được nung nóng đến 47 °C thì pittông được nâng lên một khoảng bằng",
+   "options": [
+    "2,5 cm",
+    "4,1 cm",
+    "3 cm",
+    "4,7 cm"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Với một lượng khí lí tưởng xác định, hệ thức nào đúng giữa áp suất <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image64.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, thể tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image65.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> và nhiệt độ tuyệt đối <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image66.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">?",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image67.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> không đổi",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image68.png\" style=\"height:42.6px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> không đổi",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image69.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> không đổi",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image70.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> không đổi"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hệ thức nào sau đây là phương trình trạng thái của một lượng khí lí tưởng xác định?",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image71.png\" style=\"height:43.3px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image72.png\" style=\"height:43.3px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image73.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image74.png\" style=\"height:43.3px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Gọi p, V, T là các thông số trạng thái, m là khối lượng khí, M là khối lượng mol của khí và R là hằng số của khí lí tưởng. Phương trình Mendeleev-Clapeyron là",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image75.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image76.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image77.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image78.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Theo phương trình trạng thái của khí lí tưởng, tích của áp suất p và thể tích V của một khối lượng khí lí tưởng xác định",
+   "options": [
+    "không phụ thuộc vào nhiệt độ",
+    "tỉ lệ thuận với nhiệt độ tuyệt đối",
+    "tỉ lệ thuận với nhiệt độ Celsius",
+    "tỉ lệ nghịch với nhiệt độ tuyệt đối"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Động năng tịnh tiến trung bình của phân tử khí lí tưởng được xác định bằng biểu thức nào? Gọi <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image79.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> là hằng số Boltzmann, <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image80.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> là nhiệt độ tuyệt đối.",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image81.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image82.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image83.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image84.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Áp suất <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image85.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> mà các phân tử khí lí tưởng tác dụng lên thành bình chứa liên hệ với mật độ phân tử <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image86.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> và động năng tịnh tiến trung bình <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image87.png\" style=\"height:24.1px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> của phân tử theo hệ thức nào?",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image88.png\" style=\"height:24.1px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image89.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image90.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image91.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Một lượng khí xác định chứa trong bình kín có thể tích V. Gọi <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image92.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> là mật độ phân tử khí trong bình, <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image93.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> là giá trị trung bình của bình phương tốc độ chuyển động nhiệt của phân tử khí và m là khối lượng của một phân tử khí. Theo mô hình động học phân tử chất khí, áp suất p của khí được tính bằng công thức",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image94.png\" style=\"height:25.5px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image95.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image96.png\" style=\"height:25.5px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image97.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hệ thức <strong>đúng </strong>của áp suất chất khí theo mô hình động học phân tử là",
+   "options": [
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image98.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image99.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image100.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">",
+    "<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image101.png\" style=\"height:25.5px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Nhiệt độ của một lượng khí lí tưởng tăng từ 27 °C lên 327 °C. Động năng tịnh tiến trung bình của phân tử khí ở trạng thái sau bằng bao nhiêu lần giá trị ở trạng thái đầu?",
+   "options": [
+    "12,1 lần",
+    "2 lần",
+    "3 lần",
+    "4 lần"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Khi nhiệt độ tuyệt đối của một khối khí lí tưởng tăng từ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image102.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> lên <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image103.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, tốc độ căn quân phương <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image104.png\" style=\"height:30.5px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> của các phân tử khí sẽ",
+   "options": [
+    "tăng lên 2 lần",
+    "tăng lên <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image105.png\" style=\"height:22.0px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> lần",
+    "tăng lên 4 lần",
+    "giảm đi 2 lần"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Một lượng khí lí tưởng xác định có thể tích V, nhiệt độ tuyệt đối T. Nếu nhiệt độ tuyệt đối của khí tăng 3 lần thì động năng tịnh tiến trung bình của phân tử khí",
+   "options": [
+    "tăng lên 4 lần",
+    "tăng lên 3 lần",
+    "giảm đi 3 lần",
+    "giảm đi 4 lần"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Hệ quả nào sau đây<strong> đúng</strong> khi nói về mối quan hệ giữa động năng phân tử và nhiệt độ?",
+   "options": [
+    "Các phân tử chuyển động hỗn loạn nên tốc độ của các phân tử bằng nhau",
+    "Động năng trung bình của phân tử khí càng nhỏ thì nhiệt độ của khí càng cao",
+    "Người ta coi nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử theo một đơn vị khác",
+    "Các khí có bản chất khác nhau, khối lượng khác nhau, nhiệt độ như nhau thì động năng trung bình của các phân tử khác nhau"
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 2,
+   "content": "Xét cấu trúc của các thể và sự chuyển thể của các chất:",
+   "statements": [
+    {
+     "text": "Ở thể rắn kết tinh, các phân tử chỉ dao động quanh các vị trí cân bằng cố định trong không gian gọi là nút mạng tinh thể.",
+     "answer": true
+    },
+    {
+     "text": "Chất rắn vô định hình có nhiệt độ nóng chảy hoàn toàn xác định giống như chất rắn kết tinh.",
+     "answer": false
+    },
+    {
+     "text": "Hiện tượng sương mù xuất hiện vào sáng sớm mùa đông là ví dụ điển hình của quá trình ngưng tụ hơi nước trong khí quyển khi nhiệt độ không khí hạ thấp.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình một chất lỏng đang sôi ở áp suất tiêu chuẩn, nếu ta cung cấp ngọn lửa lớn hơn thì nhiệt độ của chất lỏng sẽ tăng nhanh hơn.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Khi rửa ly, nhiều người có thói quen xếp chồng các ly thủy tinh lên nhau ngay khi ly còn ướt để tiết kiệm diện tích. Việc sắp xếp như vậy có thể làm hai ly thủy tinh dính chặt vào nhau. Để tách hai ly ra, một bạn đổ nước lạnh vào ly bên trong rồi đặt cả hai ly vào một chậu nước nóng như hình dưới đây.<br><img class=\"qimg\" src=\"data/img/on-tap-ck1-ly12/image106.jpeg\" style=\"width:264px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"lazy\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "statements": [
+    {
+     "text": "Nội năng của ly thủy tinh bên ngoài thay đổi chủ yếu do thực hiện công.",
+     "answer": false
+    },
+    {
+     "text": "Nước lạnh làm ly thủy tinh bên trong giảm nhiệt độ, do đó nội năng của ly bên trong giảm.",
+     "answer": true
+    },
+    {
+     "text": "Nước nóng trong chậu truyền nhiệt cho ly bên ngoài, do đó nội năng của nước nóng trong chậu tăng lên.",
+     "answer": false
+    },
+    {
+     "text": "Ly bên trong giảm nhiệt độ nên co lại, ly bên ngoài tăng nhiệt độ nên nở ra, nhờ đó có thể tách hai ly ra khỏi nhau.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Đun 0,20 kg nước đá tinh khiết ở −10 °C đến khi đá vừa tan hết ở 0 °C, tại áp suất khí quyển chuẩn. Nhiệt dung riêng của nước đá là 2 100 J/(kg·K) và nhiệt nóng chảy riêng là 334 000 J/kg. Bỏ qua nhiệt lượng bình chứa thu vào và nhiệt lượng thất thoát.",
+   "statements": [
+    {
+     "text": "Nhiệt dung riêng của nước đá và của nước lỏng luôn có cùng giá trị.",
+     "answer": false
+    },
+    {
+     "text": "Để xác định nhiệt lượng làm nóng chảy hoàn toàn nước đá ở nhiệt độ nóng chảy, cần biết khối lượng và nhiệt nóng chảy riêng của nước đá.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tăng gấp đôi khối lượng nước đá ban đầu và vẫn giữ nguyên các điều kiện đã nêu thì nhiệt lượng dùng riêng để làm tan hết đá tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng cần cung cấp cho cả quá trình là 66,8 kJ.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá bằng nhiệt lượng kế:",
+   "statements": [
+    {
+     "text": "Nhiệt nóng chảy riêng của một chất rắn có giá trị đúng bằng nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn một đơn vị khối lượng chất đó ở nhiệt độ nóng chảy.",
+     "answer": true
+    },
+    {
+     "text": "Đơn vị của nhiệt nóng chảy riêng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image107.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> trong hệ SI là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image108.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">.",
+     "answer": false
+    },
+    {
+     "text": "Nếu học sinh không dùng giấy thấm lau khô nước lỏng dính bên ngoài các viên đá ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image109.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> trước khi thả vào nhiệt lượng kế thì giá trị <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image110.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> xác định được từ thực nghiệm sẽ nhỏ hơn giá trị thực tế.",
+     "answer": true
+    },
+    {
+     "text": "Thả một miếng nhôm khối lượng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image111.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> ở nhiệt độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image112.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> vào một khối nước đá rất lớn ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image113.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Biết nhiệt dung riêng của nhôm là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image114.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> và nhiệt nóng chảy riêng của nước đá là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image115.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Bỏ qua hao phí nhiệt ra môi trường. Khối lượng nước đá tan chảy sau khi cân bằng nhiệt là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image116.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Dùng một bếp điện có công suất 1000 W đun một ấm nhôm có khối lượng 300 gam chứa 0,5 lít nước ở nhiệt độ 25 °C ở áp suất tiêu chuẩn cho đến sôi nước và bắt đầu hoá hơi. Biết nhiệt dung riêng của nhôm và nước lần lượt là 880 J/kg.K và 4200 J/kg.K. Khối lượng riêng của nước là 1000 kg/m<sup>3</sup>. Bỏ qua sự truyền nhiệt ra ngoài môi trường.",
+   "statements": [
+    {
+     "text": "Nếu cùng một khối lượng, cùng nhận một nhiệt lượng như nhau nước sẽ tăng nhiệt độ nhiều hơn nhôm do nước có nhiệt dung riêng lớn hơn.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng cần cung cấp cho một lượng chất lỏng hoá hơi ở nhiệt độ không đổi phụ thuộc vào khối lượng và bản chất của chất lỏng.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian đun đến khi sôi nước là xấp xỉ 6 phút.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt hoá hơi riêng của một chất giảm khi nhiệt độ tăng.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Một lượng khí lí tưởng xác định ở trạng thái (1) có áp suất 100 kPa, thể tích 3,0 L và nhiệt độ 300 K. Khí bị nén đẳng nhiệt đến trạng thái (2) có thể tích 1,5 L. Từ trạng thái (2), khí được nung nóng đẳng tích đến trạng thái (3) có nhiệt độ 450 K.",
+   "statements": [
+    {
+     "text": "Từ trạng thái (1) đến trạng thái (2), áp suất tăng vì thể tích giảm ở nhiệt độ không đổi.",
+     "answer": true
+    },
+    {
+     "text": "Đường biểu diễn quá trình từ trạng thái (2) đến trạng thái (3) trên đồ thị có trục hoành là nhiệt độ tuyệt đối và trục tung là áp suất, nếu kéo dài, đi qua gốc tọa độ.",
+     "answer": true
+    },
+    {
+     "text": "Từ trạng thái (2) đến trạng thái (3), áp suất của khí tăng thêm 150 kPa.",
+     "answer": false
+    },
+    {
+     "text": "Nếu từ trạng thái (3) cho khí giãn nở đẳng nhiệt đến thể tích 3,0 L thì áp suất của khí bằng 150 kPa.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Một lượng khí xác định có thể tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image117.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, nhiệt độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image118.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> và áp suất <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image119.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Biết ở điều kiện tiêu chuẩn (<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image120.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">; <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image121.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">), 1 mol khí có thể tích bằng 22,4 lít.",
+   "statements": [
+    {
+     "text": "Đưa khối khí về điều kiện tiêu chuẩn thì thể tích của nó xấp xỉ bằng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image122.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">.",
+     "answer": true
+    },
+    {
+     "text": "Nếu kết quả được làm tròn đến chữ số thứ ba sau dấu phẩy thập phân thì số mol của khối khí bằng 0,004 mol.",
+     "answer": true
+    },
+    {
+     "text": "Từ trạng thái ban đầu, nén khí để thể tích giảm đi <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image123.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, nhiệt độ khí tăng lên đến <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image124.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"><sup> </sup>thì áp suất khí lúc này bằng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image125.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">.",
+     "answer": false
+    },
+    {
+     "text": "Nếu thể tích giảm còn <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image126.png\" style=\"height:39.7px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> thể tích ban đầu và áp suất tăng 20% so với áp suất ban đầu thì nhiệt độ của khối khí sau khi nén bằng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image127.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Xét mô hình động học và các thông số trạng thái của chất khí:",
+   "statements": [
+    {
+     "text": "Hai bình kín có cùng thể tích, bình A chứa khí Helium (<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image128.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">) và bình B chứa khí Oxygen (<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image129.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">) ở cùng nhiệt độ tuyệt đối <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image130.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Động năng tịnh tiến trung bình của phân tử Helium bằng động năng tịnh tiến trung bình của phân tử Oxygen.",
+     "answer": true
+    },
+    {
+     "text": "Ở cùng nhiệt độ tuyệt đối <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image131.png\" style=\"height:16.3px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, tốc độ căn quân phương của phân tử Helium lớn gấp 8 lần tốc độ căn quân phương của phân tử Oxygen.",
+     "answer": false
+    },
+    {
+     "text": "Một bình kín dung tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image132.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> chứa <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image133.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> phân tử khí lí tưởng. Tổng động năng tịnh tiến của toàn bộ các phân tử khí trong bình là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image134.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Áp suất mà khối khí tác dụng lên thành bình là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image135.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">.",
+     "answer": true
+    },
+    {
+     "text": "Nếu đồng thời tăng nhiệt độ tuyệt đối của khối khí lên gấp đôi và nén thể tích khối khí giảm đi một nửa thì áp suất khí tác dụng lên thành bình sẽ tăng lên gấp 4 lần.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Một khối khí lí tưởng thực hiện các đẳng quá trình (1) <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image136.png\" style=\"height:16px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> (2) → (3) như được mô tả trong hình dưới đây<br><img class=\"qimg\" src=\"data/img/on-tap-ck1-ly12/image137.png\" style=\"width:217px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"lazy\" decoding=\"async\" alt=\"hình câu hỏi\"><br>Biết p<sub>2</sub> = 2p<sub>1</sub>; V<sub>3</sub> = 2V<sub>1</sub>. Mỗi ý sau đây là đúng hay sai?",
+   "statements": [
+    {
+     "text": "Nhiệt độ khí ở trạng thái (3) gấp 3 lần nhiệt độ khí ở trạng thái (1): T<sub>3</sub> = 3T<sub>1</sub>.",
+     "answer": false
+    },
+    {
+     "text": "(2) → (3) là quá trình đẳng áp.",
+     "answer": true
+    },
+    {
+     "text": "Thể tích khí ở trạng thái (2) là: <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image139.png\" style=\"height:43.3px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">.",
+     "answer": false
+    },
+    {
+     "text": "(1) → (2) là quá trình đẳng nhiệt.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Một nhóm học sinh thực hiện thí nghiệm khảo sát mối liên hệ giữa thể tích và nhiệt độ của một lượng khí xác định (được coi là khí lí tưởng) khi giữ áp suất không đổi. Dụng cụ thí nghiệm gồm áp kế; xilanh; pit-tông gắn với tay quay; hộp chứa nước nóng và cảm biến nhiệt độ như hình vẽ. Các thao tác thí nghiệm như sau:<br>(1) Đọc giá trị phần thể tích chứa khí của xilanh và số chỉ của cảm biến nhiệt độ đo nhiệt độ khí trong xilanh lúc đầu.<br>(2) Đổ nước nóng vào hộp chứa cho ngập hoàn toàn xi lanh.<br>(3) Dịch chuyển pit-tông từ từ sao cho số chỉ của áp kế không đổi. Đọc giá trị của phần thể tích chứa khí và nhiệt độ sau mỗi phút và ghi kết quả.<br>Kết quả đo giá trị của phần thể tích chứa khí và nhiệt độ sau mỗi phút như bảng sau:<br><img class=\"qimg\" src=\"data/img/on-tap-ck1-ly12/image140.png\" style=\"width:460px;max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px\" loading=\"lazy\" decoding=\"async\" alt=\"hình câu hỏi\">",
+   "statements": [
+    {
+     "text": "Thí nghiệm này khảo sát mối liên hệ giữa thể tích và nhiệt độ của một lượng khí xác định khi áp suất không đổi nên có thể không cần dùng áp kế.",
+     "answer": false
+    },
+    {
+     "text": "Trong phạm vi sai số cho phép trong thí nghiệm, nhóm học sinh đã rút ra nhận xét: “Khi áp suất không đổi, thể tích của khí trong xilanh giảm tỉ lệ thuận với nhiệt độ tuyệt đối của nó”.",
+     "answer": true
+    },
+    {
+     "text": "Từ kết quả thu được, nhóm học sinh đã vẽ được đồ thị biểu diễn sự phụ thuộc của thể tích V vào nhiệt độ t ( °C) của khí trong thí nghiệm là đường thẳng có đường kéo dài không đi qua gốc tọa độ O của hệ tọa độ V – t ( °C).",
+     "answer": true
+    },
+    {
+     "text": "Khi dịch chuyển pit-tông, mật độ phân tử khí trong xilanh ở thí nghiệm tăng lên khi nhiệt độ của khối khí trong xilanh giảm.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Một khối nước 2,0 kg thu 84 kJ nhiệt lượng và nóng lên đến 30 °C. Biết nhiệt dung riêng của nước là 4 200 J/(kg·K). Nhiệt độ ban đầu của nước bằng bao nhiêu độ Celsius?",
+   "answer": 20
+  },
+  {
+   "part": 3,
+   "content": "Pha trộn <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image141.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> nước ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image142.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> với <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image143.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> nước ở <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image144.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Bỏ qua sự truyền nhiệt cho môi trường và bình chứa. Nhiệt độ cân bằng của hỗn hợp nước bằng bao nhiêu <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image145.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">?",
+   "answer": 40
+  },
+  {
+   "part": 3,
+   "content": "Người ta dùng một lò nung điện có công suất 20000 W để làm nóng chảy hoàn toàn 2 kg đồng có nhiệt độ ban đầu <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image146.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Biết đồng nóng chảy ở nhiệt độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image147.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Chỉ có 50% năng lượng điện tiêu thụ của lò được dùng vào việc làm đồng nóng lên và nóng chảy hoàn toàn ở nhiệt độ không đổi. Nhiệt dung riêng của đồng là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image148.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">; nhiệt nóng chảy riêng của đồng là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image149.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Thời gian cần thiết để làm nóng chảy hoàn toàn khối đồng là bao nhiêu giây (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "answer": 116
+  },
+  {
+   "part": 3,
+   "content": "Một người cọ xát một miếng sắt dẹt có khối lượng 150 g trên một tấm đá mài. Sau một khoảng thời gian, miếng sắt nóng thêm 12°C<strong>. </strong>Công mà người này đã thực hiện là bao nhiêu Jun, giả sử rằng 40% công đó được dùng để làm nóng miếng sắt. Biết nhiệt dung riêng của sắt là 460 J/(kg.K). <em>(</em>Kết quả làm tròn tới hàng đơn vị).",
+   "answer": 2070
+  },
+  {
+   "part": 3,
+   "content": "Đun một lượng khí helium lí tưởng từ 27 °C đến 127 °C. Biết hằng số Boltzmann <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image150.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> J/K. Độ tăng động năng tịnh tiến trung bình của một phân tử helium bằng bao nhiêu, tính theo đơn vị <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image151.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> J? Làm tròn đến hàng phần trăm.",
+   "answer": 2.07
+  },
+  {
+   "part": 3,
+   "content": "Tính tốc độ căn quân phương <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image152.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> của các phân tử khí Nitrogen (<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image153.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, khối lượng mol <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image154.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">) ở nhiệt độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image155.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Lấy hằng số khí lí tưởng <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image156.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Giá trị của <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image157.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> bằng bao nhiêu m/s? (Kết quả làm tròn đến hàng đơn vị).",
+   "answer": 517
+  },
+  {
+   "part": 3,
+   "content": "Một bình cứng chứa khí lí tưởng ở nhiệt độ 27 °C, áp suất 40 atm. Cho thoát ra ngoài một nửa số mol khí ban đầu rồi đóng van. Khi khí còn lại đạt trạng thái cân bằng ở 12 °C, áp suất trong bình bằng bao nhiêu atm?",
+   "answer": 19
+  },
+  {
+   "part": 3,
+   "content": "Một bọt khí có thể tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image158.png\" style=\"height:24.1px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> ở đáy một hồ nước sâu <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image159.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, tại đó nhiệt độ nước là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image160.png\" style=\"height:24.1px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Bọt khí nổi lên đến mặt nước có nhiệt độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image161.png\" style=\"height:24.1px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Cho biết áp suất khí quyển trên mặt hồ là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image162.png\" style=\"height:24.1px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, khối lượng riêng của nước là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image163.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, gia tốc trọng trường <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image164.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Thể tích của bọt khí khi vừa lên tới sát mặt nước bằng bao nhiêu <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image165.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">? (Kết quả làm tròn đến hàng phần mười).",
+   "answer": 2.6
+  },
+  {
+   "part": 3,
+   "content": "Đỉnh Fansipan - &quot;Nóc nhà của Đông Dương&quot; là đỉnh núi cao nhất nước ta cao <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image166.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> so với mực nước biển, là điểm đến mà không những các nhà leo núi mà ngay cả những tín đồ tham quan Sa Pa cũng muốn chinh phục và khám phá một lần trong đời. Cho rằng mỗi khi lên cao <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image167.png\" style=\"height:17.7px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> thì áp suất khí quyển giảm 1 mmHg, nhiệt độ tại đỉnh núi là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image168.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> và khối lượng riêng của không khí ở điều kiện tiêu chuẩn (áp suất <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image169.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, nhiệt độ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image170.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">) là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image171.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Cho biết áp suất của khí quyển tại mực nước biển là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image172.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Coi không khí là khí lí tưởng. Khối lượng riêng của không khí ở đỉnh núi Fansipan bằng bao nhiêu <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image173.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> <em>(làm tròn k</em><em>ế</em><em>t qu</em><em>ả</em><em> đ</em><em>ế</em><em>n ch</em><em>ữ</em><em> s</em><em>ố</em><em> hàng ph</em><em>ầ</em><em>n trăm)?</em>",
+   "answer": 0.75
+  },
+  {
+   "part": 3,
+   "content": "Căn phòng có thể tích <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image174.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Tăng nhiệt độ của phòng từ <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image175.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\"> đến <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image176.png\" style=\"height:20.5px;width:auto;vertical-align:-0.28em;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">. Biết khối lượng riêng của không khí ở điều kiện tiêu chuẩn (<img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image177.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">) là <img class=\"qimg-inline\" src=\"data/img/on-tap-ck1-ly12/image178.png\" style=\"height:23.4px;width:auto;vertical-align:middle;margin:0 2px;display:inline-block\" loading=\"lazy\" decoding=\"async\" alt=\"công thức\">, áp suất không đổi. Khối lượng không khí thoát ra khỏi căn phòng bằng bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "answer": 4.23
+  }
+ ]
+}
