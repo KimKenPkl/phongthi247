@@ -1,0 +1,699 @@
+{
+  "schema": 2,
+  "id": "de-cuong-gdqp12-ck1",
+  "title": "Đề cương ôn tập cuối kì 1 – GDQP & AN 12 (2026–2027)",
+  "subject": "GDQP & AN 12 · Bài 4 (Diễn biến hòa bình, bạo loạn lật đổ) · Bài 5 (Truyền thống đánh giặc giữ nước của địa phương)",
+  "code": "GDQP12-CK1",
+  "hasPassword": false,
+  "durationMin": 60,
+  "shuffleQuestions": false,
+  "shuffleOptions": false,
+  "showAnswersAfterSubmit": true,
+  "scoring": {
+    "strictPart2": true,
+    "part1": 0.25,
+    "part2": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "part3": 0.25
+  },
+  "parts": [
+    {
+      "part": 1,
+      "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+      "hint": "40 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+      "points": "0,25 điểm/câu"
+    },
+    {
+      "part": 2,
+      "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+      "hint": "10 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+      "points": "1 ý đúng 0,10 – 2 ý 0,25 – 3 ý 0,50 – đủ 4 ý 1,00 (QĐ 764/QĐ-BGDĐT 2024). Có ý chọn sai ở bất kỳ ý nào thì câu đó 0 điểm."
+    }
+  ],
+  "questions": [
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Theo nội dung bài học, đặc điểm nào phân biệt chiến lược “diễn biến hòa bình” với tiến công quân sự trực diện?",
+      "options": [
+        "Chủ yếu sử dụng sức ép quân sự trực diện nhằm buộc bên kia thay đổi chính sách.",
+        "Chủ yếu tổ chức các hoạt động giao lưu để tăng cường hiểu biết giữa các bên.",
+        "Chủ yếu sử dụng biện pháp phi quân sự nhằm tác động, chuyển hóa từ bên trong.",
+        "Chủ yếu giải quyết bất đồng bằng đàm phán và hợp tác trên cơ sở tự nguyện."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Dấu hiệu nào có ý nghĩa quyết định khi nhận diện bạo loạn lật đổ theo nội dung bài học?",
+      "options": [
+        "Hoạt động bạo lực có tổ chức nhằm lật đổ chính quyền.",
+        "Hoạt động tập thể có tổ chức nhằm kiến nghị thay đổi một chính sách.",
+        "Tranh luận công khai về những bất đồng trong đời sống xã hội.",
+        "Vụ xô xát giữa các cá nhân xuất phát từ mâu thuẫn riêng."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Trong một cuộc thảo luận về an ninh, bạn A chỉ ra một sai sót và dẫn tài liệu làm căn cứ. Bạn B cho rằng bất cứ ý kiến trái chiều nào cũng là hành vi gây rối. Nhận xét nào phù hợp?",
+      "options": [
+        "Cần xem xét nội dung, chứng cứ và tính hợp pháp của cách bày tỏ ý kiến.",
+        "Cần đánh giá ý kiến dựa chủ yếu vào mức độ đồng tình của tập thể.",
+        "Cần xem mọi ý kiến trái chiều là dấu hiệu của hành vi gây rối.",
+        "Cần tránh trao đổi về sai sót để bảo đảm sự thống nhất trong nhóm."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Nhận định nào phù hợp nhất về phạm vi tác động được đề cập trong bài học về “diễn biến hòa bình”?",
+      "options": [
+        "Được xác định theo phương tiện truyền thông sử dụng, không xét đến mục đích tác động.",
+        "Chủ yếu liên quan kinh tế, còn văn hóa và thông tin là những lĩnh vực độc lập.",
+        "Chủ yếu giới hạn ở chính trị và chỉ ảnh hưởng đến người tham gia quản lí nhà nước.",
+        "Có thể liên quan đồng thời đến chính trị, kinh tế, văn hóa, tư tưởng và thông tin."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Hành động nào thể hiện đầy đủ trách nhiệm của học sinh trước thông tin an ninh, trật tự chưa được xác minh?",
+      "options": [
+        "Chủ động chia sẻ thông tin kèm lời nhắc rằng người đọc cần tự kiểm chứng.",
+        "Kiểm chứng thông tin, tuân thủ pháp luật và trao đổi với người có trách nhiệm khi cần.",
+        "Chuyển thông tin vào nhóm riêng để các thành viên tự quyết định độ tin cậy.",
+        "Tự đưa ra kết luận dựa trên kinh nghiệm rồi mới tìm nguồn để đối chiếu."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Một bản tin đúng về thời điểm xảy ra sự việc nhưng đưa ra kết luận chưa có bằng chứng. Khi đọc bản tin, học sinh cần làm gì?",
+      "options": [
+        "Chấp nhận kết luận vì một chi tiết trong bản tin đã được xác nhận.",
+        "Bác bỏ toàn bộ bản tin vì kết luận chưa được kiểm chứng.",
+        "Tách dữ kiện đã xác nhận khỏi kết luận chưa đủ căn cứ.",
+        "Chỉ xem xét kết luận nếu bản tin có nhiều người bình luận."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Khi cần xác minh một thông báo khẩn liên quan đến an ninh, trật tự, nguồn nào phù hợp nhất?",
+      "options": [
+        "Bản sao thông báo do một tài khoản thường xuyên đăng tin địa phương chia sẻ.",
+        "Ảnh chụp văn bản có dấu đỏ nhưng không xác định được ngày ban hành.",
+        "Bản tin tổng hợp được nhiều nhóm cộng đồng dẫn lại cùng thời điểm.",
+        "Thông báo còn hiệu lực trên kênh chính thức của cơ quan có thẩm quyền."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Mục đích trực tiếp của việc rèn luyện khả năng nhận diện tin sai lệch là gì?",
+      "options": [
+        "Rút ngắn thời gian lựa chọn thông tin bằng cách dựa vào ý kiến số đông.",
+        "Tăng khả năng nhận biết những bài viết có sức lan truyền lớn.",
+        "Đánh giá độ xác thực để lựa chọn cách ứng xử phù hợp và có trách nhiệm.",
+        "Xác định quan điểm của người đăng trước khi đánh giá nội dung thông tin."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Một thông báo cũ về an ninh, trật tự được chia sẻ lại như thông báo mới. Yếu tố nào cần kiểm tra trước tiên?",
+      "options": [
+        "Số người đã đọc thông báo trong lần đăng đầu tiên.",
+        "Ngày ban hành, thời hạn áp dụng và thông báo cập nhật.",
+        "Cách trình bày của thông báo so với các bài đăng khác.",
+        "Mức độ quen thuộc của tên tài khoản chia sẻ."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Tiêu chí nào phù hợp nhất để phân biệt hai khái niệm “diễn biến hòa bình” và bạo loạn lật đổ?",
+      "options": [
+        "Phương thức tác động chủ yếu và tính chất sử dụng bạo lực.",
+        "Phạm vi địa lí và số lượng người tiếp nhận thông tin.",
+        "Mức độ quan tâm của công chúng và số tổ chức tham gia.",
+        "Thời gian diễn ra và phương tiện truyền tải thông tin."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Khi đánh giá một ý kiến phản biện, tiêu chí nào có giá trị nhất để phân biệt với kích động bạo lực?",
+      "options": [
+        "Danh tính người phát biểu và mức độ phổ biến của quan điểm.",
+        "Nội dung, căn cứ và việc có kêu gọi hành vi trái pháp luật hay không.",
+        "Việc ý kiến có trùng với kết luận của người tổ chức thảo luận hay không.",
+        "Mức độ gay gắt của lời văn và số người phản đối ý kiến đó."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Biểu hiện nào thể hiện ý thức giữ gìn đoàn kết trong môi trường học đường khi có bất đồng?",
+      "options": [
+        "Chỉ trao đổi với những bạn có cùng nhận định.",
+        "Đề nghị mọi người chấp nhận quan điểm của số đông.",
+        "Tránh đề cập đến chứng cứ có thể làm thay đổi ý kiến chung.",
+        "Lắng nghe, kiểm tra thông tin và trao đổi trên tinh thần tôn trọng."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Một bài đăng kêu gọi học sinh tập trung gây rối và giữ bí mật với gia đình. Căn cứ nào đáng quan tâm nhất?",
+      "options": [
+        "Việc thông tin được trình bày dưới hình thức lời kêu gọi tập thể.",
+        "Việc thông báo được lan truyền chủ yếu trong các nhóm riêng.",
+        "Việc người đăng lựa chọn đối tượng tiếp nhận là học sinh.",
+        "Nội dung hướng người đọc đến hành vi gây rối, trái pháp luật."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Khi gặp nội dung có dấu hiệu kích động bạo lực, phương án nào phù hợp nhất với trách nhiệm học sinh?",
+      "options": [
+        "Công khai danh tính người đăng để cảnh báo những người có thể tiếp xúc.",
+        "Tranh luận trực tiếp với người đăng cho đến khi người đó xóa nội dung.",
+        "Không lan truyền; sử dụng chức năng báo cáo và trao đổi với người có trách nhiệm.",
+        "Chuyển tiếp nội dung tới nhiều nhóm để cùng đánh giá mức độ nguy hiểm."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Khi phát hiện mình đã chia sẻ một thông tin sai về địa phương, học sinh nên thực hiện việc nào?",
+      "options": [
+        "Chỉ xóa bài đăng và cho rằng sự việc đã được giải quyết.",
+        "Sửa hoặc gỡ thông tin sai, đính chính với người đã tiếp nhận khi có thể.",
+        "Giữ nguyên bài đăng rồi chờ người đọc tự phát hiện sai sót.",
+        "Chuyển trách nhiệm kiểm chứng cho người đã gửi thông tin ban đầu."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Bạn gửi đoạn video về sự việc ở địa phương và nói đã xem nhiều người đăng lại. Em nên phản hồi thế nào?",
+      "options": [
+        "Chờ thêm bình luận đồng tình rồi chia sẻ để tránh kết luận quá sớm.",
+        "Đề nghị kiểm tra bản gốc, thời điểm và bối cảnh rồi mới quyết định chia sẻ.",
+        "Chia sẻ vào nhóm lớp để mỗi người tự kiểm tra và đánh giá video.",
+        "Đăng lại video kèm chú thích rằng đây là thông tin do bạn bè cung cấp."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Một nhóm trên mạng đề nghị học sinh tham gia phá hoại tài sản. Cách ứng xử nào bảo đảm an toàn nhất?",
+      "options": [
+        "Từ chối tham gia, không tiếp tay và báo giáo viên hoặc người có trách nhiệm.",
+        "Chuyển lời mời cho các bạn khác để cùng thảo luận cách xử lí.",
+        "Đề nghị gặp nhóm để giải thích vì sao hành vi đó không phù hợp.",
+        "Tiếp tục theo dõi cuộc trao đổi để tự xác định ý định thực sự của nhóm."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Một bài viết sử dụng nhiều số liệu nhưng không giải thích nguồn và cách thu thập. Căn cứ nào giúp đánh giá giá trị của các số liệu?",
+      "options": [
+        "Mức độ chính xác của cách trình bày và độ dài bài viết.",
+        "Sự phù hợp của các số liệu với ý kiến sẵn có của người đọc.",
+        "Khả năng truy xuất nguồn, phương pháp thu thập và bối cảnh số liệu.",
+        "Số lần bài viết được dẫn lại trong các cuộc thảo luận."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Một tài khoản tự xưng cơ quan chức năng gửi thông báo khẩn nhưng không có liên kết gốc. Em nên làm gì trước khi chuyển tiếp?",
+      "options": [
+        "Kiểm tra tên, ảnh đại diện và số người theo dõi của tài khoản gửi.",
+        "Truy cập độc lập kênh chính thức để xác nhận nội dung và thời điểm thông báo.",
+        "Hỏi những người đã nhận thông báo xem họ có nhận được bản giống nhau không.",
+        "Chuyển tiếp thông báo kèm lời nhắc rằng người nhận cần tự kiểm chứng."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Tư liệu: Một tài khoản ẩn danh đăng bài về sự việc an ninh ở địa phương. Ba trang khác cùng chia sẻ lại bài viết này; không trang nào cung cấp tài liệu gốc hoặc thời điểm xảy ra sự việc.",
+      "statements": [
+        {
+          "text": "Ba trang chia sẻ lại bài viết tạo thành ba nguồn xác nhận độc lập.",
+          "answer": false
+        },
+        {
+          "text": "Chưa thể xác định nội dung đúng hay sai chỉ từ số lượt chia sẻ.",
+          "answer": true
+        },
+        {
+          "text": "Kiểm tra thời điểm, bối cảnh và nguồn gốc thông tin là bước cần thiết.",
+          "answer": true
+        },
+        {
+          "text": "Ghi chú “chưa xác minh” khi chuyển tiếp đã thay thế được việc kiểm chứng thông tin.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Tư liệu: Một học sinh nhận được ảnh chụp thông báo về việc thay đổi lịch sinh hoạt tại địa phương. Khi kiểm tra, em thấy thông báo chính thức có cùng nội dung nhưng ngày áp dụng đã qua.",
+      "statements": [
+        {
+          "text": "Nội dung từng được công bố không đồng nghĩa với việc thông báo vẫn còn hiệu lực.",
+          "answer": true
+        },
+        {
+          "text": "Có thể bỏ qua ngày áp dụng nếu ảnh chụp có tên cơ quan ban hành.",
+          "answer": false
+        },
+        {
+          "text": "Học sinh nên kiểm tra thông báo cập nhật trước khi cung cấp thông tin cho bạn bè.",
+          "answer": true
+        },
+        {
+          "text": "Số lượt chia sẻ ảnh chụp là căn cứ xác định thông báo còn hiệu lực.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Tư liệu: Trong buổi sinh hoạt, một học sinh đề nghị gửi kiến nghị qua kênh hợp pháp. Một bạn khác không đồng tình và cho rằng cần phá hoại tài sản để gây chú ý.",
+      "statements": [
+        {
+          "text": "Hai bạn đều có bất đồng nhưng cách thể hiện quan điểm khác nhau về tính chất và tính hợp pháp.",
+          "answer": true
+        },
+        {
+          "text": "Việc nhiều học sinh đồng tình với một đề xuất là căn cứ đủ để đánh giá đề xuất đó hợp pháp.",
+          "answer": false
+        },
+        {
+          "text": "Có thể đánh giá lời kêu gọi phá hoại tài sản là phản biện ôn hòa nếu mục đích được trình bày là góp ý.",
+          "answer": false
+        },
+        {
+          "text": "Nên trao đổi dựa trên chứng cứ, tôn trọng ý kiến khác và báo người có trách nhiệm khi có nguy cơ bạo lực.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Tư liệu: Một học sinh nhận lời mời vào nhóm kín. Nhóm yêu cầu giữ bí mật với gia đình và tham gia gây rối. Học sinh chưa xác định được danh tính người gửi.",
+      "statements": [
+        {
+          "text": "Việc chưa rõ danh tính người gửi không làm mất đi nguy cơ từ lời kêu gọi gây rối.",
+          "answer": true
+        },
+        {
+          "text": "Tính chất kín của nhóm là căn cứ đủ để kết luận thông tin trong nhóm sai sự thật.",
+          "answer": false
+        },
+        {
+          "text": "Để xử lí có trách nhiệm, học sinh cần trực tiếp gặp người gửi để xác minh lời mời.",
+          "answer": false
+        },
+        {
+          "text": "Từ chối tham gia và trao đổi với người lớn có trách nhiệm là phương án phù hợp.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Tư liệu: Trong nhóm lớp, một bạn đăng nhận định về một sự việc xã hội. Khi được hỏi, bạn cung cấp tài liệu tham khảo và sẵn sàng sửa nhận định nếu phát hiện sai sót.",
+      "statements": [
+        {
+          "text": "Mọi ý kiến khác với nhận định của số đông đều là hành vi kích động.",
+          "answer": false
+        },
+        {
+          "text": "Việc cung cấp tài liệu giúp người đọc có cơ sở đối chiếu thông tin.",
+          "answer": true
+        },
+        {
+          "text": "Tôn trọng người đối thoại không có nghĩa là phải chấp nhận mọi kết luận của họ.",
+          "answer": true
+        },
+        {
+          "text": "Nếu đã có tài liệu tham khảo thì không cần xem xét nội dung tài liệu.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 4. MỘT SỐ HIỂU BIẾT VỀ CHIẾN LƯỢC “DIỄN BIẾN HÒA BÌNH”, BẠO LOẠN LẬT ĐỔ</span><br>Tư liệu: Một bài đăng sử dụng ảnh đã bỏ chú thích gốc để kết luận về một vụ việc. Hai bức ảnh gốc được tìm thấy nhưng có thời điểm chụp khác nhau.",
+      "statements": [
+        {
+          "text": "Có ảnh gốc là đủ để xác nhận toàn bộ kết luận trong bài đăng.",
+          "answer": false
+        },
+        {
+          "text": "Khác biệt về thời điểm chụp là thông tin cần xem xét khi đối chiếu bối cảnh.",
+          "answer": true
+        },
+        {
+          "text": "Cần phân biệt nội dung ảnh thể hiện với kết luận do người đăng suy ra.",
+          "answer": true
+        },
+        {
+          "text": "Nếu chưa đủ chứng cứ, nên trình bày rõ điều chưa xác định thay vì khẳng định chắc chắn.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Khi tìm hiểu truyền thống đánh giặc giữ nước của địa phương, phạm vi nghiên cứu nào đầy đủ nhất?",
+      "options": [
+        "Hoạt động tri ân và bảo tồn di tích của địa phương trong hiện tại.",
+        "Đóng góp của lực lượng vũ trang và nhân dân địa phương trong lịch sử.",
+        "Đóng góp của các nhân chứng trực tiếp có tên trong tài liệu lưu trữ.",
+        "Thành tích của lực lượng vũ trang địa phương qua các sự kiện tiêu biểu."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Trong các lực lượng sau, lực lượng nào thuộc lực lượng vũ trang địa phương theo nội dung bài học?",
+      "options": [
+        "Nhân viên bảo vệ tại cơ sở sản xuất, kinh doanh.",
+        "Đoàn viên thanh niên tham gia hoạt động tình nguyện.",
+        "Đội tình nguyện tham gia bảo vệ di tích lịch sử.",
+        "Bộ đội địa phương."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Trong hoạt động tìm hiểu truyền thống quê hương, việc lập danh mục tư liệu có ý nghĩa trực tiếp nào?",
+      "options": [
+        "Thay thế việc đọc và phân tích các tài liệu đã thu thập.",
+        "Xác định sự kiện chỉ dựa vào số lượng tư liệu hiện có.",
+        "Giúp nhận diện xuất xứ và thuận tiện cho việc kiểm tra thông tin.",
+        "Bảo đảm mọi tư liệu được đưa vào danh mục đều chính xác."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Đặc điểm nào phản ánh đúng bản chất của dân quân tự vệ được nêu trong bài học?",
+      "options": [
+        "Lực lượng vũ trang quần chúng không thoát li sản xuất, công tác.",
+        "Lực lượng làm nhiệm vụ bảo vệ chuyên trách tại các cơ sở kinh doanh.",
+        "Lực lượng tình nguyện làm công tác xã hội không thuộc lực lượng vũ trang.",
+        "Lực lượng lao động được huy động riêng cho hoạt động phát triển kinh tế."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Nguồn tư liệu nào tạo cơ sở vững chắc nhất để nghiên cứu một sự kiện lịch sử địa phương?",
+      "options": [
+        "Tài liệu lưu trữ, hiện vật và lời kể nhân chứng được đối chiếu.",
+        "Một bài tổng hợp có nhiều hình ảnh nhưng không ghi xuất xứ từng ảnh.",
+        "Một bài hồi kí có nhiều chi tiết nhưng chưa đối chiếu với tài liệu cùng thời.",
+        "Một bài giới thiệu di tích đã được nhiều trang thông tin đăng lại."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Một nhóm học sinh muốn giới thiệu đóng góp của người dân trong lịch sử địa phương. Nội dung nào phù hợp nhất?",
+      "options": [
+        "Vai trò cụ thể của người dân trong sự kiện, gắn với tư liệu có thể đối chiếu.",
+        "Danh sách nhân vật được nhiều người nhắc tên, chưa cần nêu đóng góp.",
+        "Cảm nhận của nhóm về tinh thần yêu nước mà không cần dẫn chứng.",
+        "Số lượng hình ảnh về địa phương được sử dụng trong bài trình bày."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Khi nghiên cứu nghệ thuật đánh giặc giữ nước của địa phương ở góc độ lịch sử, nhận định nào phù hợp nhất?",
+      "options": [
+        "Có thể suy ra đặc điểm chung của mọi sự kiện từ một sự kiện tiêu biểu.",
+        "Có thể dùng kinh nghiệm của địa phương khác thay cho tư liệu về sự kiện đang nghiên cứu.",
+        "Cần xem xét đặc điểm địa phương trong mối liên hệ với sự kiện và tư liệu lịch sử.",
+        "Có thể giải thích kết quả lịch sử chỉ từ đặc điểm tự nhiên của địa phương."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Khi giới thiệu một nhân vật lịch sử địa phương, nhóm thông tin nào cần được ưu tiên?",
+      "options": [
+        "Danh tính, hình ảnh minh họa và nhận xét của người thực hiện bài giới thiệu.",
+        "Danh tính, sự kiện hoặc đóng góp cụ thể và nguồn tư liệu kiểm chứng được.",
+        "Hình ảnh, địa danh liên quan và những giai thoại hấp dẫn về nhân vật.",
+        "Tiểu sử, câu chuyện được nhiều người kể lại và mức độ nổi tiếng của nhân vật."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Hoạt động nào thể hiện việc phát huy truyền thống quê hương trong đời sống hiện nay?",
+      "options": [
+        "Chỉ ghi nhớ tên các sự kiện để phục vụ bài kiểm tra.",
+        "Tham gia tri ân và giữ gìn di tích theo hướng dẫn của địa phương.",
+        "Sưu tầm hiện vật lịch sử rồi tự quyết định nơi lưu giữ.",
+        "Chia sẻ mọi câu chuyện về quê hương mà không xem xét nguồn."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Vì sao sự gắn bó giữa lực lượng vũ trang và nhân dân được nhấn mạnh trong truyền thống địa phương?",
+      "options": [
+        "Cho phép đánh giá lịch sử địa phương mà không cần phân biệt từng lực lượng.",
+        "Cho thấy mọi đóng góp của nhân dân đều có cùng hình thức và vai trò.",
+        "Chứng tỏ thành tích của một lực lượng có thể thay thế toàn bộ đóng góp của cộng đồng.",
+        "Thể hiện sự đóng góp và phối hợp của nhiều thành phần vì nhiệm vụ chung."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Khi so sánh lịch sử bảo vệ quê hương của hai địa phương, yếu tố nào cần được xem xét đầy đủ?",
+      "options": [
+        "Số di tích được công nhận và số lượng tài liệu hiện còn lưu giữ.",
+        "Số lượng sự kiện được ghi nhận và mức độ nổi tiếng của các địa danh.",
+        "Thời gian tổ chức hoạt động tri ân và mức độ tham gia của cộng đồng hiện nay.",
+        "Bối cảnh lịch sử, điều kiện tự nhiên, dân cư và nguồn lực của mỗi địa phương."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Lời kể nhân chứng và tài liệu lưu trữ ghi hai thời điểm khác nhau. Vì sao cần tiếp tục đối chiếu?",
+      "options": [
+        "Để ưu tiên thời điểm được nhiều tài liệu thứ cấp nhắc đến nhất.",
+        "Để làm rõ bối cảnh, độ tin cậy và nguyên nhân có sự sai khác.",
+        "Để chọn một nguồn duy nhất rồi loại bỏ các góc nhìn khác.",
+        "Để tìm tư liệu có cách trình bày thuận lợi nhất cho bài giới thiệu."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Một tài liệu lưu trữ được lập gần thời điểm sự kiện nhưng chỉ phản ánh một phần sự việc. Cách sử dụng nào hợp lí?",
+      "options": [
+        "Coi tài liệu là kết luận đầy đủ vì được lập gần thời điểm sự kiện.",
+        "Loại tài liệu khỏi nghiên cứu vì không ghi lại toàn bộ sự việc.",
+        "Chỉ chọn những chi tiết phù hợp với nhận định đã có của nhóm.",
+        "Xác định phạm vi phản ánh và đối chiếu với những nguồn liên quan."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Một bài giới thiệu lịch sử chỉ mô tả điều kiện tự nhiên mà chưa dẫn chứng sự kiện. Nhận xét nào hợp lí nhất?",
+      "options": [
+        "Điều kiện tự nhiên là một phần bối cảnh; cần thêm tư liệu để làm rõ sự kiện.",
+        "Mô tả điều kiện tự nhiên đã đủ để xác định ý nghĩa lịch sử của sự kiện.",
+        "Chỉ cần bổ sung hình ảnh hiện tại của địa danh để xác nhận diễn biến lịch sử.",
+        "Có thể thay tư liệu sự kiện bằng nhận xét chung về địa phương khác."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Vì sao bài giới thiệu chiến công địa phương cần đề cập đóng góp của nhân dân?",
+      "options": [
+        "Để số lượng nhân vật được giới thiệu cân bằng giữa các thành phần.",
+        "Để bổ sung câu chuyện hấp dẫn khi thiếu tài liệu về lực lượng vũ trang.",
+        "Để làm rõ sức mạnh đoàn kết và vai trò của cộng đồng trong lịch sử.",
+        "Để chuyển trọng tâm nghiên cứu từ sự kiện lịch sử sang đời sống hiện tại."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Khi ghi lại một giai thoại chưa xác minh, học sinh nên trình bày thế nào?",
+      "options": [
+        "Ghi rõ đây là lời kể hoặc giai thoại chưa được xác minh đầy đủ.",
+        "Lược bỏ thông tin về nguồn để tránh làm người đọc phân tâm.",
+        "Trình bày như kết luận lịch sử nếu nội dung phù hợp chủ đề nghiên cứu.",
+        "Đưa vào phần sự kiện đã xác thực nếu được nhiều người địa phương kể lại."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Khi xây dựng bài giới thiệu về truyền thống địa phương, phần liên hệ trách nhiệm học sinh nên tập trung vào nội dung nào?",
+      "options": [
+        "Những việc làm phù hợp lứa tuổi, góp phần bảo tồn và lan tỏa giá trị lịch sử.",
+        "Những thành tích lịch sử được lặp lại nguyên văn từ phần mở đầu.",
+        "Những dự định quảng bá địa phương chưa gắn với chủ đề nghiên cứu.",
+        "Những nhận xét chung về cảnh quan và đời sống của người dân."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Ý nghĩa giáo dục quốc phòng của việc tìm hiểu truyền thống địa phương là gì?",
+      "options": [
+        "Chủ yếu rèn khả năng trình bày tiểu sử và mô tả hiện vật lịch sử.",
+        "Bổ sung tư liệu cho hoạt động quảng bá du lịch và giới thiệu cảnh quan.",
+        "Tăng khả năng ghi nhớ địa danh và số liệu của từng sự kiện lịch sử.",
+        "Hiểu giá trị lịch sử, tinh thần đoàn kết và trách nhiệm bảo vệ Tổ quốc."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Nhóm học sinh tìm được hai mốc thời gian khác nhau về một chiến công ở Gia Lai. Phương án nào đáng tin cậy nhất?",
+      "options": [
+        "Ưu tiên mốc thời gian trong bài viết có nhiều tài liệu tham khảo hơn.",
+        "Chọn mốc trong tài liệu xuất bản gần đây nhất vì có thể đã được cập nhật.",
+        "Đối chiếu tài liệu gốc và các nguồn độc lập, nêu rõ nếu chưa xác định được.",
+        "Sử dụng mốc được nhắc nhiều nhất rồi bổ sung chú thích khi có ý kiến khác."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Lớp làm sản phẩm giới thiệu truyền thống đánh giặc giữ nước gắn với địa phương. Sản phẩm nào có giá trị học tập cao nhất?",
+      "options": [
+        "Bài tổng hợp nhiều tài liệu trực tuyến, chỉ ghi tên các trang ở phần cuối.",
+        "Bài trưng bày có bản đồ địa danh lịch sử, thuyết minh sự kiện và nguồn tư liệu.",
+        "Video tái hiện giai thoại hấp dẫn nhưng chưa xác định được nguồn của từng chi tiết.",
+        "Bài trình chiếu nhiều ảnh địa phương kèm nhận xét chung về tinh thần yêu nước."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "part": 1,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Một nhóm phát hiện chú thích ảnh trong bài giới thiệu của mình không khớp với thông tin từ nơi lưu trữ. Cách xử lí nào phù hợp?",
+      "options": [
+        "Giữ chú thích cũ để tránh ảnh hưởng bố cục bài giới thiệu.",
+        "Bỏ thông tin xuất xứ nhưng giữ nguyên kết luận dựa trên ảnh.",
+        "Đối chiếu lại thông tin, sửa chú thích hoặc ghi rõ điểm chưa xác định.",
+        "Chọn chú thích được nhiều người đồng tình trong nhóm nhất."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Tư liệu: Lớp tham quan nhà truyền thống, nơi một hiện vật có chú thích về sự đóng góp của nhân dân. Một bạn ghi lại nội dung, một bạn muốn mang hiện vật ra ngoài để chụp ảnh.",
+      "statements": [
+        {
+          "text": "Chú thích hiện vật là nguồn có thể ghi lại kèm thông tin xuất xứ.",
+          "answer": true
+        },
+        {
+          "text": "Việc mang hiện vật ra ngoài để phục vụ học tập có thể thay thế yêu cầu xin phép người quản lí.",
+          "answer": false
+        },
+        {
+          "text": "Chỉ cần ghi hình hiện vật là đã đủ căn cứ để kết luận về toàn bộ sự kiện lịch sử liên quan.",
+          "answer": false
+        },
+        {
+          "text": "Tìm hiểu vai trò của nhân dân từ hiện vật và nguồn tư liệu góp phần giáo dục truyền thống.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Tư liệu: Lớp xây dựng tập san về truyền thống quê hương. Nhóm có ảnh hiện vật, chú thích tại nơi trưng bày và một câu chuyện do người dân kể lại.",
+      "statements": [
+        {
+          "text": "Ảnh hiện vật có thể được sử dụng như tư liệu minh họa kèm nguồn phù hợp.",
+          "answer": true
+        },
+        {
+          "text": "Mọi chi tiết trong câu chuyện truyền miệng đều trở thành dữ kiện đã xác minh khi đưa vào tập san.",
+          "answer": false
+        },
+        {
+          "text": "Cần phân biệt phần chú thích từ nơi trưng bày với nhận xét của nhóm học sinh.",
+          "answer": true
+        },
+        {
+          "text": "Nhóm có thể tự thay đổi nội dung lời kể khi trích dẫn nguyên văn mà không cần ghi chú.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Tư liệu: Giáo viên cung cấp một bản mô tả địa phương, một tài liệu về sự kiện lịch sử và một lời kể về đóng góp của nhân dân. Học sinh xây dựng bài giới thiệu.",
+      "statements": [
+        {
+          "text": "Bản mô tả địa phương giúp hiểu bối cảnh nhưng không tự nó chứng minh mọi diễn biến của sự kiện.",
+          "answer": true
+        },
+        {
+          "text": "Vai trò của nhân dân cần được xem xét cùng các nguồn tư liệu về sự kiện.",
+          "answer": true
+        },
+        {
+          "text": "Kết luận về một sự kiện có thể áp dụng nguyên vẹn cho mọi địa phương có điều kiện tự nhiên tương tự.",
+          "answer": false
+        },
+        {
+          "text": "Một lời kể phù hợp với chủ đề bài giới thiệu không cần được phân biệt với dữ kiện đã kiểm chứng.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "content": "<span class=\"badge\" style=\"margin-bottom:4px\">BÀI 5. TRUYỀN THỐNG VÀ NGHỆ THUẬT ĐÁNH GIẶC GIỮ NƯỚC CỦA ĐỊA PHƯƠNG</span><br>Tư liệu: Đoàn trường tổ chức hoạt động chăm sóc khu tưởng niệm. Học sinh được người quản lí hướng dẫn phạm vi công việc và giới thiệu ý nghĩa lịch sử của công trình.",
+      "statements": [
+        {
+          "text": "Giữ gìn khu tưởng niệm là một hình thức thể hiện trách nhiệm với truyền thống quê hương.",
+          "answer": true
+        },
+        {
+          "text": "Việc làm theo hướng dẫn giúp bảo đảm hoạt động không ảnh hưởng đến hiện vật và công trình.",
+          "answer": true
+        },
+        {
+          "text": "Chỉ những người trực tiếp tham gia sự kiện lịch sử mới có trách nhiệm bảo tồn di tích.",
+          "answer": false
+        },
+        {
+          "text": "Có thể tự ý thay đổi nội dung bia giới thiệu nếu cho rằng cách diễn đạt mới dễ hiểu hơn.",
+          "answer": false
+        }
+      ]
+    }
+  ]
+}

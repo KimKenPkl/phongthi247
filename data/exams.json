@@ -3,6 +3,20 @@
  "updated": "2026-12-09",
  "exams": [
   {
+   "id": "de-cuong-gdqp12-ck1",
+   "title": "Đề cương ôn tập cuối kì 1 – GDQP & AN 12 (2026–2027)",
+   "category": "gdqp",
+   "subject": "GDQP & AN 12 – Bài 4 (Diễn biến hòa bình, bạo loạn lật đổ) · Bài 5 (Truyền thống đánh giặc giữ nước của địa phương)",
+   "count": 50,
+   "countLabel": "50 câu (40 TN + 10 Đ/S)",
+   "durationMin": 60,
+   "code": "GDQP12-CK1",
+   "hasPassword": false,
+   "docHsUrl": "data/docs/de-cuong-gdqp12-ck1-hs.docx",
+   "desc": "50 câu theo 2 bài: Phần I (40 câu TN nhiều lựa chọn, 0,25 đ/câu) – Phần II (10 câu Đ/S tình huống & tư liệu theo QĐ 764).",
+   "hidden": false
+  },
+  {
    "id": "on-tap-ck1-ly12",
    "title": "Đề cương ôn tập cuối kì 1 – Vật lí 12 (2026–2027)",
    "category": "ly",
