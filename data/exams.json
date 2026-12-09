@@ -3,6 +3,20 @@
  "updated": "2026-12-09",
  "exams": [
   {
+   "id": "de-cuong-hoa12-ck1",
+   "title": "Đề cương ôn tập cuối kì 1 – Hóa học 12 (2026–2027)",
+   "category": "hoa",
+   "subject": "Hóa học 12 – Ester – Lipid · Carbohydrate · Amine · Amino acid – Peptide – Protein · Pin điện và điện phân",
+   "count": 100,
+   "countLabel": "100 câu (70 TN + 15 Đ/S + 15 TLN)",
+   "durationMin": 90,
+   "code": "HOA12-CK1",
+   "hasPassword": false,
+   "docHsUrl": "data/docs/de-cuong-hoa12-ck1-hs.docx",
+   "desc": "100 câu: Phần I (70 câu TN nhiều lựa chọn, 0,25 đ/câu) – Phần II (15 câu Đ/S theo QĐ 764) – Phần III (15 câu trả lời ngắn, 0,25 đ/câu). Có bảng số liệu, đáp án và giải thích sau khi nộp bài.",
+   "hidden": false
+  },
+  {
    "id": "de-cuong-gdqp12-ck1",
    "title": "Đề cương ôn tập cuối kì 1 – GDQP & AN 12 (2026–2027)",
    "category": "gdqp",

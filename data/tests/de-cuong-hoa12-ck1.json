@@ -1,0 +1,1322 @@
+{
+ "schema": 1,
+ "id": "de-cuong-hoa12-ck1",
+ "title": "Đề cương ôn tập cuối kì 1 – Hóa học 12 (2026–2027)",
+ "subject": "Hóa học 12 – Ester – Lipid · Carbohydrate · Amine · Amino acid – Peptide – Protein · Pin điện và điện phân",
+ "code": "HOA12-CK1",
+ "hasPassword": false,
+ "durationMin": 90,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": true,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.25
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "70 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "15 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "1 ý đúng 0,10 – 2 ý 0,25 – 3 ý 0,50 – đủ 4 ý 1,00 (QĐ 764/QĐ-BGDĐT 2024). Có ý chọn sai ở bất kỳ ý nào thì câu đó 0 điểm."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "15 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,25 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Hợp chất nào dưới đây thuộc loại ester?",
+   "options": [
+    "HOCH<sub>2</sub>CH<sub>2</sub>CHO",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH",
+    "HOCH<sub>2</sub>COCH<sub>3</sub>",
+    "CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub>"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> là ester (RCOOR′); A là hydroxyaldehyde, B là acid, C là hydroxyketone."
+  },
+  {
+   "part": 1,
+   "content": "Ester no, đơn chức, mạch hở có công thức tổng quát là",
+   "options": [
+    "CnH<sub>2</sub>nO<sub>2</sub> (n ≥ 2)",
+    "CnH<sub>2</sub>n-2O<sub>2</sub> (n ≥ 2)",
+    "CnH<sub>2</sub>n+2O<sub>2</sub> (n ≥ 2)",
+    "CnH<sub>2</sub>nO (n ≥ 2)"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Ester no, đơn chức, mạch hở có công thức tổng quát CnH<sub>2</sub>nO<sub>2</sub>."
+  },
+  {
+   "part": 1,
+   "content": "Tên gọi của ester CH<sub>3</sub>COOCH<sub>3</sub> là",
+   "options": [
+    "ethyl acetate",
+    "methyl propionate",
+    "methyl acetate",
+    "ethyl formate"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. CH<sub>3</sub>COOCH<sub>3</sub> là methyl acetate."
+  },
+  {
+   "part": 1,
+   "content": "Ethyl propionate là ester có mùi thơm của dứa. Công thức của ethyl propionate là",
+   "options": [
+    "HCOOC<sub>2</sub>H<sub>5</sub>",
+    "C<sub>2</sub>H<sub>5</sub>COOC<sub>2</sub>H<sub>5</sub>",
+    "C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>",
+    "CH<sub>3</sub>COOCH<sub>3</sub>"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Ethyl propionate là CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>2</sub>CH<sub>3</sub>."
+  },
+  {
+   "part": 1,
+   "content": "So với các acid, alcohol có cùng số nguyên tử carbon thì ester có nhiệt độ sôi",
+   "options": [
+    "thấp hơn do khối lượng phân tử của ester nhỏ hơn nhiều",
+    "thấp hơn do giữa các phân tử ester không tồn tại liên kết hydrogen",
+    "cao hơn do giữa các phân tử ester có liên kết hydrogen bền vững",
+    "cao hơn do khối lượng phân tử của ester lớn hơn nhiều"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Các phân tử ester không tạo được liên kết hydrogen với nhau nên nhiệt độ sôi thấp hơn."
+  },
+  {
+   "part": 1,
+   "content": "Có 4 ester no, đơn chức, mạch hở được kí hiệu ngẫu nhiên lần lượt là X, Y, Z, T. Phân tử ester của mỗi chất nêu trên đều tạo bởi các carboxylic acid mạch không phân nhánh và ethyl alcohol. Độ tan của 4 ester được cho ở bảng sau:<br><table style=\"border-collapse:collapse;margin:8px 0;font-size:14.5px\"><tr><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Ester</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">X</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Y</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Z</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">T</th></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\"><strong>Độ tan (g/100 g nước)</strong></td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">8,7</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">10,5</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">2,2</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">4,9</td></tr></table><br>Trong số 4 ester trên, ester có nhiều nguyên tử carbon nhất trong phân tử là",
+   "options": [
+    "Y",
+    "T",
+    "X",
+    "Z"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Độ tan giảm khi số nguyên tử carbon tăng; ester ít tan nhất (Z, 2,2 g/100 g nước) có nhiều carbon nhất."
+  },
+  {
+   "part": 1,
+   "content": "Một ester có công thức phân tử C<sub>4</sub>H<sub>6</sub>O<sub>2</sub>, khi thuỷ phân trong môi trường acid thu được acetaldehyde. Công thức cấu tạo thu gọn của ester đó là",
+   "options": [
+    "CH<sub>2</sub>=CHCOOCH<sub>3</sub>",
+    "CH<sub>3</sub>COOCH=CH<sub>2</sub>",
+    "HCOOC(CH<sub>3</sub>)=CH<sub>2</sub>",
+    "HCOOCH=CH-CH<sub>3</sub>"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Ester thủy phân trong môi trường acid cho acetaldehyde → gốc alcohol là vinyl: CH<sub>3</sub>COOCH=CH<sub>2</sub>."
+  },
+  {
+   "part": 1,
+   "content": "Thủy phân hoàn toàn ester dimethyl oxalate bằng dung dịch NaOH vừa đủ thu được",
+   "options": [
+    "2 muối và 1 alcohol",
+    "1 muối và 2 alcohol",
+    "1 muối và 1 alcohol",
+    "2 muối và 2 alcohol"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Dimethyl oxalate + 2NaOH → 1 muối (COONa)2 + 2 methanol."
+  },
+  {
+   "part": 1,
+   "content": "Thủy phân hoàn toàn hỗn hợp ethyl propionate và ethyl formate trong dung dịch NaOH, thu được sản phẩm gồm",
+   "options": [
+    "1 muối và 1 alcohol",
+    "2 muối và 2 alcohol",
+    "1 muối và 2 alcohol",
+    "2 muối và 1 alcohol"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. 2 muối (sodium propionate, sodium formate) và 1 alcohol (ethanol)."
+  },
+  {
+   "part": 1,
+   "content": "Phản ứng hoá học nào sau đây xảy ra thuận nghịch?",
+   "options": [
+    "Đun nóng ethyl acetate với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng",
+    "Đun nóng ethyl acetate với dung dịch NaOH",
+    "Hydrogen hoá chất béo có gốc acid không no",
+    "Đun nóng chất béo với dung dịch NaOH"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Thủy phân ester trong môi trường acid là phản ứng thuận nghịch."
+  },
+  {
+   "part": 1,
+   "content": "Dung dịch nào sau đây là chất giặt rửa tự nhiên?",
+   "options": [
+    "Nước quả cam",
+    "Nước quả chanh",
+    "Nước quả bồ kết",
+    "Nước quả dâu"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Nước quả bồ kết là chất giặt rửa tự nhiên."
+  },
+  {
+   "part": 1,
+   "content": "Xà phòng và chất giặt rửa có đặc điểm chung nào sau đây?",
+   "options": [
+    "Không tan trong nước",
+    "Là muối sodium hoặc potassium của acid béo",
+    "Là muối sulfonate hoặc sulfate của acid béo",
+    "Thường có cấu tạo gồm hai phần là phần không phân cực (kị nước) và phần phân cực (ưa nước)"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Xà phòng và chất giặt rửa đều gồm phần không phân cực (kị nước) và phần phân cực (ưa nước)."
+  },
+  {
+   "part": 1,
+   "content": "Cho các phát biểu sau:<br>a) Xà phòng là sản phẩm của phản ứng xà phòng hóa chất béo với dung dịch NaOH hoặc KOH.<br>b) Muối sodium hoặc potassium của acid hữu cơ là thành phần chính của xà phòng.<br>c) Khi giặt bằng xà phòng trong nước cứng, xà phòng tạo kết tủa với ion Ca<sup>2+</sup> và Mg<sup>2+</sup>.<br>d) Từ dầu mỏ có thể sản xuất được chất giặt rửa tổng hợp.<br>Số phát biểu đúng là",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Đúng (a), (c), (d); (b) sai vì thành phần chính của xà phòng là muối sodium hoặc potassium của acid béo."
+  },
+  {
+   "part": 1,
+   "content": "Ester X có tỉ khối hơi so với He bằng 21,5. Cho 17,2 gam X tác dụng với dung dịch NaOH dư, thu được dung dịch chứa 16,4 gam muối. Công thức của X là",
+   "options": [
+    "HCOOC<sub>3</sub>H<sub>5</sub>",
+    "CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>",
+    "C<sub>2</sub>H<sub>3</sub>COOCH<sub>3</sub>",
+    "CH<sub>3</sub>COOC<sub>2</sub>H<sub>3</sub>"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. M(X) = 21,5 × 4 = 86; muối CH<sub>3</sub>COONa (phân tử khối 82) → X là CH<sub>3</sub>COOC<sub>2</sub>H<sub>3</sub>."
+  },
+  {
+   "part": 1,
+   "content": "Carbohydrate là những hợp chất hữu cơ tạp chức và có công thức chung là",
+   "options": [
+    "Cn(H<sub>2</sub>O)m",
+    "CnH<sub>2</sub>n+2O",
+    "CxHyOz",
+    "R(OH)x(CHO)y"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Công thức chung của carbohydrate là Cn(H<sub>2</sub>O)m."
+  },
+  {
+   "part": 1,
+   "content": "Chất nào sau đây thuộc loại monosaccharide?",
+   "options": [
+    "Saccharose",
+    "Cellulose",
+    "Tinh bột",
+    "Glucose"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Glucose là monosaccharide."
+  },
+  {
+   "part": 1,
+   "content": "Carbohydrate nào sau đây thuộc loại polysaccharide?",
+   "options": [
+    "Saccharose",
+    "Cellulose",
+    "Fructose",
+    "Glucose"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Cellulose là polysaccharide."
+  },
+  {
+   "part": 1,
+   "content": "Glucose không có được tính chất nào dưới đây?",
+   "options": [
+    "Tính chất của nhóm aldehyde",
+    "Tính chất polyalcohol",
+    "Tham gia phản ứng thủy phân",
+    "Lên men tạo ethyl alcohol"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Glucose là monosaccharide nên không tham gia phản ứng thủy phân."
+  },
+  {
+   "part": 1,
+   "content": "Carbohydrate X không tham gia phản ứng thủy phân trong môi trường acid và X làm mất màu dung dịch bromine. Vậy X là",
+   "options": [
+    "Fructose",
+    "Tinh bột",
+    "Glucose",
+    "Saccharose"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. X không thủy phân (monosaccharide) và làm mất màu nước bromine (nhóm aldehyde) → glucose."
+  },
+  {
+   "part": 1,
+   "content": "Phản ứng nào sau đây chứng tỏ glucose có dạng mạch vòng?",
+   "options": [
+    "Cu(OH)<sub>2</sub>",
+    "Nước bromine",
+    "CH<sub>3</sub>OH/HCl",
+    "Dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>, to"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Glucose tác dụng với CH<sub>3</sub>OH/HCl tạo methyl glucoside, chứng tỏ glucose có dạng mạch vòng."
+  },
+  {
+   "part": 1,
+   "content": "Nhận định nào sau đây đúng về cấu tạo dạng vòng của saccharose và maltose?",
+   "options": [
+    "Maltose và saccharose đều có dạng mở vòng",
+    "Trong phân tử maltose còn nhóm OH hemiacetal tự do",
+    "Trong phân tử saccharose còn nhóm OH hemiketal tự do",
+    "Saccharose và maltose đều có 7 nhóm OH"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Maltose còn nhóm OH hemiacetal tự do nên mở vòng được; saccharose không còn nhóm OH hemiacetal/hemiketal tự do; cả hai đều có 8 nhóm OH."
+  },
+  {
+   "part": 1,
+   "content": "Phân tử saccharose được tạo bởi",
+   "options": [
+    "một gốc glucose và một gốc maltose",
+    "hai gốc fructose",
+    "một gốc glucose và một gốc fructose",
+    "hai gốc glucose"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Saccharose gồm 1 gốc glucose và 1 gốc fructose."
+  },
+  {
+   "part": 1,
+   "content": "Phân tử maltose được tạo bởi",
+   "options": [
+    "một gốc glucose và một gốc maltose",
+    "hai gốc fructose",
+    "một gốc glucose và một gốc fructose",
+    "hai gốc glucose"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Maltose gồm 2 gốc glucose."
+  },
+  {
+   "part": 1,
+   "content": "Chất nào dưới đây không có phản ứng tráng bạc khi cho phản ứng với thuốc thử Tollens?",
+   "options": [
+    "Saccharose",
+    "Glucose",
+    "Maltose",
+    "Fructose"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Saccharose không có nhóm aldehyde tự do nên không phản ứng với thuốc thử Tollens."
+  },
+  {
+   "part": 1,
+   "content": "Công thức phân tử của maltose và saccharose là",
+   "options": [
+    "C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>",
+    "C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>",
+    "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+    "C<sub>12</sub>H<sub>22</sub>O<sub>12</sub>"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Maltose và saccharose đều có công thức phân tử C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>."
+  },
+  {
+   "part": 1,
+   "content": "Phân tử cellulose cấu tạo từ các đơn vị nào sau đây?",
+   "options": [
+    "α-glucose",
+    "β-glucose",
+    "Fructose",
+    "Galactose"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Cellulose cấu tạo từ các đơn vị β-glucose."
+  },
+  {
+   "part": 1,
+   "content": "Cellulose thuộc loại polysaccharide, là thành phần chính tạo nên màng tế bào thực vật, có nhiều trong gỗ, bông nõn. Công thức của cellulose là",
+   "options": [
+    "(C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)n",
+    "C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>",
+    "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+    "C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Công thức của cellulose là (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)n."
+  },
+  {
+   "part": 1,
+   "content": "Trong quá trình sản xuất bia bằng phương pháp lên men sinh học, dưới tác dụng của enzyme sẽ xảy ra quá trình chuyển hoá: X → maltose → Y. X, Y tương ứng là",
+   "options": [
+    "tinh bột và fructose",
+    "cellulose và fructose",
+    "cellulose và glucose",
+    "tinh bột và glucose"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. X là tinh bột (thủy phân thành maltose), Y là glucose."
+  },
+  {
+   "part": 1,
+   "content": "Công thức chung của amine no, đơn chức, mạch hở là",
+   "options": [
+    "CnH<sub>2</sub>n-5N (n ≥ 6)",
+    "CnH<sub>2</sub>n+1N (n ≥ 2)",
+    "CnH<sub>2</sub>n-1N (n ≥ 2)",
+    "CnH<sub>2</sub>n+3N (n ≥1)"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Công thức chung của amine no, đơn chức, mạch hở là CnH<sub>2</sub>n+3N."
+  },
+  {
+   "part": 1,
+   "content": "Công thức phân tử của ethylamine là",
+   "options": [
+    "C<sub>4</sub>H<sub>11</sub>N",
+    "CH<sub>5</sub>N",
+    "C<sub>3</sub>H<sub>9</sub>N",
+    "C<sub>2</sub>H<sub>7</sub>N"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Ethylamine là C<sub>2</sub>H<sub>7</sub>N."
+  },
+  {
+   "part": 1,
+   "content": "Chất phản ứng với dung dịch FeCl<sub>3</sub> cho kết tủa là",
+   "options": [
+    "CH<sub>3</sub>NH<sub>2</sub>",
+    "CH<sub>3</sub>COOCH<sub>3</sub>",
+    "CH<sub>3</sub>OH",
+    "CH<sub>3</sub>COOH"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. CH<sub>3</sub>NH<sub>2</sub> là base, tác dụng với FeCl<sub>3</sub> tạo kết tủa Fe(OH)3."
+  },
+  {
+   "part": 1,
+   "content": "Phát biểu nào sau đây là đúng?",
+   "options": [
+    "Aniline tác dụng với nitrous acid (HNO<sub>2</sub>) khi đun nóng, thu được muối diazonium",
+    "Benzene làm mất màu nước bromine ở nhiệt độ thường",
+    "Ethylamine phản ứng với nitrous acid (HNO<sub>2</sub>) ở nhiệt độ thường, sinh ra bọt khí",
+    "Các alcohol đa chức đều phản ứng với Cu(OH)<sub>2</sub> tạo dung dịch màu xanh lam"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Ethylamine phản ứng với HNO<sub>2</sub> ở nhiệt độ thường, sinh bọt khí N<sub>2</sub>."
+  },
+  {
+   "part": 1,
+   "content": "Số nhóm carboxyl (COOH) trong phân tử glycine là",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Glycine có 1 nhóm carboxyl (COOH)."
+  },
+  {
+   "part": 1,
+   "content": "Trong phân tử chất nào sau đây có 1 nhóm amino (NH<sub>2</sub>) và 2 nhóm carboxyl (COOH)?",
+   "options": [
+    "Formic acid",
+    "Glutamic acid",
+    "Alanine",
+    "Lysine"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Glutamic acid có 1 nhóm NH<sub>2</sub> và 2 nhóm COOH."
+  },
+  {
+   "part": 1,
+   "content": "Dung dịch nào sau đây làm quỳ tím chuyển màu xanh?",
+   "options": [
+    "CH<sub>3</sub>NH<sub>2</sub>",
+    "H<sub>2</sub>NCH<sub>2</sub>COOH",
+    "CH<sub>3</sub>COOH",
+    "HCl"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. CH<sub>3</sub>NH<sub>2</sub> làm quỳ tím chuyển màu xanh."
+  },
+  {
+   "part": 1,
+   "content": "Trong phân tử Gly-Ala, amino acid đầu C chứa nhóm",
+   "options": [
+    "NO<sub>2</sub>",
+    "NH<sub>2</sub>",
+    "COOH",
+    "CHO"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Amino acid đầu C của Gly-Ala chứa nhóm COOH."
+  },
+  {
+   "part": 1,
+   "content": "Số liên kết peptide trong phân tử Ala-Gly-Ala-Gly là",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Ala-Gly-Ala-Gly có 4 amino acid → 3 liên kết peptide."
+  },
+  {
+   "part": 1,
+   "content": "Cho các chất sau: H<sub>2</sub>NCH<sub>2</sub>COOH (X), CH<sub>3</sub>COONH<sub>3</sub>CH<sub>3</sub> (Y), C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub> (Z), H<sub>2</sub>NCH<sub>2</sub>COOC<sub>2</sub>H<sub>5</sub> (T). Dãy gồm các chất đều tác dụng được với dung dịch NaOH và dung dịch HCl là:",
+   "options": [
+    "X, Y, Z, T",
+    "X, Y, T",
+    "X, Y, Z",
+    "Y, Z, T"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. X (glycine), Y (methylammonium acetate), T (ethyl glycinate) đều tác dụng được với cả NaOH và HCl."
+  },
+  {
+   "part": 1,
+   "content": "Hợp chất hữu cơ X có thành phần nguyên tố gồm: 61,02% C; 15,25% H và 23,73% N. Xác định công thức phân tử của X dựa vào phổ khối lượng (peak ion phân tử ở m/z = 59).<br>Công thức phân tử của X là",
+   "options": [
+    "C<sub>4</sub>H<sub>11</sub>N",
+    "C<sub>6</sub>H<sub>7</sub>N",
+    "C<sub>3</sub>H<sub>9</sub>N",
+    "C<sub>2</sub>H<sub>7</sub>N"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Tỉ lệ C : H : N = 3 : 9 : 1, M = 59 → C<sub>3</sub>H<sub>9</sub>N."
+  },
+  {
+   "part": 1,
+   "content": "Thủy phân hoàn toàn 14,6 gam Gly-Ala trong dung dịch NaOH dư, thu được m gam muối. Giá trị của m là",
+   "options": [
+    "16,8",
+    "22,6",
+    "20,8",
+    "18,6"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. n(Gly-Ala) = 0,1 mol → muối GlyNa (97) + AlaNa (111) = 20,8 g."
+  },
+  {
+   "part": 1,
+   "content": "Kết quả thí nghiệm của các dung dịch X, Y, Z, T với thuốc thử được ghi ở bảng sau:<br><table style=\"border-collapse:collapse;margin:8px 0;font-size:14.5px\"><tr><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Mẫu thử</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Thuốc thử</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Hiện tượng</th></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">X</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub></td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Kết tủa Ag</td></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Y</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Quỳ tím</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Chuyển màu xanh</td></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Z</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Cu(OH)<sub>2</sub></td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Màu xanh lam</td></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">T</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Nước bromine</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">Kết tủa trắng</td></tr></table><br>Các dung dịch X, Y, Z, T lần lượt là:",
+   "options": [
+    "Aniline, glucose, lysine, ethyl formate",
+    "Glucose, lysine, ethyl formate, aniline",
+    "Ethyl formate, aniline, glucose, lysine",
+    "Ethyl formate, lysine, glucose, aniline"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. X là ethyl formate (tráng bạc), Y là lysine (quỳ tím xanh), Z là glucose (Cu(OH)2 xanh lam), T là aniline (kết tủa trắng với nước bromine)."
+  },
+  {
+   "part": 1,
+   "content": "Cho các phát biểu sau:<br>(a) Trong một phân tử triolein có 3 liên kết π.<br>(b) Hydrogen hóa hoàn toàn chất béo lỏng (xúc tác Ni, to), thu được chất béo rắn.<br>(c) Cellulose trinitrate được dùng làm thuốc súng không khói.<br>(d) Poly(methyl methacrylate) được dùng chế tạo thủy tinh hữu cơ.<br>(e) Ở điều kiện thường, ethylamine là chất khí, tan nhiều trong nước.<br>(f) Thủy phân saccharose chỉ thu được glucose.<br>Số phát biểu đúng là",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Đúng (b), (c), (d), (e); (a) sai (triolein có 6 liên kết π); (f) sai (thủy phân saccharose cho glucose và fructose)."
+  },
+  {
+   "part": 1,
+   "content": "Phân tử polymer nào sau đây chỉ chứa hai nguyên tố C và H?",
+   "options": [
+    "Poly(vinyl chloride)",
+    "Polyacrylonitrile",
+    "Poly(vinyl acetate)",
+    "Polyethylene"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Polyethylene chỉ chứa C và H."
+  },
+  {
+   "part": 1,
+   "content": "Phân tử polymer nào sau đây có chứa nitrogen?",
+   "options": [
+    "Polyethylene",
+    "Poly(vinyl chloride)",
+    "Poly(methyl methacrylate)",
+    "Polyacrylonitrile"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Polyacrylonitrile chứa nitrogen."
+  },
+  {
+   "part": 1,
+   "content": "Poly(vinyl chloride) được điều chế trực tiếp từ monomer nào sau đây?",
+   "options": [
+    "CH<sub>2</sub>=CH-CN",
+    "CH<sub>2</sub>=CH<sub>2</sub>",
+    "CH<sub>2</sub>=CH-CH=CH<sub>2</sub>",
+    "CH<sub>2</sub>=CH-Cl"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Poly(vinyl chloride) điều chế trực tiếp từ CH<sub>2</sub>=CH–Cl."
+  },
+  {
+   "part": 1,
+   "content": "Một polymer Y có cấu tạo mạch như sau:<br>...−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−… Công thức một mắt xích trên polymer Y là",
+   "options": [
+    "−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−",
+    "−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−CH<sub>2</sub>−",
+    "−CH<sub>2</sub>−",
+    "−CH<sub>2</sub>−CH<sub>2</sub>−"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Mắt xích của polyethylene là –CH<sub>2</sub>–CH<sub>2</sub>−."
+  },
+  {
+   "part": 1,
+   "content": "Polymer nào sau đây có cấu trúc mạch phân nhánh?",
+   "options": [
+    "Amylose",
+    "Cellulose",
+    "Amylopectin",
+    "Polyethylene"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Amylopectin có cấu trúc mạch phân nhánh."
+  },
+  {
+   "part": 1,
+   "content": "Polystyrene (PS) là chất nhiệt dẻo thường được sử dụng để sản xuất đồ nhựa như li, chén dùng một lần hoặc hộp đựng thức ăn mang về tại các cửa hàng. Ở khoảng trên 80 °C, PS bị biến đổi trở nên mềm, dính. Do vậy, nên tránh hâm nóng thực phẩm chứa trong các loại hộp này. Monomer được dùng để điều chế PS là",
+   "options": [
+    "C<sub>6</sub>H<sub>5</sub>CH=CH<sub>2</sub>",
+    "CH<sub>2</sub>=CHCH=CH<sub>2</sub>",
+    "CH<sub>2</sub>=CH<sub>2</sub>",
+    "CH<sub>2</sub>=CHCH<sub>3</sub>"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Monomer điều chế polystyrene là styrene C<sub>6</sub>H<sub>5</sub>CH=CH<sub>2</sub>."
+  },
+  {
+   "part": 1,
+   "content": "Nhựa poly(phenol formaldehyde) được điều chế bằng cách đun nóng phenol với dung dịch",
+   "options": [
+    "CH<sub>3</sub>COOH trong môi trường acid",
+    "CH<sub>3</sub>CHO trong môi trường acid",
+    "HCOOH trong môi trường acid",
+    "HCHO trong môi trường acid"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Nhựa poly(phenol formaldehyde) điều chế từ phenol và HCHO trong môi trường acid."
+  },
+  {
+   "part": 1,
+   "content": "Tơ polyamide là những polymer tổng hợp có nhiều nhóm",
+   "options": [
+    "amide −CO−NH− trong phân tử",
+    "−CO− trong phân tử",
+    "−NH− trong phân tử",
+    "−CH(CN)− trong phân tử"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Tơ polyamide chứa nhiều nhóm amide –CO–NH–."
+  },
+  {
+   "part": 1,
+   "content": "Sợi visco thuộc loại",
+   "options": [
+    "polymer trùng ngưng",
+    "polymer bán tổng hợp",
+    "polymer thiên nhiên",
+    "polymer tổng hợp"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Sợi visco là polymer bán tổng hợp."
+  },
+  {
+   "part": 1,
+   "content": "Cao su buna-N được tổng hợp bằng cách trùng hợp buta-1,3-diene với chất nào sau đây?",
+   "options": [
+    "Isoprene",
+    "Sodium",
+    "Acrylonitrile",
+    "Styrene"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Cao su buna-N trùng hợp buta-1,3-diene với acrylonitrile."
+  },
+  {
+   "part": 1,
+   "content": "Cho các phát biểu sau:<br>(a) Giấm ăn có thể khử được mùi tanh của cá do các amine gây ra.<br>(b) Glucose bị oxi hóa bởi dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub> đun nóng.<br>(c) Đun nóng tristearin với dung dịch NaOH sẽ xảy ra phản ứng thủy phân.<br>(d) Nhỏ vài giọt nước bromine vào dung dịch phenol (C<sub>6</sub>H<sub>5</sub>OH) xuất hiện kết tủa trắng.<br>(e) Đồng trùng hợp buta-1,3-diene với acrylonitrile (xúc tác Na) thu được cao su buna-N.<br>Số phát biểu đúng là",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Cả 5 phát biểu đều đúng."
+  },
+  {
+   "part": 1,
+   "content": "Việc lạm dụng nhựa trong cuộc sống dẫn đến một lượng nhựa khổng lồ được thải ra môi trường. Rác thải nhựa ảnh hưởng nghiêm trọng đến tất cả các sinh vật trong hệ sinh thái, nếu không được xử lí đúng cách sẽ ảnh hưởng trực tiếp đến môi trường. Cách xử lý rác thải nhựa nào sau đây là phù hợp nhất để giảm thiểu ảnh hưởng đến môi trường ?",
+   "options": [
+    "Đốt rác thải nhựa sau khi sử dụng",
+    "Chôn lấp rác thải nhựa dưới đất",
+    "Xả thải rác thải nhựa ra sông hồ, đại dương",
+    "Tái chế và tái sử dụng đồ nhựa đã dùng"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Tái chế và tái sử dụng đồ nhựa đã dùng là cách xử lý phù hợp nhất."
+  },
+  {
+   "part": 1,
+   "content": "Pin Galvani được coi là nguồn điện hoá học đầu tiên mà con người phát minh ra, Phát biểu nào sau đây đúng ?",
+   "options": [
+    "Cực âm (anode) là kim loại Cu được nhúng vào dung dịch muối CuSO<sub>4</sub>",
+    "Cực dương (cathode) là kim loại Zn được nhúng vào dung dịch muối ZnSO<sub>4</sub>",
+    "Có dòng electron chuyển dời từ điện cực Cu sang điện cực Zn",
+    "Hai dung dịch được nối với nhau bằng một cầu muối"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Hai dung dịch được nối với nhau bằng một cầu muối."
+  },
+  {
+   "part": 1,
+   "content": "Trong pin điện hoá Zn – Cu, ở anode (cực âm) xảy ra quá trình",
+   "options": [
+    "oxi hoá Zn thành ion Zn<sup>2+</sup>",
+    "khử ion Cu<sup>2+</sup> thành Cu",
+    "khử Cu thành ion Cu<sup>2+</sup>",
+    "oxi hoá ion Zn<sup>2+</sup> thành Zn"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Ở anode (cực âm) của pin Zn–Cu xảy ra quá trình oxi hoá Zn thành ion Zn<sup>2+</sup>."
+  },
+  {
+   "part": 1,
+   "content": "Hai dung dịch nào sau đây đều tác dụng được với kim loại Fe?",
+   "options": [
+    "CuSO<sub>4</sub>, HCl",
+    "HCl, CaCl<sub>2</sub>",
+    "CuSO<sub>4</sub>, ZnCl<sub>2</sub>",
+    "MgCl<sub>2</sub>, FeCl<sub>3</sub>"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Fe tác dụng được với cả CuSO<sub>4</sub> (đẩy Cu ra) và HCl."
+  },
+  {
+   "part": 1,
+   "content": "Khi điện phân CaCl<sub>2</sub> nóng chảy (điện cực trơ), ở anode xảy ra",
+   "options": [
+    "sự khử ion Cl⁻",
+    "sự khử ion Ca<sup>2+</sup>",
+    "sự oxi hoá ion Ca<sup>2+</sup>",
+    "sự oxi hoá ion Cl⁻"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. Điện phân CaCl<sub>2</sub> nóng chảy, ở anode xảy ra sự oxi hoá ion Cl⁻."
+  },
+  {
+   "part": 1,
+   "content": "Ở điều kiện chuẩn, thiết lập được điện cực zinc (Zn) bằng cách nhúng thanh Zn vào dung dịch",
+   "options": [
+    "HCl 1 M",
+    "ZnSO<sub>4</sub> 1 M",
+    "H<sub>2</sub>SO<sub>4</sub> 1 M",
+    "NaCl 1 M"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Điện cực zinc chuẩn: thanh Zn nhúng vào dung dịch ZnSO<sub>4</sub> 1 M."
+  },
+  {
+   "part": 1,
+   "content": "Ion kim loại nào sau đây bị điện phân trong dung dịch (với điện cực graphite)?",
+   "options": [
+    "Na⁺",
+    "Cu<sup>2+</sup>",
+    "Ca<sup>2+</sup>",
+    "K⁺"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Cu<sup>2+</sup> bị điện phân trong dung dịch; Na⁺, Ca<sup>2+</sup>, K⁺ không bị điện phân (nước bị khử thay)."
+  },
+  {
+   "part": 1,
+   "content": "Giá trị thế điện cực chuẩn của cặp oxi hoá − khử nào được quy ước bằng 0 V?",
+   "options": [
+    "Na⁺/Na",
+    "2H⁺/H<sub>2</sub>",
+    "Al<sup>3+</sup>/Al",
+    "Cl<sub>2</sub>/2Cl⁻"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Thế điện cực chuẩn của cặp 2H⁺/H<sub>2</sub> được quy ước bằng 0 V."
+  },
+  {
+   "part": 1,
+   "content": "Ion kim loại nào sau đây có tính oxi hóa yếu nhất?",
+   "options": [
+    "Cu<sup>2+</sup>",
+    "Na⁺",
+    "Mg<sup>2+</sup>",
+    "Ag⁺"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Na⁺ có tính oxi hoá yếu nhất (E° = –2,71 V, âm nhất)."
+  },
+  {
+   "part": 1,
+   "content": "Khi điện phân dung dịch gồm Cu(NO<sub>3</sub>)<sub>2</sub> 1 M và AgNO<sub>3</sub> 1 M, thứ tự điện phân ở cathode là",
+   "options": [
+    "Cu<sup>2+</sup>, Ag⁺, H<sub>2</sub>O",
+    "Ag⁺, Cu<sup>2+</sup>, H<sub>2</sub>O",
+    "H<sub>2</sub>O, Cu<sup>2+</sup>, Ag⁺",
+    "Cu<sup>2+</sup>, H<sub>2</sub>O, Ag⁺"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Thứ tự khử ở cathode theo E° giảm dần: Ag⁺ (+0,80 V), Cu<sup>2+</sup> (+0,34 V), rồi H<sub>2</sub>O."
+  },
+  {
+   "part": 1,
+   "content": "Điện phân dung dịch Cu(NO<sub>3</sub>)<sub>2</sub> với điện cực trơ, ở anode xảy ra quá trình nào?",
+   "options": [
+    "H<sub>2</sub>O → ½O<sub>2</sub> + 2H⁺ + 2e",
+    "2H<sub>2</sub>O + 2e → H<sub>2</sub> + 2OH⁻",
+    "Cu → Cu<sup>2+</sup> + 2e",
+    "Cu<sup>2+</sup> + 2e → Cu"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Ở anode (điện cực trơ): 2H<sub>2</sub>O → O<sub>2</sub> + 4H⁺ + 4e."
+  },
+  {
+   "part": 1,
+   "content": "Khi điện phân dung dịch NaCl (điện cực trơ) thì",
+   "options": [
+    "ở cực âm xảy ra quá trình oxi hoá H<sub>2</sub>O và ở cực dương xảy ra quá trình khử ion Cl⁻",
+    "ở cực dương xảy ra quá trình oxi hoá ion Na⁺ và ở cực âm xảy ra quá trình khử ion Cl⁻",
+    "ở cực âm xảy ra quá trình khử H<sub>2</sub>O và ở cực dương xảy ra quá trình oxi hoá ion Cl⁻",
+    "ở cực âm xảy ra quá trình khử ion Na và ở cực dương xảy ra quá trình oxi hoá ion Cl⁻"
+   ],
+   "answerIndex": 2,
+   "explain": "Đáp án: C. Ở cực âm xảy ra quá trình khử H<sub>2</sub>O, ở cực dương xảy ra quá trình oxi hoá ion Cl⁻."
+  },
+  {
+   "part": 1,
+   "content": "Điện phân dung dịch CuSO<sub>4</sub> với anode bằng đồng (anode tan) và điện phân dung dịch CuSO<sub>4</sub> với anode bằng graphite (điện cực trơ) đều có đặc điểm chung là",
+   "options": [
+    "ở cathode xảy ra sự khử: Cu<sup>2+</sup> + 2e → Cu",
+    "ở cathode xảy ra sự oxi hoá: 2H<sub>2</sub>O + 2e → 2OH⁻ + H<sub>2</sub>",
+    "ở anode xảy ra sự khử: 2H<sub>2</sub>O → O<sub>2</sub> + 4H⁺ + 4e",
+    "ở anode xảy ra sự oxi hoá: Cu → Cu<sup>2+</sup> + 2e"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Điểm chung: ở cathode xảy ra sự khử Cu<sup>2+</sup> + 2e → Cu."
+  },
+  {
+   "part": 1,
+   "content": "Cho biết:<br><table style=\"border-collapse:collapse;margin:8px 0;font-size:14.5px\"><tr><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Cặp oxi hoá – khử</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Cu<sup>2+</sup>/Cu</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Ag⁺/Ag</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Fe<sup>2+</sup>/Fe</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Ni<sup>2+</sup>/Ni</th></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\"><strong>Thế điện cực chuẩn (V)</strong></td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+0,340</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+0,799</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">–0,44</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">–0,257</td></tr></table><br>Dãy sắp xếp các ion kim loại theo chiều tăng dần tính oxi hoá là",
+   "options": [
+    "Fe<sup>2+</sup>; Ni<sup>2+</sup>; Cu<sup>2+</sup>; Ag⁺",
+    "Cu<sup>2+</sup>; Ag⁺; Ni<sup>2+</sup>; Fe<sup>2+</sup>",
+    "Ag⁺; Fe<sup>2+</sup>; Cu<sup>2+</sup>; Ni<sup>2+</sup>",
+    "Ag⁺; Cu<sup>2+</sup>; Ni<sup>2+</sup>; Fe<sup>2+</sup>"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. Tính oxi hoá tăng dần theo E°: Fe<sup>2+</sup> (–0,44 V) < Ni<sup>2+</sup> (–0,257 V) < Cu<sup>2+</sup> (+0,34 V) < Ag⁺ (+0,799 V)."
+  },
+  {
+   "part": 1,
+   "content": "Điện phân dung dịch chất nào sau đây (với điện cực trơ, không có màng ngăn điện cực), thu được dung dịch có khả năng tẩy màu?",
+   "options": [
+    "CuSO<sub>4</sub>",
+    "NaCl",
+    "K<sub>2</sub>SO<sub>4</sub>",
+    "AgNO<sub>3</sub>"
+   ],
+   "answerIndex": 1,
+   "explain": "Đáp án: B. Điện phân dung dịch NaCl (không màng ngăn) thu được dung dịch có khả năng tẩy màu (nước Javel)."
+  },
+  {
+   "part": 1,
+   "content": "Thiết lập pin điện hoá ở điều kiện chuẩn gồm hai điện cực tạo bởi các cặp oxi hoá − khử Ni<sup>2+</sup>/Ni (E° = –0,257 V) và Cd<sup>2+</sup>/Cd (E° = –0,403 V). Sức điện động chuẩn của pin điện hoá trên là",
+   "options": [
+    "+0,146 V",
+    "–0,660 V",
+    "–0,146 V",
+    "+0,660 V"
+   ],
+   "answerIndex": 0,
+   "explain": "Đáp án: A. E°pin = E°(Ni<sup>2+</sup>/Ni) – E°(Cd<sup>2+</sup>/Cd) = (–0,257) – (–0,403) = +0,146 V."
+  },
+  {
+   "part": 1,
+   "content": "Cho m gam Fe tác dụng hết với dung dịch CuSO<sub>4</sub> dư, thu được 19,2 gam Cu. Giá trị của m là",
+   "options": [
+    "11,2",
+    "14",
+    "8,4",
+    "16,8"
+   ],
+   "answerIndex": 3,
+   "explain": "Đáp án: D. n(Cu) = 19,2/64 = 0,3 mol → m(Fe) = 0,3 × 56 = 16,8 g."
+  },
+  {
+   "part": 2,
+   "content": "Cho ba chất có cùng phân tử khối bằng 60: CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH (alcohol), CH<sub>3</sub>COOH (carboxylic acid), HCOOCH<sub>3</sub> (ester). Xét các phát biểu sau:",
+   "statements": [
+    {
+     "text": "Ester HCOOCH<sub>3</sub> có nhiệt độ sôi thấp nhất do không tạo được liên kết hydrogen với nhau.",
+     "answer": true
+    },
+    {
+     "text": "Phân tử CH<sub>3</sub>COOH có nhiệt độ sôi cao nhất do các phân tử liên kết hydrogen với nhau tạo thành dạng dimer hoặc dạng liên phân tử bền.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ sôi của các chất tăng dần theo thứ tự như sau: CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH &lt; HCOOCH<sub>3</sub> &lt; CH<sub>3</sub>COOH.",
+     "answer": false
+    },
+    {
+     "text": "Các ester có nhiệt độ sôi cao hơn nhiệt độ sôi của carboxylic acid và alcohol có cùng số nguyên tử carbon hoặc có khối lượng phân tử tương đương.",
+     "answer": false
+    }
+   ],
+   "explain": "Đáp án: Đ–Đ–S–S. a Đ (methyl formate không tạo liên kết hydrogen nên sôi thấp nhất); b Đ (acetic acid tạo dimer nên sôi cao nhất); c S (thứ tự đúng: HCOOCH<sub>3</sub> < CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH < CH<sub>3</sub>COOH); d S (ester sôi thấp hơn acid/alcohol cùng số carbon)."
+  },
+  {
+   "part": 2,
+   "content": "Một số ester được điều chế bằng phương pháp khác. Chẳng hạn, vinyl acetate có thể được tổng hợp từ acetic acid và acetylene, sử dụng zinc acetate làm xúc tác theo phương trình hóa học sau:<br>CH<sub>3</sub>COOH + CH≡CH → CH<sub>3</sub>COOCH=CH<sub>2</sub> (1)",
+   "statements": [
+    {
+     "text": "Phản ứng (1) được gọi là phản ứng ester hóa.",
+     "answer": false
+    },
+    {
+     "text": "Vinyl acetate còn được tổng hợp từ acetic acid và ethanol.",
+     "answer": false
+    },
+    {
+     "text": "Vinyl acetate tác dụng với H<sub>2</sub> dư (Ni, to) thu được ethyl acetate.",
+     "answer": true
+    },
+    {
+     "text": "Vinyl acetate được dùng để tổng hợp poly(vinyl acetate) làm keo dán.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: S–S–Đ–Đ. a S (phản ứng (1) là phản ứng cộng, không phải ester hóa); b S (vinyl acetate không điều chế từ acetic acid và ethanol); c Đ (hiđro hóa nối đôi thu được ethyl acetate); d Đ (poly(vinyl acetate) làm keo dán)."
+  },
+  {
+   "part": 2,
+   "content": "Phổ khối lượng của ester E cho peak ion phân tử ở m/z = 60, peak gốc ở m/z = 31. Xét các phát biểu sau:",
+   "statements": [
+    {
+     "text": "Ester E có khối lượng phân tử là M = 60.",
+     "answer": true
+    },
+    {
+     "text": "E là ester của methyl alcohol.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ sôi của E cao hơn ethyl alcohol.",
+     "answer": false
+    },
+    {
+     "text": "Xà phòng hoá E bằng dung dịch NaOH thu được muối có công thức CHO<sub>2</sub>Na.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: Đ–Đ–S–Đ. a Đ (E có phân tử khối 60); b Đ (E là methyl formate, gốc alcohol là methanol); c S (methyl formate sôi 32 °C, thấp hơn ethanol 78 °C); d Đ (xà phòng hóa cho HCOONa)."
+  },
+  {
+   "part": 2,
+   "content": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể tạo thành salicylic acid. Salicylic acid ức chế quá trình sinh tổng hợp prostaglandin (chất gây đau, sốt và viêm khi nồng độ máu cao hơn mức bình thường). Aspirin có công thức cấu tạo o-CH<sub>3</sub>COO–C<sub>6</sub>H<sub>4</sub>–COOH, bị thủy phân thành salicylic acid o-HO–C<sub>6</sub>H<sub>4</sub>–COOH và acetic acid.",
+   "statements": [
+    {
+     "text": "Aspirin là hợp chất tạp chức có công thức phân tử C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>.",
+     "answer": true
+    },
+    {
+     "text": "Tên gọi khác của salicylic acid là p-hydroxybenzoic acid.",
+     "answer": false
+    },
+    {
+     "text": "1 mol salicylic acid phản ứng tối đa 1 mol Na tạo thành 1 mol H<sub>2</sub>.",
+     "answer": false
+    },
+    {
+     "text": "Aspirin tác dụng với NaOH dư thu được muối p-NaO–C<sub>6</sub>H<sub>4</sub>–COONa.",
+     "answer": false
+    }
+   ],
+   "explain": "Đáp án: Đ–S–S–S. a Đ (aspirin C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>, tạp chức); b S (salicylic acid là o-hydroxybenzoic acid); c S (1 mol salicylic acid phản ứng tối đa 2 mol Na, cho 1 mol H<sub>2</sub>); d S (muối thu được là o-NaO–C<sub>6</sub>H<sub>4</sub>–COONa)."
+  },
+  {
+   "part": 2,
+   "content": "Xà phòng và chất giặt rửa tổng hợp đều có khả năng làm sạch bụi bẩn, dầu mỡ bám trên bề mặt.",
+   "statements": [
+    {
+     "text": "Xà phòng dễ tan trong nước hơn chất giặt rửa tổng hợp, do đó được sử dụng phổ biến.",
+     "answer": false
+    },
+    {
+     "text": "Có thể sử dụng chất giặt rửa tổng hợp với cả nước cứng, do chất giặt rửa tổng hợp không tạo muối khó tan với Ca<sup>2+</sup>, Mg<sup>2+</sup>.",
+     "answer": true
+    },
+    {
+     "text": "Chất giặt rửa tổng hợp và xà phòng khó bị phân hủy sinh học bởi các vi sinh vật, do đó gây ô nhiễm môi trường.",
+     "answer": false
+    },
+    {
+     "text": "Không nên dùng xà phòng giặt rửa trong nước cứng (chứa nhiều ion Ca<sup>2+</sup>, Mg<sup>2+</sup>) do muối của các kim loại này với acid béo ít tan và gây hại cho áo, quần sau khi giặt.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: S–Đ–S–Đ. a S (xà phòng khó tan hơn chất giặt rửa tổng hợp); b Đ (không tạo muối khó tan với Ca<sup>2+</sup>, Mg<sup>2+</sup> nên dùng được với nước cứng); c S (xà phòng phân hủy sinh học được); d Đ."
+  },
+  {
+   "part": 2,
+   "content": "Tiến hành thí nghiệm xà phòng hoá chất béo theo các bước sau:<br>Bước 1. Cho vào bát sứ khoảng 5 mL dầu ăn và 10 mL dung dịch NaOH 40%.<br>Bước 2. Đun nhẹ hỗn hợp khoảng 10 phút và khuấy liên tục, thỉnh thoảng thêm vài giọt nước.<br>Bước 3. Rót thêm vào hỗn hợp 10 mL dung dịch NaCl bão hoà, khuấy nhẹ rồi để nguội.",
+   "statements": [
+    {
+     "text": "Sau bước 3, hỗn hợp tách thành hai lớp: phía trên là chất rắn màu trắng, phía dưới là chất lỏng.",
+     "answer": true
+    },
+    {
+     "text": "Nếu thay dầu ăn bằng dầu bôi trơn máy thì sau bước 3 vẫn thu được xà phòng.",
+     "answer": false
+    },
+    {
+     "text": "Vai trò của dung dịch NaCl bão hoà ở bước 3 là để tách muối của acid béo ra khỏi hỗn hợp.",
+     "answer": true
+    },
+    {
+     "text": "Chất rắn thu được sau thí nghiệm trên có tính chất giặt rửa và là nguyên liệu để chế biến xà phòng.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: Đ–S–Đ–Đ. a Đ (lớp trên là xà phòng rắn trắng, lớp dưới là dung dịch); b S (dầu bôi trơn là hydrocarbon, không xà phòng hóa được); c Đ (NaCl bão hòa tách muối acid béo ra); d Đ."
+  },
+  {
+   "part": 2,
+   "content": "Carbohydrate còn có tên gọi khác là saccharide hoặc glucide. Carbohydrate có thể được chia thành 3 loại chính: monosaccharide, disaccharide và polysaccharide.",
+   "statements": [
+    {
+     "text": "Monosaccharide là những carbohydrate không bị thủy phân.",
+     "answer": true
+    },
+    {
+     "text": "Glucose và saccharose thuộc loại monosaccharide.",
+     "answer": false
+    },
+    {
+     "text": "Disaccharide là những carbohydrate khi thủy phân hoàn toàn mỗi phân tử tạo thành hai phân tử monosaccharide.",
+     "answer": true
+    },
+    {
+     "text": "Khi thủy phân maltose chỉ thu được glucose. Maltose là thuộc loại monosaccharide.",
+     "answer": false
+    }
+   ],
+   "explain": "Đáp án: Đ–S–Đ–S. a Đ; b S (saccharose là disaccharide); c Đ; d S (maltose là disaccharide)."
+  },
+  {
+   "part": 2,
+   "content": "Tiến hành thí nghiệm theo các bước sau:<br>Bước 1: Cho khoảng 2 mL dung dịch NaOH 10% vào ống nghiệm. Sau đó, thêm khoảng 0,5 mL dung dịch CuSO<sub>4</sub> 5% vào, lắc nhẹ.<br>Bước 2: Cho thêm tiếp khoảng 3 mL dung dịch glucose 2% vào ống nghiệm và lắc đều.<br>Bước 3: Đun nóng ống nghiệm bằng ngọn lửa đèn cồn trong vài phút.",
+   "statements": [
+    {
+     "text": "Ở bước 2, kết tủa đã bị hòa tan, thu được dung dịch màu xanh lam.",
+     "answer": true
+    },
+    {
+     "text": "Thí nghiệm trên chứng minh glucose có tính chất của aldehyde.",
+     "answer": true
+    },
+    {
+     "text": "Sau bước 3, xuất hiện kết tủa đỏ gạch. Sản phẩm hữu cơ thu được là gluconic acid.",
+     "answer": false
+    },
+    {
+     "text": "Ở bước 2, nếu thay glucose bằng fructose thì hiện tượng bước 3 xảy ra tương tự.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: Đ–Đ–S–Đ. a Đ (glucose hòa tan Cu(OH)2 thành dung dịch xanh lam); b Đ (chứng minh glucose có nhóm aldehyde); c S (sản phẩm hữu cơ là sodium gluconate, không phải gluconic acid); d Đ (fructose chuyển hóa thành glucose trong môi trường kiềm)."
+  },
+  {
+   "part": 2,
+   "content": "Tinh bột và cellulose đều là polysaccharide, có công thức phân tử là (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)n.",
+   "statements": [
+    {
+     "text": "Cellulose và tinh bột là đồng phân cấu tạo của nhau.",
+     "answer": false
+    },
+    {
+     "text": "Khi thủy phân hoàn toàn tinh bột và cellulose trong môi trường acid hoặc enzyme đều thu glucose.",
+     "answer": true
+    },
+    {
+     "text": "Tinh bột gồm amylose và amylopectin. Amylopectin trong tinh bột chỉ có các liên kết α-1,4-glycoside.",
+     "answer": false
+    },
+    {
+     "text": "Phân tử cellulose cấu tạo từ nhiều đơn vị α-glucose liên kết với nhau qua liên kết α-1,4-glycoside và hình thành chuỗi không nhánh.",
+     "answer": false
+    }
+   ],
+   "explain": "Đáp án: S–Đ–S–S. a S (tinh bột và cellulose khác nhau về n và liên kết, không phải đồng phân cấu tạo); b Đ (thủy phân hoàn toàn đều cho glucose); c S (amylopectin có cả liên kết α-1,4 và α-1,6); d S (cellulose gồm đơn vị β-glucose, liên kết β-1,4)."
+  },
+  {
+   "part": 2,
+   "content": "Protein là hợp chất cao phân tử được cấu tạo từ một hay nhiều chuỗi polypeptide. Mỗi chuỗi polypeptide gồm các đơn vị α-amino acid liên kết với nhau bằng các liên kết peptide theo trật tự nhất định.",
+   "statements": [
+    {
+     "text": "Protein bị thủy phân trong môi trường acid, base hoặc dưới tác dụng của enzyme.",
+     "answer": true
+    },
+    {
+     "text": "Thủy phân hoàn toàn protein thu được các α-amino acid.",
+     "answer": true
+    },
+    {
+     "text": "Khi cho protein tác dụng với Cu(OH)<sub>2</sub>/OH⁻ thu được dung dịch màu vàng.",
+     "answer": false
+    },
+    {
+     "text": "Đốt cháy hoàn toàn protein thu được sản phẩm cháy chỉ có CO<sub>2</sub> và H<sub>2</sub>O.",
+     "answer": false
+    }
+   ],
+   "explain": "Đáp án: Đ–Đ–S–S. a Đ; b Đ; c S (phản ứng biuret cho màu tím, không phải vàng); d S (đốt cháy protein còn sinh N<sub>2</sub>)."
+  },
+  {
+   "part": 2,
+   "content": "Tiến hành thí nghiệm theo các bước sau:<br>Bước 1: Cho vào ống nghiệm khoảng 1 mL dung dịch ethylamine 5%.<br>Bước 2: Lấy đũa thủy tinh nhúng vào dung dịch rồi chấm vào quỳ tím.<br>Bước 3: Nhúng đũa thủy tinh sạch vào dung dịch HCl đặc rồi đưa đầu thủy tinh vào miệng ống nghiệm chứa ethylamine 5%.",
+   "statements": [
+    {
+     "text": "Ở bước 2, quỳ tím chuyển sang màu xanh.",
+     "answer": true
+    },
+    {
+     "text": "Ở bước 3, xuất hiện khói trắng (ethylammonium chloride).",
+     "answer": true
+    },
+    {
+     "text": "Ở bước 1, nếu thay ethylamine bằng aniline thì hiện tượng ở bước 2 và 3 tương tự.",
+     "answer": false
+    },
+    {
+     "text": "Tính base của aniline yếu hơn ethylamine (do ảnh hưởng của vòng benzene) và dung dịch aniline không làm đổi màu quỳ tím.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: Đ–Đ–S–Đ. a Đ (ethylamine làm quỳ tím xanh); b Đ (khói trắng ethylammonium chloride); c S (aniline không làm xanh quỳ, không cho khói trắng); d Đ."
+  },
+  {
+   "part": 2,
+   "content": "Tơ nylon-6,6 được điều chế từ adipic acid và hexamethylenediamine. Tơ nylon-6,6 có tính dai, mềm mại, óng mượt. Tơ này dùng để dệt vải, làm dây cáp, dây dù, võng, đan lưới.",
+   "statements": [
+    {
+     "text": "Nylon-6,6 thuộc loại tơ polyamide.",
+     "answer": true
+    },
+    {
+     "text": "Tơ nylon-6,6 được điều chế từ adipic acid và hexamethylenediamine bằng phản ứng trùng ngưng.",
+     "answer": true
+    },
+    {
+     "text": "Hexamethylenediamine thuộc loại amine bậc một.",
+     "answer": true
+    },
+    {
+     "text": "Nylon-6,6 bền trong môi trường acid và base.",
+     "answer": false
+    }
+   ],
+   "explain": "Đáp án: Đ–Đ–Đ–S. a Đ; b Đ; c Đ (hexamethylenediamine là amine bậc một); d S (liên kết –CO–NH- kém bền trong acid/base)."
+  },
+  {
+   "part": 2,
+   "content": "Cao su isoprene được tổng hợp từ isoprene. Polyisoprene tổng hợp được sử dụng chủ yếu để sản xuất lốp xe, các sản phẩm cao su, giày dép.",
+   "statements": [
+    {
+     "text": "Cao su isoprene được tổng hợp từ isoprene bằng phản ứng đồng trùng hợp.",
+     "answer": false
+    },
+    {
+     "text": "Cao su isoprene và cao su thiên nhiên là một loại polymer có chứa các mắt xích isoprene.",
+     "answer": true
+    },
+    {
+     "text": "1 mol isoprene phản ứng tối đa được với 2 mol Br<sub>2</sub> (trong CCl<sub>4</sub>).",
+     "answer": true
+    },
+    {
+     "text": "Tên thay thế của isoprene là: 2-methylbuta-1,3-diene.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: S–Đ–Đ–Đ. a S (chỉ một monomer isoprene nên là phản ứng trùng hợp, không phải đồng trùng hợp); b Đ; c Đ (2 liên kết đôi → tối đa 2 mol Br<sub>2</sub>); d Đ."
+  },
+  {
+   "part": 2,
+   "content": "Cho các phát biểu về pin điện hoá và bình điện phân:",
+   "statements": [
+    {
+     "text": "Trong pin điện hoá, anode là cực dương, cathode là nơi xảy ra sự oxi hoá.",
+     "answer": false
+    },
+    {
+     "text": "Trong bình điện phân, anode là cực dương, nơi xảy ra quá trình khử.",
+     "answer": false
+    },
+    {
+     "text": "Trong pin điện hoá và bình điện phân, anode là nơi xảy ra quá trình oxi hoá, cathode là nơi xảy ra quá trình khử.",
+     "answer": true
+    },
+    {
+     "text": "Các điện cực trong pin điện hoá và bình điện phân khác nhau về bản chất, giống nhau về dấu.",
+     "answer": false
+    }
+   ],
+   "explain": "Đáp án: S–S–Đ–S. a S (trong pin, anode là cực âm, cathode mới là nơi khử); b S (trong bình điện phân, anode là cực dương, nơi oxi hóa); c Đ (anode luôn oxi hóa, cathode luôn khử); d S (hai loại điện cực giống nhau về bản chất, khác nhau về dấu)."
+  },
+  {
+   "part": 2,
+   "content": "Xét quá trình hoạt động của một pin điện hoá Cu – Ag. Cho thế điện cực chuẩn của các cặp Cu<sup>2+</sup>/Cu và Ag⁺/Ag lần lượt là +0,340 V và +0,799 V.",
+   "statements": [
+    {
+     "text": "Giá trị sức điện động chuẩn của pin điện hoá trên là 0,459 V.",
+     "answer": true
+    },
+    {
+     "text": "Ở anode xảy ra quá trình oxi hoá Cu, ở cathode xảy ra quá trình khử Ag⁺.",
+     "answer": true
+    },
+    {
+     "text": "Điện cực Cu tăng khối lượng, điện cực Ag giảm khối lượng.",
+     "answer": false
+    },
+    {
+     "text": "Phản ứng hoá học xảy ra trong pin: Cu + 2Ag⁺ → Cu<sup>2+</sup> + 2Ag.",
+     "answer": true
+    }
+   ],
+   "explain": "Đáp án: Đ–Đ–S–Đ. a Đ (E° = 0,799 – 0,340 = 0,459 V); b Đ; c S (điện cực Cu giảm khối lượng, Ag tăng); d Đ."
+  },
+  {
+   "part": 3,
+   "content": "Cho các ester sau: methyl propionate; methyl acetate; propyl acetate; diethyl oxalate; phenyl acetate; vinyl formate; methyl acrylate. Có bao nhiêu ester khi thủy phân chỉ thu được acetic acid?",
+   "answer": 3.0,
+   "explain": "Đáp án: 3. Chỉ thu acetic acid: methyl acetate, propyl acetate, phenyl acetate."
+  },
+  {
+   "part": 3,
+   "content": "Thực hiện phản ứng ester hóa giữa HOCH<sub>2</sub>CH<sub>2</sub>OH với hỗn hợp CH<sub>3</sub>COOH và C<sub>2</sub>H<sub>5</sub>COOH thu được tối đa bao nhiêu ester hai chức?",
+   "answer": 3.0,
+   "explain": "Đáp án: 3. HOCH<sub>2</sub>CH<sub>2</sub>OH + 2 acid cho 3 diester: AA, BB, AB."
+  },
+  {
+   "part": 3,
+   "content": "Cho các chất: ethyl alcohol, glycerol, glucose, dimethyl ether và formic acid. Số chất tác dụng được với Cu(OH)<sub>2</sub> ở nhiệt độ thường là bao nhiêu?",
+   "answer": 3.0,
+   "explain": "Đáp án: 3. Glycerol và glucose tạo phức tan màu xanh lam; formic acid trung hòa Cu(OH)2. Ethyl alcohol và dimethyl ether không tác dụng."
+  },
+  {
+   "part": 3,
+   "content": "Trong y học, dung dịch ngọt ưu trương glucose 10% (G – 10) là dịch truyền tĩnh mạch cho những trường hợp bệnh nhân thiếu nước và năng lượng. Một chai chứa 275 gam dịch truyền G – 10 có khả năng cung cấp bao nhiêu kJ năng lượng? (Biết 1 gam glucose có thể cung cấp 16 kJ).",
+   "answer": 440.0,
+   "unit": "kJ",
+   "explain": "Đáp án: 440 kJ. m(glucose) = 275 × 10% = 27,5 g; năng lượng = 27,5 × 16 = 440 kJ."
+  },
+  {
+   "part": 3,
+   "content": "Maltose có công thức phân tử C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, cấu tạo từ hai đơn vị glucose qua liên kết α-1,4-glycoside. Ở dạng mạch vòng, tổng số nhóm –OH trong phân tử maltose là bao nhiêu?",
+   "answer": 8.0,
+   "explain": "Đáp án: 8. Maltose C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> có 11 nguyên tử O: 2 O vòng + 1 O glycoside + 8 O của nhóm OH."
+  },
+  {
+   "part": 3,
+   "content": "Thủy phân hoàn toàn x mol saccharose thu được dung dịch X. X tác dụng hoàn toàn với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub> dư thu được 1,2 mol Ag. Tính giá trị của x?",
+   "answer": 0.3,
+   "explain": "Đáp án: 0,3. 1 mol saccharose → 2 mol đường khử, mỗi mol cho 2 mol Ag → 4x = 1,2 → x = 0,3."
+  },
+  {
+   "part": 3,
+   "content": "Bia, rượu, giấm ăn có thể được sản xuất từ nguyên liệu ban đầu là tinh bột trong ngũ cốc theo sơ đồ sau: Tinh bột —(1)→ maltose —(2)→ glucose —(3)→ ethanol —(4)→ acetic acid.<br>Có bao nhiêu phản ứng trong chuỗi phản ứng trên thuộc loại phản ứng thủy phân?",
+   "answer": 2,
+   "explain": "Đáp án: 2. (1) tinh bột → maltose và (2) maltose → glucose là phản ứng thủy phân; (3) là lên men, (4) là oxi hóa."
+  },
+  {
+   "part": 3,
+   "content": "Cho dãy chất sau: isoprene, aniline, acetaldehyde, toluene, pentane, methacrylic acid và styrene. Số chất phản ứng được với nước bromine là bao nhiêu?",
+   "answer": 5.0,
+   "explain": "Đáp án: 5. Isoprene, aniline, acetaldehyde, methacrylic acid, styrene."
+  },
+  {
+   "part": 3,
+   "content": "Có bao nhiêu tripeptide (mạch hở) khác loại mà khi thủy phân hoàn toàn đều thu được 3 amino acid: glycine (Gly), alanine (Ala) và phenylalanine (Phe)?",
+   "answer": 6.0,
+   "explain": "Đáp án: 6. 3 amino acid khác nhau sắp xếp thành tripeptide: 3! = 6."
+  },
+  {
+   "part": 3,
+   "content": "Cho các chất: aniline, phenylammonium chloride, alanine, Gly-Ala. Số chất phản ứng được với NaOH trong dung dịch là bao nhiêu?",
+   "answer": 3.0,
+   "explain": "Đáp án: 3. Phenylammonium chloride, alanine, Gly-Ala; aniline không phản ứng với NaOH."
+  },
+  {
+   "part": 3,
+   "content": "Cho 9,85 gam hỗn hợp gồm hai amine đơn chức tác dụng vừa đủ với V mL dung dịch HCl 1 M, thu được dung dịch chứa 18,975 gam hỗn hợp muối. Tính giá trị của V ?",
+   "answer": 250.0,
+   "unit": "mL",
+   "explain": "Đáp án: 250 mL. m(HCl) tăng thêm = 18,975 – 9,85 = 9,125 g → n(HCl) = 0,25 mol → V = 250 mL."
+  },
+  {
+   "part": 3,
+   "content": "Cho dãy gồm các tơ: tơ nitron; tơ tằm; tơ nylon-6,6; tơ capron; sợi bông. Có bao nhiêu tơ thuộc loại tơ thiên nhiên?",
+   "answer": 2.0,
+   "explain": "Đáp án: 2. Tơ thiên nhiên: tơ tằm, sợi bông."
+  },
+  {
+   "part": 3,
+   "content": "Poly(vinyl chloride) (PVC) có phân tử khối là 35000. Hệ số trùng hợp n của polymer này là bao nhiêu?",
+   "answer": 560.0,
+   "explain": "Đáp án: 560. M(mắt xích C<sub>2</sub>H<sub>3</sub>Cl) = 62,5 → n = 35000/62,5 = 560."
+  },
+  {
+   "part": 3,
+   "content": "Cho biết:<br><table style=\"border-collapse:collapse;margin:8px 0;font-size:14.5px\"><tr><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Cặp oxi hoá – khử</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Cu<sup>2+</sup>/Cu</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Ag⁺/Ag</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Fe<sup>2+</sup>/Fe</th><th style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top;background:#F3E8FF;font-weight:600\">Ni<sup>2+</sup>/Ni</th></tr><tr><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\"><strong>Thế điện cực chuẩn (V)</strong></td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+0,340</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">+0,799</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">–0,44</td><td style=\"border:1px solid #C9BCF2;padding:4px 10px;vertical-align:top\">–0,257</td></tr></table><br>Trong các kim loại Cu, Ag, Fe và Ni. Số kim loại khử được ion H⁺ trong dung dịch ở điều kiện chuẩn là bao nhiêu?",
+   "answer": 2.0,
+   "explain": "Đáp án: 2. Fe (E° = –0,44 V) và Ni (E° = –0,257 V) khử được H⁺; Cu, Ag không."
+  },
+  {
+   "part": 3,
+   "content": "Cho dãy các cation: Na⁺, Mg<sup>2+</sup>, Ag⁺ và Cu<sup>2+</sup>. Số cation bị điện phân trong dung dịch khi sử dụng điện cực graphite là bao nhiêu?",
+   "answer": 2.0,
+   "explain": "Đáp án: 2. Ag⁺ và Cu<sup>2+</sup> bị điện phân ở cathode; Na⁺, Mg<sup>2+</sup> không bị điện phân (nước bị khử thay)."
+  }
+ ]
+}
