@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1103",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1103",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1103",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Cho phản ứng thuận nghịch sau: 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g). Ở trạng thái cân bằng, nồng độ (mol/L) của H<sub>2</sub>(g), I<sub>2</sub>(g) và HI(g) được kí hiệu lần lượt là [H<sub>2</sub>], [I<sub>2</sub>] và [HI]. Biểu thức hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng là",
+   "options": [
+    "<em>K</em><sub>C</sub> = [HI]<sup>2</sup>/([H<sub>2</sub>][I<sub>2</sub>]).",
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI].",
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI]<sup>2</sup>.",
+    "<em>K</em><sub>C</sub> = [HI]/([H<sub>2</sub>][I<sub>2</sub>])."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g). Nếu tăng nồng độ SO<sub>2</sub>(g) (các điều kiện khác giữ không đổi), cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Chuyển dịch theo chiều nghịch.",
+    "Không thay đổi.",
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào lượng SO<sub>2</sub> thêm vào.",
+    "Chuyển dịch theo chiều thuận."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hệ cân bằng sau được thực hiện trong bình kín: CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g); Δ<sub>r</sub><em>H</em><sup>°</sup><sub>298</sub> &lt; 0. Cân bằng trên chuyển dịch theo chiều thuận khi",
+   "options": [
+    "cho chất xúc tác vào hệ.",
+    "thêm khí H<sub>2</sub> vào hệ.",
+    "tăng áp suất chung của hệ.",
+    "giảm nhiệt độ của hệ."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng chỉ phụ thuộc vào",
+   "options": [
+    "Chất xúc tác.",
+    "Áp suất.",
+    "Nhiệt độ.",
+    "Nồng độ."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau diễn ra trong một piston ở nhiệt độ không đổi: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Tăng áp suất của hệ thì cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào piston bị nén nhanh hay chậm.",
+    "Chuyển dịch theo chiều thuận.",
+    "Chuyển dịch theo chiều nghịch.",
+    "Không thay đổi."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Phản ứng nào sau đây sulfur đóng vai trò là chất oxi hóa?",
+   "options": [
+    "S + 2Na → Na<sub>2</sub>S.",
+    "S + 2H<sub>2</sub>SO<sub>4</sub> (đặc) → 3SO<sub>2</sub>↑ + 2H<sub>2</sub>O.",
+    "S + 6HNO<sub>3</sub> (đặc) → H<sub>2</sub>SO<sub>4</sub> + 6NO<sub>2</sub>↑ + 2H<sub>2</sub>O.",
+    "S + O<sub>2</sub> → SO<sub>2</sub>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Để pha loãng H<sub>2</sub>SO<sub>4</sub> đặc cách làm nào sau đây đúng?<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1103/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+   "options": [
+    "cách 1.",
+    "cách 1 và 2.",
+    "cách 3.",
+    "cách 2."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Sulfuric acid đặc, nguội có thể đựng trong bình chứa làm bằng",
+   "options": [
+    "Al.",
+    "Cu.",
+    "Ca.",
+    "Ag."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phân biệt được dung dịch Na<sub>2</sub>SO<sub>4</sub> và NaCl bằng dung dịch nào sau đây?",
+   "options": [
+    "FeCl<sub>2</sub>.",
+    "HCl.",
+    "MgCl<sub>2</sub>.",
+    "BaCl<sub>2</sub>."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Kim loại nào sau đây không tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng?",
+   "options": [
+    "Al.",
+    "Cu.",
+    "Na.",
+    "Mg."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Công thức thu gọn nào sau đây tương ứng với công thức phân tử C<sub>3</sub>H<sub>4</sub>O<sub>2</sub>?",
+   "options": [
+    "HCOOCH<sub>2</sub>CH<sub>3</sub>.",
+    "CH<sub>3</sub>COOCH<sub>3</sub>.",
+    "CH≡C–COOH.",
+    "CH<sub>2</sub>=CH–COOH."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Nhóm chức –OH là của hợp chất nào sau đây?",
+   "options": [
+    "Amine.",
+    "Alcohol.",
+    "Ketone.",
+    "Carboxylic acid."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Hợp chất hữu cơ A có thành phần các nguyên tố C, H và O. Cho sơ đồ phổ hồng ngoại IR của chất A như sau:<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1103/image2.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\"><br>Nhóm chức có mặt trong A là",
+   "options": [
+    "–CHO.",
+    "–COOH.",
+    "–OH.",
+    "–O–."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Cặp chất nào sau đây là đồng phân của nhau?",
+   "options": [
+    "C<sub>2</sub>H<sub>5</sub>OH, CH<sub>3</sub>OCH<sub>3</sub>.",
+    "CH<sub>3</sub>OH, C<sub>2</sub>H<sub>5</sub>OH.",
+    "CH<sub>3</sub>OCH<sub>3</sub>, CH<sub>3</sub>CHO.",
+    "CH<sub>3</sub>CH<sub>2</sub>Cl, CH<sub>3</sub>CH<sub>2</sub>OH."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Liên kết hóa học trong các hợp chất hữu cơ là",
+   "options": [
+    "liên kết hydrogen.",
+    "liên kết cộng hóa trị.",
+    "liên kết kim loại.",
+    "liên kết ion."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Xác định công thức cấu tạo thu gọn của hợp chất sau:<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1103/image3.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+   "options": [
+    "CH<sub>3</sub>CH<sub>2</sub>COOH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CHOHCHO."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 2,
+   "content": "Chuẩn độ là phương pháp xác định nồng độ của một chất bằng một dung dịch chuẩn đã biết nồng độ.",
+   "statements": [
+    {
+     "text": "Điểm tương đương còn được gọi là điểm cân bằng.",
+     "answer": false
+    },
+    {
+     "text": "Burette là dụng cụ chứa dung dịch chuẩn khi chuẩn độ.",
+     "answer": true
+    },
+    {
+     "text": "Chất chỉ thị để xác định thời điểm NaOH phản ứng với HCl vừa đủ là phenolphthalein.",
+     "answer": true
+    },
+    {
+     "text": "Để chuẩn độ dung dịch NaOH có thể dùng dung dịch HCl đã biết trước nồng độ.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Xét các phát biểu về phương pháp tách và tinh chế các chất:",
+   "statements": [
+    {
+     "text": "Quá trình làm muối từ nước biển dùng phương pháp kết tinh.",
+     "answer": true
+    },
+    {
+     "text": "Chiết dựa vào sự khác nhau về nhiệt độ sôi của các chất lỏng.",
+     "answer": false
+    },
+    {
+     "text": "Chưng cất dựa vào sự khác nhau về nhiệt độ sôi của các chất lỏng.",
+     "answer": true
+    },
+    {
+     "text": "Lấy rượu có lẫn cơm rượu sau khi lên men dùng phương pháp chưng cất.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho các chất khí: NO, NO<sub>2</sub>, N<sub>2</sub>O, SO<sub>2</sub> và N<sub>2</sub>. Có bao nhiêu chất khí là nguyên nhân góp phần gây ra hiện tượng mưa acid?",
+   "answer": 3
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [SO<sub>2</sub>] = 0,20 mol/L; [O<sub>2</sub>] = 0,10 mol/L; [SO<sub>3</sub>] = 0,40 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 40
+  }
+ ]
+}

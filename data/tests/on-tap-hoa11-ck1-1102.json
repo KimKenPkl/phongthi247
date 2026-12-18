@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1102",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1102",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1102",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Chất nào sau đây không phải chất điện li?",
+   "options": [
+    "H<sub>2</sub>S.",
+    "KOH.",
+    "C<sub>2</sub>H<sub>5</sub>OH.",
+    "HNO<sub>3</sub>."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Phương trình điện li nào sau đây không đúng?",
+   "options": [
+    "K<sub>2</sub>SO<sub>4</sub> ⇌ 2K<sup>+</sup> + SO<sub>4</sub><sup>2-</sup>.",
+    "HF ⇌ H<sup>+</sup> + F<sup>-</sup>.",
+    "BaCl<sub>2</sub> → Ba<sup>2+</sup> + 2Cl<sup>-</sup>.",
+    "HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>-</sup>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Khi chuẩn độ, người ta thêm từ từ dung dịch đựng trong ...(1)... vào dung dịch đựng trong bình tam giác. Dụng cụ cần điền vào (1) là",
+   "options": [
+    "bình định mức.",
+    "ống đong.",
+    "pipette.",
+    "burette."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Dung dịch nào sau đây có pH &lt; 7?",
+   "options": [
+    "BaCl<sub>2</sub>.",
+    "Na<sub>2</sub>SO<sub>4</sub>.",
+    "HNO<sub>3</sub>.",
+    "KOH."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Cho phương trình: NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup>. Trong phản ứng thuận, theo thuyết Brønsted–Lowry chất nào là acid?",
+   "options": [
+    "NH<sub>4</sub><sup>+</sup>.",
+    "H<sub>2</sub>O.",
+    "NH<sub>3</sub>.",
+    "OH<sup>-</sup>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Cho Cu phản ứng với dung dịch HNO<sub>3</sub> loãng, nóng thu được một chất khí không màu hóa nâu trong không khí, khí đó là",
+   "options": [
+    "NO.",
+    "NH<sub>3</sub>.",
+    "N<sub>2</sub>O.",
+    "N<sub>2</sub>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phát biểu nào sau đây không đúng khi nói về sulfur dioxide?",
+   "options": [
+    "Sulfur dioxide có mùi xốc, độc.",
+    "Sulfur dioxide tan nhiều trong nước.",
+    "Sulfur dioxide nặng hơn không khí.",
+    "Sulfur dioxide là chất khí màu vàng nhạt."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Nước mưa thông thường có pH khoảng 5,6 chủ yếu do có carbon dioxide hòa tan tạo môi trường acid yếu. Khi nước mưa có pH nhỏ hơn 5,6 thì gọi là hiện tượng mưa acid. Tác nhân chính gây mưa acid là",
+   "options": [
+    "SO<sub>2</sub> và CO<sub>2</sub>.",
+    "CO<sub>2</sub> và H<sub>2</sub>O.",
+    "CO<sub>2</sub> và CH<sub>4</sub>.",
+    "SO<sub>2</sub> và NOx."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Khi phản ứng với kim loại, sulfur thể hiện tính chất gì?",
+   "options": [
+    "tính khử.",
+    "tính lưỡng tính.",
+    "tính oxi hóa.",
+    "vừa tính oxi hóa, vừa tính khử."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Nitrogen dioxide là tên gọi của oxide nào sau đây?",
+   "options": [
+    "N<sub>2</sub>O<sub>4</sub>.",
+    "NO.",
+    "NO<sub>2</sub>.",
+    "N<sub>2</sub>O."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Tỉ lệ (tối giản) số nguyên tử C, H, O trong phân tử C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> lần lượt là",
+   "options": [
+    "1 : 2 : 1.",
+    "2 : 4 : 2.",
+    "1 : 2 : 2.",
+    "2 : 4 : 1."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Công thức đơn giản nhất (CTĐGN) cho ta biết",
+   "options": [
+    "thành phần nguyên tố và số lượng nguyên tử mỗi nguyên tố trong hợp chất hữu cơ.",
+    "thành phần nguyên tố trong phân tử hợp chất hữu cơ.",
+    "cách thức liên kết giữa các nguyên tử trong phân tử hợp chất hữu cơ.",
+    "tỉ lệ số nguyên tử của các nguyên tố trong hợp chất hữu cơ."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hình sau đây là phổ khối lượng của phân tử acetic acid.<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1102/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\"><br>Phân tử khối của acetic acid bằng",
+   "options": [
+    "45.",
+    "60.",
+    "43.",
+    "29."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Chất nào sau đây có công thức phân tử trùng với công thức đơn giản nhất?",
+   "options": [
+    "C<sub>2</sub>H<sub>2</sub>.",
+    "C<sub>3</sub>H<sub>6</sub>O.",
+    "C<sub>2</sub>H<sub>6</sub>O<sub>2</sub>.",
+    "C<sub>4</sub>H<sub>8</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Quá trình nào sau đây thuộc phương pháp kết tinh?",
+   "options": [
+    "Làm đường từ mía.",
+    "Nấu rượu.",
+    "Ngâm rượu thuốc.",
+    "Giã lá chàm, lấy nước để nhuộm vải."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Hiện tượng các chất có cấu tạo và tính chất hóa học tương tự nhau, chỉ hơn kém nhau một hay nhiều nhóm CH<sub>2</sub> được gọi là hiện tượng",
+   "options": [
+    "đồng phân.",
+    "đồng đẳng.",
+    "đồng khối.",
+    "đồng vị."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 2,
+   "content": "Cho dung dịch HNO<sub>3</sub> 0,1 M (bỏ qua sự điện li của H<sub>2</sub>O).",
+   "statements": [
+    {
+     "text": "Ion NO<sub>3</sub><sup>-</sup> là cation trong dung dịch.",
+     "answer": false
+    },
+    {
+     "text": "Nồng độ cation trong dung dịch là 0,1 M.",
+     "answer": true
+    },
+    {
+     "text": "Phương trình điện li của HNO<sub>3</sub> là HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>-</sup>.",
+     "answer": true
+    },
+    {
+     "text": "HNO<sub>3</sub> là chất điện li mạnh.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Dựa vào thành phần nguyên tố, hợp chất hữu cơ được chia thành hydrocarbon và dẫn xuất của hydrocarbon.",
+   "statements": [
+    {
+     "text": "Methane (CH<sub>4</sub>) là một hydrocarbon.",
+     "answer": true
+    },
+    {
+     "text": "Hydrocarbon là những hợp chất hữu cơ chỉ được tạo thành từ hai nguyên tố carbon và hydrogen.",
+     "answer": true
+    },
+    {
+     "text": "Dẫn xuất của hydrocarbon có thể chứa oxygen, nitrogen hoặc halogen.",
+     "answer": true
+    },
+    {
+     "text": "Hydrocarbon có thể chứa thêm nguyên tố oxygen.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho dãy các chất: NaCl, SO<sub>2</sub>, KOH, H<sub>2</sub>SO<sub>4</sub>, AlCl<sub>3</sub>, CuSO<sub>4</sub>, N<sub>2</sub>, HCl, Al<sub>2</sub>O<sub>3</sub>, Ca(OH)<sub>2</sub>. Số chất điện li là bao nhiêu?",
+   "answer": 7
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [H<sub>2</sub>] = 0,10 mol/L; [I<sub>2</sub>] = 0,20 mol/L; [HI] = 0,40 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 8
+  }
+ ]
+}

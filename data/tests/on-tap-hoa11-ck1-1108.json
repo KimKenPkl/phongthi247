@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1108",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1108",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1108",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Cho phương trình: NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup>. Trong phản ứng thuận, theo thuyết Brønsted–Lowry chất nào là acid?",
+   "options": [
+    "OH<sup>-</sup>.",
+    "H<sub>2</sub>O.",
+    "NH<sub>3</sub>.",
+    "NH<sub>4</sub><sup>+</sup>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Chất nào sau đây không phải chất điện li?",
+   "options": [
+    "C<sub>2</sub>H<sub>5</sub>OH.",
+    "H<sub>2</sub>S.",
+    "HNO<sub>3</sub>.",
+    "KOH."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Dung dịch nào sau đây có pH &lt; 7?",
+   "options": [
+    "Na<sub>2</sub>SO<sub>4</sub>.",
+    "HNO<sub>3</sub>.",
+    "KOH.",
+    "BaCl<sub>2</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Phương trình điện li nào sau đây không đúng?",
+   "options": [
+    "K<sub>2</sub>SO<sub>4</sub> ⇌ 2K<sup>+</sup> + SO<sub>4</sub><sup>2-</sup>.",
+    "HF ⇌ H<sup>+</sup> + F<sup>-</sup>.",
+    "BaCl<sub>2</sub> → Ba<sup>2+</sup> + 2Cl<sup>-</sup>.",
+    "HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>-</sup>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Khi chuẩn độ, người ta thêm từ từ dung dịch đựng trong ...(1)... vào dung dịch đựng trong bình tam giác. Dụng cụ cần điền vào (1) là",
+   "options": [
+    "burette.",
+    "bình định mức.",
+    "pipette.",
+    "ống đong."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Cho Cu phản ứng với dung dịch HNO<sub>3</sub> loãng, nóng thu được một chất khí không màu hóa nâu trong không khí, khí đó là",
+   "options": [
+    "NH<sub>3</sub>.",
+    "N<sub>2</sub>.",
+    "NO.",
+    "N<sub>2</sub>O."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Nước mưa thông thường có pH khoảng 5,6 chủ yếu do có carbon dioxide hòa tan tạo môi trường acid yếu. Khi nước mưa có pH nhỏ hơn 5,6 thì gọi là hiện tượng mưa acid. Tác nhân chính gây mưa acid là",
+   "options": [
+    "SO<sub>2</sub> và CO<sub>2</sub>.",
+    "CO<sub>2</sub> và H<sub>2</sub>O.",
+    "CO<sub>2</sub> và CH<sub>4</sub>.",
+    "SO<sub>2</sub> và NOx."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Phản ứng nào sau đây sulfur đóng vai trò là chất oxi hóa?",
+   "options": [
+    "S + 2H<sub>2</sub>SO<sub>4</sub> (đặc) → 3SO<sub>2</sub>↑ + 2H<sub>2</sub>O.",
+    "S + O<sub>2</sub> → SO<sub>2</sub>.",
+    "S + 2Na → Na<sub>2</sub>S.",
+    "S + 6HNO<sub>3</sub> (đặc) → H<sub>2</sub>SO<sub>4</sub> + 6NO<sub>2</sub>↑ + 2H<sub>2</sub>O."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Khi phản ứng với kim loại, sulfur thể hiện tính chất gì?",
+   "options": [
+    "tính lưỡng tính.",
+    "tính oxi hóa.",
+    "tính khử.",
+    "vừa tính oxi hóa, vừa tính khử."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Nitrogen dioxide là tên gọi của oxide nào sau đây?",
+   "options": [
+    "NO.",
+    "N<sub>2</sub>O.",
+    "N<sub>2</sub>O<sub>4</sub>.",
+    "NO<sub>2</sub>."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Liên kết hóa học trong các hợp chất hữu cơ là",
+   "options": [
+    "liên kết hydrogen.",
+    "liên kết ion.",
+    "liên kết kim loại.",
+    "liên kết cộng hóa trị."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Trong các hợp chất sau, chất nào là dẫn xuất của hydrocarbon?",
+   "options": [
+    "C<sub>3</sub>H<sub>8</sub>.",
+    "CH<sub>3</sub>OH.",
+    "CH<sub>4</sub>.",
+    "C<sub>2</sub>H<sub>4</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Xác định công thức cấu tạo thu gọn của hợp chất sau:<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1108/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+   "options": [
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CHOHCHO.",
+    "CH<sub>3</sub>CH<sub>2</sub>COOH."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Nhóm chức –OH là của hợp chất nào sau đây?",
+   "options": [
+    "Ketone.",
+    "Carboxylic acid.",
+    "Alcohol.",
+    "Amine."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Cặp chất nào sau đây là đồng phân của nhau?",
+   "options": [
+    "CH<sub>3</sub>OCH<sub>3</sub>, CH<sub>3</sub>CHO.",
+    "CH<sub>3</sub>OH, C<sub>2</sub>H<sub>5</sub>OH.",
+    "CH<sub>3</sub>CH<sub>2</sub>Cl, CH<sub>3</sub>CH<sub>2</sub>OH.",
+    "C<sub>2</sub>H<sub>5</sub>OH, CH<sub>3</sub>OCH<sub>3</sub>."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Công thức thu gọn nào sau đây tương ứng với công thức phân tử C<sub>3</sub>H<sub>4</sub>O<sub>2</sub>?",
+   "options": [
+    "HCOOCH<sub>2</sub>CH<sub>3</sub>.",
+    "CH≡C–COOH.",
+    "CH<sub>2</sub>=CH–COOH.",
+    "CH<sub>3</sub>COOCH<sub>3</sub>."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 2,
+   "content": "Chuẩn độ là phương pháp xác định nồng độ của một chất bằng một dung dịch chuẩn đã biết nồng độ.",
+   "statements": [
+    {
+     "text": "Thời điểm các chất phản ứng với nhau vừa đủ gọi là điểm cân bằng.",
+     "answer": false
+    },
+    {
+     "text": "Phenolphthalein là chất chỉ thị acid – base.",
+     "answer": true
+    },
+    {
+     "text": "Lặp lại phép chuẩn độ nhiều lần giúp tăng độ tin cậy của kết quả.",
+     "answer": true
+    },
+    {
+     "text": "Để xác định chính xác nồng độ của dung dịch NaOH thì chỉ cần chuẩn độ một lần.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Xét các phát biểu về phương pháp tách và tinh chế các chất:",
+   "statements": [
+    {
+     "text": "Thu tinh dầu cam từ vỏ cam dùng phương pháp kết tinh.",
+     "answer": false
+    },
+    {
+     "text": "Sắc kí dựa vào khả năng hấp phụ hoặc phân bố khác nhau của các chất.",
+     "answer": true
+    },
+    {
+     "text": "Tách tinh dầu sả trên mặt nước dùng phương pháp chiết.",
+     "answer": true
+    },
+    {
+     "text": "Kết tinh dựa vào sự thay đổi độ tan của chất theo nhiệt độ.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho các chất khí: NO, NO<sub>2</sub>, N<sub>2</sub>O, SO<sub>2</sub> và N<sub>2</sub>. Có bao nhiêu chất khí là nguyên nhân góp phần gây ra hiện tượng mưa acid?",
+   "answer": 3
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [HI] = 0,40 mol/L; [H<sub>2</sub>] = 0,20 mol/L; [I<sub>2</sub>] = 0,20 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 0.25
+  }
+ ]
+}

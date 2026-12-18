@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1107",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1107",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1107",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Cho phản ứng thuận nghịch sau: 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g). Ở trạng thái cân bằng, nồng độ (mol/L) của H<sub>2</sub>(g), I<sub>2</sub>(g) và HI(g) được kí hiệu lần lượt là [H<sub>2</sub>], [I<sub>2</sub>] và [HI]. Biểu thức hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng là",
+   "options": [
+    "<em>K</em><sub>C</sub> = [HI]/([H<sub>2</sub>][I<sub>2</sub>]).",
+    "<em>K</em><sub>C</sub> = [HI]<sup>2</sup>/([H<sub>2</sub>][I<sub>2</sub>]).",
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI].",
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI]<sup>2</sup>."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng chỉ phụ thuộc vào",
+   "options": [
+    "Nhiệt độ.",
+    "Nồng độ.",
+    "Chất xúc tác.",
+    "Áp suất."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau diễn ra trong một piston ở nhiệt độ không đổi: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Tăng áp suất của hệ thì cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Chuyển dịch theo chiều thuận.",
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào piston bị nén nhanh hay chậm.",
+    "Không thay đổi.",
+    "Chuyển dịch theo chiều nghịch."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Hệ cân bằng sau được thực hiện trong bình kín: CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g); Δ<sub>r</sub><em>H</em><sup>°</sup><sub>298</sub> &lt; 0. Cân bằng trên chuyển dịch theo chiều thuận khi",
+   "options": [
+    "tăng áp suất chung của hệ.",
+    "thêm khí H<sub>2</sub> vào hệ.",
+    "giảm nhiệt độ của hệ.",
+    "cho chất xúc tác vào hệ."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g). Nếu tăng nồng độ SO<sub>2</sub>(g) (các điều kiện khác giữ không đổi), cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Không thay đổi.",
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào lượng SO<sub>2</sub> thêm vào.",
+    "Chuyển dịch theo chiều nghịch.",
+    "Chuyển dịch theo chiều thuận."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Cho vài giọt quỳ tím vào dung dịch NH<sub>3</sub> thì dung dịch chuyển thành",
+   "options": [
+    "màu hồng.",
+    "màu đỏ.",
+    "màu xanh.",
+    "màu vàng."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Ở nhiệt độ thường, phân tử nitrogen",
+   "options": [
+    "rất bền, khá trơ về mặt hóa học.",
+    "kém bền, trơ về mặt hóa học.",
+    "rất bền nhưng dễ tác dụng với các chất khác.",
+    "kém bền nhưng dễ tác dụng với các chất khác."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phân biệt được dung dịch NH<sub>4</sub>Cl và NaCl bằng thuốc thử là dung dịch",
+   "options": [
+    "K<sub>2</sub>SO<sub>4</sub>.",
+    "KOH.",
+    "KCl.",
+    "KNO<sub>3</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Trong phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). N<sub>2</sub> thể hiện",
+   "options": [
+    "tính acid.",
+    "tính oxi hóa.",
+    "tính base.",
+    "tính khử."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Khi cho dung dịch NaOH vào dung dịch NH<sub>4</sub>Cl, đun nóng thì thấy thoát ra",
+   "options": [
+    "chất khí không màu, không mùi.",
+    "một chất khí màu nâu đỏ, làm xanh giấy quỳ tím ẩm.",
+    "một chất khí màu lục nhạt.",
+    "một chất khí không màu, mùi khai, làm xanh giấy quỳ tím ẩm."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Quá trình nào sau đây thuộc phương pháp kết tinh?",
+   "options": [
+    "Ngâm rượu thuốc.",
+    "Nấu rượu.",
+    "Giã lá chàm, lấy nước để nhuộm vải.",
+    "Làm đường từ mía."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hiện tượng các chất có cấu tạo và tính chất hóa học tương tự nhau, chỉ hơn kém nhau một hay nhiều nhóm CH<sub>2</sub> được gọi là hiện tượng",
+   "options": [
+    "đồng đẳng.",
+    "đồng phân.",
+    "đồng vị.",
+    "đồng khối."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Chất nào sau đây có công thức phân tử trùng với công thức đơn giản nhất?",
+   "options": [
+    "C<sub>2</sub>H<sub>2</sub>.",
+    "C<sub>4</sub>H<sub>8</sub>.",
+    "C<sub>3</sub>H<sub>6</sub>O.",
+    "C<sub>2</sub>H<sub>6</sub>O<sub>2</sub>."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Hình sau đây là phổ khối lượng của phân tử acetic acid.<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1107/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\"><br>Phân tử khối của acetic acid bằng",
+   "options": [
+    "45.",
+    "60.",
+    "29.",
+    "43."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Tỉ lệ (tối giản) số nguyên tử C, H, O trong phân tử C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> lần lượt là",
+   "options": [
+    "2 : 4 : 2.",
+    "1 : 2 : 2.",
+    "1 : 2 : 1.",
+    "2 : 4 : 1."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Công thức đơn giản nhất (CTĐGN) cho ta biết",
+   "options": [
+    "cách thức liên kết giữa các nguyên tử trong phân tử hợp chất hữu cơ.",
+    "tỉ lệ số nguyên tử của các nguyên tố trong hợp chất hữu cơ.",
+    "thành phần nguyên tố và số lượng nguyên tử mỗi nguyên tố trong hợp chất hữu cơ.",
+    "thành phần nguyên tố trong phân tử hợp chất hữu cơ."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 2,
+   "content": "Cho dung dịch HNO<sub>3</sub> 0,1 M (bỏ qua sự điện li của H<sub>2</sub>O).",
+   "statements": [
+    {
+     "text": "Pha loãng dung dịch HNO<sub>3</sub> bằng nước làm pH của dung dịch tăng.",
+     "answer": true
+    },
+    {
+     "text": "Dung dịch HNO<sub>3</sub> trong nước chứa các phần tử: H<sup>+</sup>, NO<sub>3</sub><sup>-</sup>, HNO<sub>3</sub>, H<sub>2</sub>O.",
+     "answer": false
+    },
+    {
+     "text": "Dung dịch HNO<sub>3</sub> 0,1 M làm quỳ tím hóa xanh.",
+     "answer": false
+    },
+    {
+     "text": "Trong dung dịch, nồng độ H<sup>+</sup> bằng nồng độ NO<sub>3</sub><sup>-</sup>.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Dựa vào thành phần nguyên tố, hợp chất hữu cơ được chia thành hydrocarbon và dẫn xuất của hydrocarbon.",
+   "statements": [
+    {
+     "text": "C<sub>2</sub>H<sub>4</sub> là một hydrocarbon.",
+     "answer": true
+    },
+    {
+     "text": "CH<sub>3</sub>Cl là một dẫn xuất của hydrocarbon.",
+     "answer": true
+    },
+    {
+     "text": "Dẫn xuất của hydrocarbon là những hợp chất hữu cơ được tạo thành từ ba nguyên tố carbon, hydrogen và oxygen.",
+     "answer": false
+    },
+    {
+     "text": "Ethyl alcohol (C<sub>2</sub>H<sub>5</sub>OH) là một dẫn xuất hydrocarbon.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho dãy các chất: NaCl, SO<sub>2</sub>, KOH, H<sub>2</sub>SO<sub>4</sub>, AlCl<sub>3</sub>, CuSO<sub>4</sub>, N<sub>2</sub>, HCl, Al<sub>2</sub>O<sub>3</sub>, Ca(OH)<sub>2</sub>. Số chất điện li là bao nhiêu?",
+   "answer": 7
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: CH<sub>4</sub>(g) + H<sub>2</sub>O(g) ⇌ CO(g) + 3H<sub>2</sub>(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [CH<sub>4</sub>] = 0,10 mol/L; [H<sub>2</sub>O] = 0,20 mol/L; [CO] = 0,10 mol/L; [H<sub>2</sub>] = 0,20 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 0.04
+  }
+ ]
+}

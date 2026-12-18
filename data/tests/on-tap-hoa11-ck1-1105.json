@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1105",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1105",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1105",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng chỉ phụ thuộc vào",
+   "options": [
+    "Nhiệt độ.",
+    "Áp suất.",
+    "Nồng độ.",
+    "Chất xúc tác."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Cho phản ứng thuận nghịch sau: 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g). Ở trạng thái cân bằng, nồng độ (mol/L) của H<sub>2</sub>(g), I<sub>2</sub>(g) và HI(g) được kí hiệu lần lượt là [H<sub>2</sub>], [I<sub>2</sub>] và [HI]. Biểu thức hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng là",
+   "options": [
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI]<sup>2</sup>.",
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI].",
+    "<em>K</em><sub>C</sub> = [HI]/([H<sub>2</sub>][I<sub>2</sub>]).",
+    "<em>K</em><sub>C</sub> = [HI]<sup>2</sup>/([H<sub>2</sub>][I<sub>2</sub>])."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Hệ cân bằng sau được thực hiện trong bình kín: CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g); Δ<sub>r</sub><em>H</em><sup>°</sup><sub>298</sub> &lt; 0. Cân bằng trên chuyển dịch theo chiều thuận khi",
+   "options": [
+    "tăng áp suất chung của hệ.",
+    "thêm khí H<sub>2</sub> vào hệ.",
+    "giảm nhiệt độ của hệ.",
+    "cho chất xúc tác vào hệ."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g). Nếu tăng nồng độ SO<sub>2</sub>(g) (các điều kiện khác giữ không đổi), cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Không thay đổi.",
+    "Chuyển dịch theo chiều nghịch.",
+    "Chuyển dịch theo chiều thuận.",
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào lượng SO<sub>2</sub> thêm vào."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau diễn ra trong một piston ở nhiệt độ không đổi: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Tăng áp suất của hệ thì cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Không thay đổi.",
+    "Chuyển dịch theo chiều thuận.",
+    "Chuyển dịch theo chiều nghịch.",
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào piston bị nén nhanh hay chậm."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Nitrogen dioxide là tên gọi của oxide nào sau đây?",
+   "options": [
+    "N<sub>2</sub>O.",
+    "NO.",
+    "N<sub>2</sub>O<sub>4</sub>.",
+    "NO<sub>2</sub>."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Nước mưa thông thường có pH khoảng 5,6 chủ yếu do có carbon dioxide hòa tan tạo môi trường acid yếu. Khi nước mưa có pH nhỏ hơn 5,6 thì gọi là hiện tượng mưa acid. Tác nhân chính gây mưa acid là",
+   "options": [
+    "SO<sub>2</sub> và CO<sub>2</sub>.",
+    "SO<sub>2</sub> và NOx.",
+    "CO<sub>2</sub> và H<sub>2</sub>O.",
+    "CO<sub>2</sub> và CH<sub>4</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Cho Cu phản ứng với dung dịch HNO<sub>3</sub> loãng, nóng thu được một chất khí không màu hóa nâu trong không khí, khí đó là",
+   "options": [
+    "N<sub>2</sub>.",
+    "NH<sub>3</sub>.",
+    "NO.",
+    "N<sub>2</sub>O."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Phản ứng nào sau đây sulfur đóng vai trò là chất oxi hóa?",
+   "options": [
+    "S + 2H<sub>2</sub>SO<sub>4</sub> (đặc) → 3SO<sub>2</sub>↑ + 2H<sub>2</sub>O.",
+    "S + 2Na → Na<sub>2</sub>S.",
+    "S + 6HNO<sub>3</sub> (đặc) → H<sub>2</sub>SO<sub>4</sub> + 6NO<sub>2</sub>↑ + 2H<sub>2</sub>O.",
+    "S + O<sub>2</sub> → SO<sub>2</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Khi phản ứng với kim loại, sulfur thể hiện tính chất gì?",
+   "options": [
+    "vừa tính oxi hóa, vừa tính khử.",
+    "tính oxi hóa.",
+    "tính khử.",
+    "tính lưỡng tính."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Tỉ lệ (tối giản) số nguyên tử C, H, O trong phân tử C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> lần lượt là",
+   "options": [
+    "1 : 2 : 1.",
+    "2 : 4 : 1.",
+    "1 : 2 : 2.",
+    "2 : 4 : 2."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Nhóm chức –OH là của hợp chất nào sau đây?",
+   "options": [
+    "Ketone.",
+    "Carboxylic acid.",
+    "Alcohol.",
+    "Amine."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Xác định công thức cấu tạo thu gọn của hợp chất sau:<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1105/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+   "options": [
+    "CH<sub>3</sub>CH<sub>2</sub>CHOHCHO.",
+    "CH<sub>3</sub>CH<sub>2</sub>COOH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hiện tượng các chất có cấu tạo và tính chất hóa học tương tự nhau, chỉ hơn kém nhau một hay nhiều nhóm CH<sub>2</sub> được gọi là hiện tượng",
+   "options": [
+    "đồng phân.",
+    "đồng vị.",
+    "đồng khối.",
+    "đồng đẳng."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hình sau đây là phổ khối lượng của phân tử acetic acid.<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1105/image2.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\"><br>Phân tử khối của acetic acid bằng",
+   "options": [
+    "29.",
+    "45.",
+    "43.",
+    "60."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Công thức thu gọn nào sau đây tương ứng với công thức phân tử C<sub>3</sub>H<sub>4</sub>O<sub>2</sub>?",
+   "options": [
+    "CH<sub>2</sub>=CH–COOH.",
+    "CH≡C–COOH.",
+    "CH<sub>3</sub>COOCH<sub>3</sub>.",
+    "HCOOCH<sub>2</sub>CH<sub>3</sub>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 2,
+   "content": "Phú dưỡng là hiện tượng dư thừa quá nhiều các nguyên tố dinh dưỡng (N, P) trong các nguồn nước làm cho các sinh vật trong nước như vi khuẩn, tảo, rong, rêu,… phát triển nhanh.",
+   "statements": [
+    {
+     "text": "Nguyên nhân gây ra hiện tượng phú dưỡng do nguồn nước thải nông nghiệp, công nghiệp, sinh hoạt,… chưa xử lí triệt để thải vào ao hồ.",
+     "answer": true
+    },
+    {
+     "text": "Để khắc phục hiện tượng phú dưỡng ta cần xử lí nước thải trước khi thải vào môi trường, sử dụng phân bón đúng liều lượng, khơi thông kênh rạch, ao hồ, lưu thông dòng nước.",
+     "answer": true
+    },
+    {
+     "text": "Tảo phát triển quá mức luôn làm tăng bền vững lượng oxygen hòa tan trong nước.",
+     "answer": false
+    },
+    {
+     "text": "Nitrogen và phosphorus là các nguyên tố dinh dưỡng liên quan đến hiện tượng phú dưỡng.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Xét hai hợp chất A và B có công thức cấu tạo được biểu diễn như sau: (A): CH<sub>3</sub>–CH<sub>2</sub>–OH; (B): CH<sub>3</sub>–O–CH<sub>3</sub>.",
+   "statements": [
+    {
+     "text": "Phổ IR của A thấy có tín hiệu hấp thụ ở 3500–3200 cm<sup>-1</sup> đó là tín hiệu của liên kết –OH.",
+     "answer": true
+    },
+    {
+     "text": "Hợp chất A là alcohol bậc hai.",
+     "answer": false
+    },
+    {
+     "text": "(A) và (B) đều có cùng công thức phân tử C<sub>2</sub>H<sub>6</sub>O.",
+     "answer": true
+    },
+    {
+     "text": "Hợp chất B thuộc loại ether.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho sơ đồ phổ hồng ngoại IR của chất X, trong đó dải hấp thụ rộng của nhóm O–H có đỉnh ghi số sóng 3391 cm<sup>-1</sup>. Số sóng hấp thụ đặc trưng của nhóm O–H trên phổ IR là bao nhiêu cm<sup>-1</sup>?",
+   "answer": 3391
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [PCl<sub>5</sub>] = 0,20 mol/L; [PCl<sub>3</sub>] = 0,40 mol/L; [Cl<sub>2</sub>] = 0,30 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 0.6
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1106",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1106",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1106",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Chất nào sau đây không phải chất điện li?",
+   "options": [
+    "KOH.",
+    "HNO<sub>3</sub>.",
+    "C<sub>2</sub>H<sub>5</sub>OH.",
+    "H<sub>2</sub>S."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Cho phương trình: NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup>. Trong phản ứng thuận, theo thuyết Brønsted–Lowry chất nào là acid?",
+   "options": [
+    "H<sub>2</sub>O.",
+    "OH<sup>-</sup>.",
+    "NH<sub>3</sub>.",
+    "NH<sub>4</sub><sup>+</sup>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phương trình điện li nào sau đây không đúng?",
+   "options": [
+    "HF ⇌ H<sup>+</sup> + F<sup>-</sup>.",
+    "K<sub>2</sub>SO<sub>4</sub> ⇌ 2K<sup>+</sup> + SO<sub>4</sub><sup>2-</sup>.",
+    "HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>-</sup>.",
+    "BaCl<sub>2</sub> → Ba<sup>2+</sup> + 2Cl<sup>-</sup>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Dung dịch nào sau đây có pH &lt; 7?",
+   "options": [
+    "HNO<sub>3</sub>.",
+    "KOH.",
+    "Na<sub>2</sub>SO<sub>4</sub>.",
+    "BaCl<sub>2</sub>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Khi chuẩn độ, người ta thêm từ từ dung dịch đựng trong ...(1)... vào dung dịch đựng trong bình tam giác. Dụng cụ cần điền vào (1) là",
+   "options": [
+    "ống đong.",
+    "bình định mức.",
+    "pipette.",
+    "burette."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Phát biểu nào sau đây không đúng khi nói về sulfur dioxide?",
+   "options": [
+    "Sulfur dioxide nặng hơn không khí.",
+    "Sulfur dioxide là chất khí màu vàng nhạt.",
+    "Sulfur dioxide tan nhiều trong nước.",
+    "Sulfur dioxide có mùi xốc, độc."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Kim loại nào sau đây không tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng?",
+   "options": [
+    "Cu.",
+    "Al.",
+    "Mg.",
+    "Na."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phân biệt được dung dịch Na<sub>2</sub>SO<sub>4</sub> và NaCl bằng dung dịch nào sau đây?",
+   "options": [
+    "BaCl<sub>2</sub>.",
+    "MgCl<sub>2</sub>.",
+    "FeCl<sub>2</sub>.",
+    "HCl."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Để pha loãng H<sub>2</sub>SO<sub>4</sub> đặc cách làm nào sau đây đúng?<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1106/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+   "options": [
+    "cách 1 và 2.",
+    "cách 2.",
+    "cách 1.",
+    "cách 3."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Sulfuric acid đặc, nguội có thể đựng trong bình chứa làm bằng",
+   "options": [
+    "Ca.",
+    "Cu.",
+    "Al.",
+    "Ag."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Liên kết hóa học trong các hợp chất hữu cơ là",
+   "options": [
+    "liên kết hydrogen.",
+    "liên kết ion.",
+    "liên kết kim loại.",
+    "liên kết cộng hóa trị."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Trong quá trình nấu rượu gạo truyền thống, người ta dùng phương pháp",
+   "options": [
+    "chiết.",
+    "kết tinh.",
+    "sắc kí cột.",
+    "chưng cất."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hợp chất hữu cơ A có thành phần các nguyên tố C, H và O. Cho sơ đồ phổ hồng ngoại IR của chất A như sau:<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1106/image2.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\"><br>Nhóm chức có mặt trong A là",
+   "options": [
+    "–CHO.",
+    "–O–.",
+    "–OH.",
+    "–COOH."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Trong các hợp chất sau, chất nào là dẫn xuất của hydrocarbon?",
+   "options": [
+    "C<sub>2</sub>H<sub>4</sub>.",
+    "CH<sub>3</sub>OH.",
+    "C<sub>3</sub>H<sub>8</sub>.",
+    "CH<sub>4</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Cặp chất nào sau đây là đồng phân của nhau?",
+   "options": [
+    "CH<sub>3</sub>CH<sub>2</sub>Cl, CH<sub>3</sub>CH<sub>2</sub>OH.",
+    "CH<sub>3</sub>OCH<sub>3</sub>, CH<sub>3</sub>CHO.",
+    "CH<sub>3</sub>OH, C<sub>2</sub>H<sub>5</sub>OH.",
+    "C<sub>2</sub>H<sub>5</sub>OH, CH<sub>3</sub>OCH<sub>3</sub>."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Trường hợp nào dưới đây khoanh đúng nhóm chức carboxylic acid của ethanoic acid?",
+   "options": [
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1106/image3.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1106/image4.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1106/image5.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1106/image6.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">"
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 2,
+   "content": "Người ta thường sản xuất vôi bằng phản ứng nhiệt phân calcium carbonate theo phương trình nhiệt hóa học sau: CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g); Δ<sub>r</sub><em>H</em><sup>°</sup><sub>298</sub> = +178,1 kJ.",
+   "statements": [
+    {
+     "text": "Phản ứng trên là phản ứng tỏa nhiệt theo chiều thuận.",
+     "answer": false
+    },
+    {
+     "text": "Để nâng cao hiệu suất của phản ứng nhiệt phân calcium carbonate ta cần thực hiện phản ứng ở áp suất thấp và nhiệt độ cao.",
+     "answer": true
+    },
+    {
+     "text": "Thêm CO<sub>2</sub> vào hệ cân bằng sẽ làm cân bằng chuyển dịch theo chiều nghịch.",
+     "answer": true
+    },
+    {
+     "text": "Chất xúc tác làm thay đổi vị trí cân bằng của phản ứng.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Xét tính chất hóa học của H<sub>2</sub>SO<sub>4</sub> đặc.",
+   "statements": [
+    {
+     "text": "Khi cho H<sub>2</sub>SO<sub>4</sub> đặc vào cốc saccharose thì thấy chất rắn chuyển dần sang màu đen và trào lên khỏi miệng cốc.",
+     "answer": true
+    },
+    {
+     "text": "Ion sulfate SO<sub>4</sub><sup>2-</sup> mang điện tích 2–.",
+     "answer": true
+    },
+    {
+     "text": "Tất cả các kim loại đều có thể tan được trong dung dịch H<sub>2</sub>SO<sub>4</sub> đặc nóng.",
+     "answer": false
+    },
+    {
+     "text": "Nấc điện li thứ nhất của H<sub>2</sub>SO<sub>4</sub> là nấc điện li mạnh.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho cân bằng hóa học: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g); Δ<sub>r</sub><em>H</em><sup>°</sup><sub>298</sub> &gt; 0. Trong các yếu tố: (1) tăng nhiệt độ; (2) tăng nồng độ HI; (3) thêm một lượng H<sub>2</sub>; (4) tăng áp suất chung của hệ; (5) dùng chất xúc tác; (6) giảm nhiệt độ. Có bao nhiêu yếu tố làm cân bằng chuyển dịch theo chiều nghịch?",
+   "answer": 2
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: 2NO<sub>2</sub>(g) ⇌ N<sub>2</sub>O<sub>4</sub>(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [NO<sub>2</sub>] = 0,40 mol/L; [N<sub>2</sub>O<sub>4</sub>] = 0,80 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 5
+  }
+ ]
+}

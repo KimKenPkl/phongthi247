@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1109",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1109",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1109",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g). Nếu tăng nồng độ SO<sub>2</sub>(g) (các điều kiện khác giữ không đổi), cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào lượng SO<sub>2</sub> thêm vào.",
+    "Chuyển dịch theo chiều nghịch.",
+    "Không thay đổi.",
+    "Chuyển dịch theo chiều thuận."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Cho phản ứng thuận nghịch sau: 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g). Ở trạng thái cân bằng, nồng độ (mol/L) của H<sub>2</sub>(g), I<sub>2</sub>(g) và HI(g) được kí hiệu lần lượt là [H<sub>2</sub>], [I<sub>2</sub>] và [HI]. Biểu thức hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng là",
+   "options": [
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI].",
+    "<em>K</em><sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>]/[HI]<sup>2</sup>.",
+    "<em>K</em><sub>C</sub> = [HI]<sup>2</sup>/([H<sub>2</sub>][I<sub>2</sub>]).",
+    "<em>K</em><sub>C</sub> = [HI]/([H<sub>2</sub>][I<sub>2</sub>])."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Hệ cân bằng sau được thực hiện trong bình kín: CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g); Δ<sub>r</sub><em>H</em><sup>°</sup><sub>298</sub> &lt; 0. Cân bằng trên chuyển dịch theo chiều thuận khi",
+   "options": [
+    "giảm nhiệt độ của hệ.",
+    "thêm khí H<sub>2</sub> vào hệ.",
+    "cho chất xúc tác vào hệ.",
+    "tăng áp suất chung của hệ."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Xét cân bằng sau diễn ra trong một piston ở nhiệt độ không đổi: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Tăng áp suất của hệ thì cân bằng sẽ chuyển dịch theo chiều nào?",
+   "options": [
+    "Không thay đổi.",
+    "Chuyển dịch theo chiều nghịch.",
+    "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào piston bị nén nhanh hay chậm.",
+    "Chuyển dịch theo chiều thuận."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng chỉ phụ thuộc vào",
+   "options": [
+    "Chất xúc tác.",
+    "Nhiệt độ.",
+    "Áp suất.",
+    "Nồng độ."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Phát biểu nào sau đây không đúng khi nói về sulfur dioxide?",
+   "options": [
+    "Sulfur dioxide là chất khí màu vàng nhạt.",
+    "Sulfur dioxide có mùi xốc, độc.",
+    "Sulfur dioxide nặng hơn không khí.",
+    "Sulfur dioxide tan nhiều trong nước."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phân biệt được dung dịch Na<sub>2</sub>SO<sub>4</sub> và NaCl bằng dung dịch nào sau đây?",
+   "options": [
+    "HCl.",
+    "BaCl<sub>2</sub>.",
+    "FeCl<sub>2</sub>.",
+    "MgCl<sub>2</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Sulfuric acid đặc, nguội có thể đựng trong bình chứa làm bằng",
+   "options": [
+    "Ca.",
+    "Ag.",
+    "Al.",
+    "Cu."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Để pha loãng H<sub>2</sub>SO<sub>4</sub> đặc cách làm nào sau đây đúng?<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1109/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+   "options": [
+    "cách 3.",
+    "cách 1.",
+    "cách 2.",
+    "cách 1 và 2."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Kim loại nào sau đây không tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng?",
+   "options": [
+    "Na.",
+    "Mg.",
+    "Cu.",
+    "Al."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Hình sau đây là phổ khối lượng của phân tử acetic acid.<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1109/image2.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\"><br>Phân tử khối của acetic acid bằng",
+   "options": [
+    "43.",
+    "29.",
+    "60.",
+    "45."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Công thức đơn giản nhất (CTĐGN) cho ta biết",
+   "options": [
+    "tỉ lệ số nguyên tử của các nguyên tố trong hợp chất hữu cơ.",
+    "cách thức liên kết giữa các nguyên tử trong phân tử hợp chất hữu cơ.",
+    "thành phần nguyên tố và số lượng nguyên tử mỗi nguyên tố trong hợp chất hữu cơ.",
+    "thành phần nguyên tố trong phân tử hợp chất hữu cơ."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Hợp chất hữu cơ A có thành phần các nguyên tố C, H và O. Cho sơ đồ phổ hồng ngoại IR của chất A như sau:<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1109/image3.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\"><br>Nhóm chức có mặt trong A là",
+   "options": [
+    "–OH.",
+    "–COOH.",
+    "–O–.",
+    "–CHO."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Trong quá trình nấu rượu gạo truyền thống, người ta dùng phương pháp",
+   "options": [
+    "sắc kí cột.",
+    "kết tinh.",
+    "chưng cất.",
+    "chiết."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Quá trình nào sau đây thuộc phương pháp kết tinh?",
+   "options": [
+    "Ngâm rượu thuốc.",
+    "Nấu rượu.",
+    "Giã lá chàm, lấy nước để nhuộm vải.",
+    "Làm đường từ mía."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Trường hợp nào dưới đây khoanh đúng nhóm chức carboxylic acid của ethanoic acid?",
+   "options": [
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1109/image4.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1109/image5.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1109/image6.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+    "<img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1109/image7.png\" style=\"max-width:min(100%,220px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">"
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 2,
+   "content": "Xét tính chất vật lý và hóa học của NH<sub>3</sub>.",
+   "statements": [
+    {
+     "text": "NH<sub>3</sub> là một base yếu.",
+     "answer": true
+    },
+    {
+     "text": "Phân tử NH<sub>3</sub> có các liên kết N–H phân cực.",
+     "answer": true
+    },
+    {
+     "text": "Khi cho dung dịch NH<sub>3</sub> đặc tác dụng với dung dịch HCl đặc thấy xuất hiện khói trắng.",
+     "answer": true
+    },
+    {
+     "text": "Dung dịch NH<sub>3</sub> có tính base yếu, không làm đổi màu quỳ tím.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Hợp chất hữu cơ có thể được biểu diễn thông qua nhiều công thức khác nhau.",
+   "statements": [
+    {
+     "text": "Công thức cấu tạo cho biết thứ tự liên kết giữa các nguyên tử trong phân tử.",
+     "answer": true
+    },
+    {
+     "text": "Công thức tổng quát cho biết các nguyên tố có trong phân tử hợp chất hữu cơ.",
+     "answer": true
+    },
+    {
+     "text": "Công thức phân tử có thể gấp công thức đơn giản nhất một số nguyên lần.",
+     "answer": true
+    },
+    {
+     "text": "Công thức đơn giản nhất cho biết thứ tự và cách thức liên kết giữa các nguyên tử trong phân tử hợp chất hữu cơ.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho các hợp chất sau: CH<sub>4</sub>, HCOOCH<sub>3</sub>, NH<sub>3</sub>, C<sub>2</sub>H<sub>2</sub>, CCl<sub>4</sub>, CH<sub>3</sub>–CH<sub>2</sub>–OH, C<sub>2</sub>H<sub>4</sub>, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, C<sub>6</sub>H<sub>6</sub>. Có bao nhiêu hợp chất thuộc loại dẫn xuất hydrocarbon?",
+   "answer": 4
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: N<sub>2</sub>O<sub>4</sub>(g) ⇌ 2NO<sub>2</sub>(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [N<sub>2</sub>O<sub>4</sub>] = 0,50 mol/L; [NO<sub>2</sub>] = 1,0 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 2
+  }
+ ]
+}

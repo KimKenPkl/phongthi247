@@ -48,10 +48,18 @@ console.log('PASS legacy after-close review remains supported');
 const registryScope = vm.createContext({});
 vm.runInContext(fs.readFileSync(path.join(root, 'apps-script/ExamRegistry.gs'), 'utf8') +
   '\nglobalThis.registry = SERVER_EXAMS;', registryScope);
-const rawExam = JSON.parse(fs.readFileSync(path.join(root, 'data/tests/' + exam.id + '.json'), 'utf8'));
-const registered = registryScope.registry[exam.id];
-assert.ok(registered, 'exam 5 must stay registered server-side');
-assert.equal(String(registered.openAt || ''), String(exam.openAt || ''));
-assert.equal(String(registered.closeAt || ''), String(exam.closeAt || ''));
-assert.equal(registered.revision, crypto.createHash('sha256').update(JSON.stringify(rawExam)).digest('hex'));
-console.log('PASS server registry matches reopened catalog; grading revision stays content-based');
+/* De 5 da bi an khoi trang chu (commit 717ba5a): hoc sinh khong thay, nen
+   SERVER_EXAMS chi gom cac de dang published (khong hidden/demo/customUrl). */
+const published = index.exams.filter(x => !x.hidden && !x.demo && !x.customUrl);
+assert.ok(published.length > 0, 'catalog must expose published exams');
+assert.deepEqual(Object.keys(registryScope.registry).sort(), published.map(x => x.id).sort(),
+  'server registry must match the published catalog');
+assert.ok(!registryScope.registry[exam.id], 'hidden exam 5 must stay out of the server grading registry');
+for (const entry of published) {
+  const rawExam = JSON.parse(fs.readFileSync(path.join(root, 'data/tests/' + entry.id + '.json'), 'utf8'));
+  const registered = registryScope.registry[entry.id];
+  assert.equal(String(registered.openAt || ''), String(entry.openAt ?? rawExam.openAt ?? ''));
+  assert.equal(String(registered.closeAt || ''), String(entry.closeAt ?? rawExam.closeAt ?? ''));
+  assert.equal(registered.revision, crypto.createHash('sha256').update(JSON.stringify(rawExam)).digest('hex'));
+}
+console.log('PASS server registry matches published catalog; hidden papers excluded; grading revision stays content-based');

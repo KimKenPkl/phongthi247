@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "id": "on-tap-hoa11-ck1-1110",
+ "title": "Đề ôn tập cuối kì 1 – Hóa học 11 (2026–2027) – Mã đề 1110",
+ "subject": "Hóa học 11 – Cân bằng hóa học · Nitrogen – Sulfur · Hợp chất hữu cơ",
+ "code": "HOA11CK1-1110",
+ "hasPassword": false,
+ "durationMin": 45,
+ "shuffleQuestions": true,
+ "shuffleOptions": true,
+ "showAnswersAfterSubmit": true,
+ "scoring": {
+  "strictPart2": false,
+  "part1": 0.25,
+  "part2": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "part3": 0.5
+ },
+ "parts": [
+  {
+   "part": 1,
+   "label": "PHẦN I – TRẮC NGHIỆM NHIỀU LỰA CHỌN",
+   "hint": "16 câu. Mỗi câu có 4 phương án, chỉ chọn 1 đáp án đúng.",
+   "points": "0,25 điểm/câu"
+  },
+  {
+   "part": 2,
+   "label": "PHẦN II – TRẮC NGHIỆM ĐÚNG SAI",
+   "hint": "2 câu. Mỗi câu có 4 ý a, b, c, d – tại mỗi ý em chọn Đúng hoặc Sai.",
+   "points": "Mỗi câu trả lời đúng 1, 2, 3, 4 ý lần lượt được 0,10; 0,25; 0,50; 1,00 điểm (QĐ 764/QĐ-BGDĐT 2024)."
+  },
+  {
+   "part": 3,
+   "label": "PHẦN III – TRẮC NGHIỆM TRẢ LỜI NGẮN",
+   "hint": "2 câu. Em điền kết quả (chỉ nhập số) theo đơn vị được hỏi.",
+   "points": "0,5 điểm/câu"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "content": "Khi chuẩn độ, người ta thêm từ từ dung dịch đựng trong ...(1)... vào dung dịch đựng trong bình tam giác. Dụng cụ cần điền vào (1) là",
+   "options": [
+    "pipette.",
+    "burette.",
+    "ống đong.",
+    "bình định mức."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Cho phương trình: NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup>. Trong phản ứng thuận, theo thuyết Brønsted–Lowry chất nào là acid?",
+   "options": [
+    "OH<sup>-</sup>.",
+    "NH<sub>3</sub>.",
+    "NH<sub>4</sub><sup>+</sup>.",
+    "H<sub>2</sub>O."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Dung dịch nào sau đây có pH &lt; 7?",
+   "options": [
+    "HNO<sub>3</sub>.",
+    "Na<sub>2</sub>SO<sub>4</sub>.",
+    "KOH.",
+    "BaCl<sub>2</sub>."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phương trình điện li nào sau đây không đúng?",
+   "options": [
+    "HF ⇌ H<sup>+</sup> + F<sup>-</sup>.",
+    "BaCl<sub>2</sub> → Ba<sup>2+</sup> + 2Cl<sup>-</sup>.",
+    "K<sub>2</sub>SO<sub>4</sub> ⇌ 2K<sup>+</sup> + SO<sub>4</sub><sup>2-</sup>.",
+    "HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>-</sup>."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Chất nào sau đây không phải chất điện li?",
+   "options": [
+    "H<sub>2</sub>S.",
+    "HNO<sub>3</sub>.",
+    "KOH.",
+    "C<sub>2</sub>H<sub>5</sub>OH."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Cho vài giọt quỳ tím vào dung dịch NH<sub>3</sub> thì dung dịch chuyển thành",
+   "options": [
+    "màu xanh.",
+    "màu vàng.",
+    "màu đỏ.",
+    "màu hồng."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Phân biệt được dung dịch NH<sub>4</sub>Cl và NaCl bằng thuốc thử là dung dịch",
+   "options": [
+    "K<sub>2</sub>SO<sub>4</sub>.",
+    "KCl.",
+    "KOH.",
+    "KNO<sub>3</sub>."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Khi cho dung dịch NaOH vào dung dịch NH<sub>4</sub>Cl, đun nóng thì thấy thoát ra",
+   "options": [
+    "chất khí không màu, không mùi.",
+    "một chất khí không màu, mùi khai, làm xanh giấy quỳ tím ẩm.",
+    "một chất khí màu lục nhạt.",
+    "một chất khí màu nâu đỏ, làm xanh giấy quỳ tím ẩm."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Trong phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). N<sub>2</sub> thể hiện",
+   "options": [
+    "tính base.",
+    "tính khử.",
+    "tính acid.",
+    "tính oxi hóa."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Ở nhiệt độ thường, phân tử nitrogen",
+   "options": [
+    "rất bền, khá trơ về mặt hóa học.",
+    "kém bền, trơ về mặt hóa học.",
+    "rất bền nhưng dễ tác dụng với các chất khác.",
+    "kém bền nhưng dễ tác dụng với các chất khác."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Xác định công thức cấu tạo thu gọn của hợp chất sau:<br><img class=\"qimg\" src=\"data/img/on-tap-hoa11-ck1-1110/image1.png\" style=\"max-width:min(100%,480px);height:auto;border-radius:8px;background:#fff;padding:4px;vertical-align:middle\" alt=\"hình câu hỏi\">",
+   "options": [
+    "CH<sub>3</sub>CH<sub>2</sub>CHOHCHO.",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH.",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH.",
+    "CH<sub>3</sub>CH<sub>2</sub>COOH."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Tỉ lệ (tối giản) số nguyên tử C, H, O trong phân tử C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> lần lượt là",
+   "options": [
+    "1 : 2 : 1.",
+    "1 : 2 : 2.",
+    "2 : 4 : 2.",
+    "2 : 4 : 1."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "part": 1,
+   "content": "Công thức thu gọn nào sau đây tương ứng với công thức phân tử C<sub>3</sub>H<sub>4</sub>O<sub>2</sub>?",
+   "options": [
+    "HCOOCH<sub>2</sub>CH<sub>3</sub>.",
+    "CH<sub>2</sub>=CH–COOH.",
+    "CH≡C–COOH.",
+    "CH<sub>3</sub>COOCH<sub>3</sub>."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "part": 1,
+   "content": "Chất nào sau đây có công thức phân tử trùng với công thức đơn giản nhất?",
+   "options": [
+    "C<sub>2</sub>H<sub>2</sub>.",
+    "C<sub>2</sub>H<sub>6</sub>O<sub>2</sub>.",
+    "C<sub>4</sub>H<sub>8</sub>.",
+    "C<sub>3</sub>H<sub>6</sub>O."
+   ],
+   "answerIndex": 3
+  },
+  {
+   "part": 1,
+   "content": "Hiện tượng các chất có cấu tạo và tính chất hóa học tương tự nhau, chỉ hơn kém nhau một hay nhiều nhóm CH<sub>2</sub> được gọi là hiện tượng",
+   "options": [
+    "đồng vị.",
+    "đồng phân.",
+    "đồng đẳng.",
+    "đồng khối."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 1,
+   "content": "Cặp chất nào sau đây là đồng phân của nhau?",
+   "options": [
+    "CH<sub>3</sub>OCH<sub>3</sub>, CH<sub>3</sub>CHO.",
+    "CH<sub>3</sub>CH<sub>2</sub>Cl, CH<sub>3</sub>CH<sub>2</sub>OH.",
+    "C<sub>2</sub>H<sub>5</sub>OH, CH<sub>3</sub>OCH<sub>3</sub>.",
+    "CH<sub>3</sub>OH, C<sub>2</sub>H<sub>5</sub>OH."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "part": 2,
+   "content": "Phú dưỡng là hiện tượng dư thừa quá nhiều các nguyên tố dinh dưỡng (N, P) trong các nguồn nước làm cho các sinh vật trong nước như vi khuẩn, tảo, rong, rêu,… phát triển nhanh.",
+   "statements": [
+    {
+     "text": "Các loại tôm, cá,… ở ao hồ có hiện tượng phú dưỡng thường khỏe mạnh và béo tốt vì có nguồn chất dinh dưỡng phong phú.",
+     "answer": false
+    },
+    {
+     "text": "Phú dưỡng gắn với sự dư thừa các nguyên tố dinh dưỡng trong nguồn nước.",
+     "answer": true
+    },
+    {
+     "text": "Hiện tượng phú dưỡng làm giảm sự quang hợp của thực vật thủy sinh và làm tăng nguồn oxygen của tôm, cá,… gây mất cân bằng hệ sinh thái.",
+     "answer": false
+    },
+    {
+     "text": "Phú dưỡng có thể làm giảm sự quang hợp của thực vật thủy sinh.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "content": "Xét hai hợp chất A và B có công thức cấu tạo được biểu diễn như sau: (A): CH<sub>3</sub>–CH<sub>2</sub>–OH; (B): CH<sub>3</sub>–O–CH<sub>3</sub>.",
+   "statements": [
+    {
+     "text": "(A) có chứa nhóm chức alcohol, (B) có chứa nhóm chức ester.",
+     "answer": false
+    },
+    {
+     "text": "(A) và (B) là đồng phân vị trí nhóm chức của nhau.",
+     "answer": false
+    },
+    {
+     "text": "Phân tử A có liên kết O–H, phân tử B không có liên kết O–H.",
+     "answer": true
+    },
+    {
+     "text": "(A) và (B) là đồng phân khác nhóm chức của nhau.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "content": "Cho sơ đồ phổ hồng ngoại IR của chất X, trong đó dải hấp thụ rộng của nhóm O–H có đỉnh ghi số sóng 3391 cm<sup>-1</sup>. Số sóng hấp thụ đặc trưng của nhóm O–H trên phổ IR là bao nhiêu cm<sup>-1</sup>?",
+   "answer": 3391
+  },
+  {
+   "part": 3,
+   "content": "Cho phản ứng: CO<sub>2</sub>(g) + H<sub>2</sub>(g) ⇌ CO(g) + H<sub>2</sub>O(g). Ở một nhiệt độ xác định, khi phản ứng đạt trạng thái cân bằng, nồng độ các chất là [CO<sub>2</sub>] = 0,40 mol/L; [H<sub>2</sub>] = 0,20 mol/L; [CO] = 0,40 mol/L; [H<sub>2</sub>O] = 0,20 mol/L. Tính hằng số cân bằng <em>K</em><sub>C</sub> của phản ứng ở nhiệt độ trên.",
+   "answer": 1
+  }
+ ]
+}
